@@ -186,7 +186,11 @@ a{color:inherit}
 .card.first h3{font-size:26px}
 .card.first .note{margin-top:0}
 .then{margin-top:32px}
-.then + .cards{margin-top:14px}
+.thenrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:32px}
+.thenrow .then{margin-top:0}
+.thenrow span{font-size:16.5px;line-height:1.45}
+.thenrow + .cards{margin-top:14px}
+.card .best{font-size:15.5px;line-height:1.4;font-weight:600}
 @media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
 .card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
 </style>
@@ -209,11 +213,23 @@ a{color:inherit}
         <li>One priority fix implemented</li>
       </ul>
     </article>
-    <p class="stepline then">Then choose your build</p>
+    <div class="thenrow"><p class="stepline then">Then choose your build</p><span>Your Short Stack tells you which one you need.</span></div>
     <div class="cards">
+      <article class="card">
+        <h3>Base Stack</h3>
+        <p class="kind">The numbers</p>
+        <p class="best">Best when your numbers need work.</p>
+        <div class="price"><b>from $12,000</b><span>4–6 weeks</span></div>
+        <ul>
+          <li>Live KPI and cash dashboards</li>
+          <li>A 13-week cash forecast</li>
+          <li>Tied to the production and inventory plan</li>
+        </ul>
+      </article>
       <article class="card">
         <h3>Story Stack</h3>
         <p class="kind">The live investor story</p>
+        <p class="best">Best when your numbers already hold up.</p>
         <div class="price"><b>from $15,000</b><span>3–4 weeks</span></div>
         <ul>
           <li>A live, branded story of the business, built on your numbers</li>
@@ -223,25 +239,16 @@ a{color:inherit}
         </ul>
       </article>
       <article class="card">
-        <h3>Base Stack</h3>
-        <p class="kind">Reporting and systems build</p>
-        <div class="price"><b>from $12,000</b><span>4–6 weeks</span></div>
-        <ul>
-          <li>Live KPI and cash dashboards</li>
-          <li>A 13-week cash forecast</li>
-          <li>Tied to the production and inventory plan</li>
-        </ul>
-      </article>
-      <article class="card">
         <h3>Full Stack</h3>
-        <p class="kind">Story and foundation</p>
+        <p class="kind">Base Stack + Story Stack</p>
+        <p class="best">Best when you need both.</p>
         <div class="price"><b>from $25,000</b><span>8–10 weeks</span></div>
         <ul>
-          <li>A faster month-end close</li>
-          <li>Board reporting</li>
+          <li>Everything in Base Stack</li>
+          <li>Everything in Story Stack</li>
+          <li>A faster month-end close and board reporting</li>
           <li>A rolling 12-month interactive financial model</li>
           <li>A data room ready for diligence</li>
-          <li>The Story Stack on top</li>
         </ul>
       </article>
     </div>
@@ -390,7 +397,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
     <ol class="steps">
       <li><div><h3>A 20-minute call</h3><p>Talk through the story you need to tell, and who needs to hear it. No preparation needed.</p></div></li>
       <li><div><h3>A two-week Short Stack</h3><p>Every engagement starts here. We check whether your numbers can carry the story. You receive a findings report, a 90-day roadmap with system maps, and one fix already done.</p></div></li>
-      <li><div><h3>The build</h3><p>Story Stack, Base Stack, or both as the Full Stack. We fix scope and fee before work starts, and credit the Short Stack fee toward it.</p></div></li>
+      <li><div><h3>The build</h3><p>Base Stack, Story Stack, or both as the Full Stack. We fix scope and fee before work starts, and credit the Short Stack fee toward it.</p></div></li>
       <li><div><h3>Keep it live</h3><p>Refills keep the numbers and the story current for investor and board updates.</p></div></li>
     </ol>
   </div>
