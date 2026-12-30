@@ -179,16 +179,37 @@ a{color:inherit}
 .addon li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
 @media (min-width:600px){.addon ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:860px){.addon ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1180px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:860px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stepline{display:inline-block;align-self:flex-start;padding:6px 10px;border-radius:6px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.card.first{margin-top:28px;border:2px solid var(--maple)}
+.first-main{display:flex;flex-direction:column;gap:14px}
+.card.first h3{font-size:26px}
+.card.first .note{margin-top:0}
+.then{margin-top:32px}
+.then + .cards{margin-top:14px}
+@media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
 .card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-.projects .start{margin-top:20px;font-size:16.5px;line-height:1.5;max-width:70ch}
 </style>
 <section class="section projects" id="projects" aria-labelledby="projects-h">
   <div class="wrap">
     <p class="label">Projects</p>
     <h2 class="big" id="projects-h">Fixed scope, fixed fee</h2>
     <p class="sub">Scope and fee are agreed before work starts.</p>
+    <article class="card first">
+      <div class="first-main">
+        <p class="stepline">Start here · Required</p>
+        <h3>Short Stack</h3>
+        <p class="kind">Readiness check</p>
+        <div class="price"><b>$4,500</b><span>2 weeks</span></div>
+        <p class="note">Every engagement starts here. The fee is credited toward your build. When a deadline is fixed, it runs as the first two weeks of the build.</p>
+      </div>
+      <ul>
+        <li>Findings on whether your numbers can carry the story: close, reporting and systems</li>
+        <li>A 90-day roadmap, with current and future state system maps</li>
+        <li>One priority fix implemented</li>
+      </ul>
+    </article>
+    <p class="stepline then">Then choose your build</p>
     <div class="cards">
       <article class="card">
         <h3>Story Stack</h3>
@@ -200,17 +221,6 @@ a{color:inherit}
           <li>Supporting files organized behind it</li>
           <li>A rehearsal session before you present</li>
         </ul>
-      </article>
-      <article class="card">
-        <h3>Short Stack</h3>
-        <p class="kind">Readiness check</p>
-        <div class="price"><b>$4,500</b><span>2 weeks</span></div>
-        <ul>
-          <li>Findings on whether your numbers can carry the story: close, reporting and systems</li>
-          <li>A 90-day roadmap, with current and future state system maps</li>
-          <li>One priority fix implemented</li>
-        </ul>
-        <p class="note">The fee is credited toward your next project.</p>
       </article>
       <article class="card">
         <h3>Base Stack</h3>
@@ -235,7 +245,6 @@ a{color:inherit}
         </ul>
       </article>
     </div>
-    <p class="start">Every engagement starts with a Short Stack. When a deadline is fixed, it runs as the first two weeks of the build.</p>
     <div class="addon">
       <p class="addon-head"><b>Refills</b><span>Monthly plans that keep the numbers and the story current after a project. We quote these on the call.</span></p>
       <ul>
