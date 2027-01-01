@@ -316,43 +316,61 @@ a{color:inherit}
 </section>
 
 <style>
-.work .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:52ch}
-.cases{display:grid;gap:clamp(48px,7vw,72px);margin-top:32px}
-.case{display:grid;gap:22px;align-items:center}
-.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#FFFDF7;box-shadow:0 1px 2px rgba(90,52,24,.06),0 14px 30px -20px rgba(90,52,24,.4)}
-.shot svg{display:block;width:100%;height:auto}
-.shot .d,.zoom .d{font-family:var(--display);font-weight:600}.shot .b,.zoom .b{font-family:var(--body)}.shot .m,.zoom .m{font-family:var(--mono);font-weight:500}
-.case .shot{cursor:zoom-in}
-dialog.zoom{width:min(1040px,96vw);max-width:none;max-height:92vh;padding:0;border:0;border-radius:14px;background:#FFFDF7;color:var(--maple);overflow:auto}
+.work .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:56ch}
+.wk{margin-top:28px}
+.wk-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.wk-tabs button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--maple);font:600 15.5px/1.2 var(--display);cursor:pointer}
+.wk-tabs button:hover{border-color:var(--maple)}
+.wk-tabs button[aria-selected="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.wk:not(.js) .wk-tabs{display:none}
+.wk-panel{display:grid;gap:22px;align-items:start;margin-top:20px}
+.wk:not(.js) .wk-panel + .wk-panel{margin-top:56px}
+.wk-panel[hidden]{display:none}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#FFFDF7;box-shadow:0 1px 2px rgba(90,52,24,.06),0 14px 30px -20px rgba(90,52,24,.4);cursor:zoom-in}
+.shot img,.wk-thumbs img{display:block;width:100%;height:auto}
+.wk-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.wk-thumbs button{padding:0;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#FFFDF7;cursor:pointer}
+.wk-thumbs button[aria-pressed="true"]{border-color:var(--maple)}
+.wk-thumbs button[aria-pressed="false"] img{opacity:.72}
+.wk-thumbs button:hover img{opacity:1}
+dialog.zoom{width:min(1120px,96vw);max-width:none;max-height:92vh;padding:0;border:0;border-radius:14px;background:#FFFDF7;color:var(--maple);overflow:auto}
 dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;font-size:14px;color:var(--ink-soft)}
 .zoom-x{min-height:40px;padding:0 16px;border:1.5px solid var(--maple);border-radius:8px;background:none;color:var(--maple);font:600 15px var(--display);cursor:pointer}
 .zoom-in{overflow-x:auto}
-.zoom-in svg{display:block;width:100%;min-width:720px;height:auto}
-.case .tag{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-.case h3{margin-top:8px;font-size:24px;line-height:1.2;max-width:22ch}
-.case dl{display:grid;gap:12px;margin:16px 0 0}
-.case dt{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
-.case dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;max-width:44ch}
-@media (min-width:860px){.case{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}.case:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.case:nth-child(even) .shot{order:2}}
-.more-work{margin-top:40px}
-.more-work summary{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1.5px solid var(--maple);border-radius:10px;font-family:var(--display);font-weight:600;font-size:16.5px;cursor:pointer;list-style:none}
-.more-work summary::-webkit-details-marker{display:none}
-.more-work summary::after{content:"+";font-size:20px;line-height:1}
-.more-work[open] summary::after{content:"\2212"}
-.more-work summary:hover{background:var(--oat)}
-.more-work .cases{margin-top:40px}
-@media (min-width:860px){.cases.flip .case:nth-child(odd){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.cases.flip .case:nth-child(odd) .shot{order:2}.cases.flip .case:nth-child(even){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.cases.flip .case:nth-child(even) .shot{order:0}}
+.zoom-in img{display:block;width:100%;min-width:760px;height:auto}
+.wk-text .tag{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.wk-text h3{margin-top:8px;font-size:24px;line-height:1.2;max-width:22ch}
+.wk-text dl{display:grid;gap:12px;margin:16px 0 0}
+.wk-text dt{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.wk-text dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;max-width:44ch}
+.wk-more{margin-top:32px;font-size:17px;font-weight:500;max-width:56ch}
+.wk-more a{font-weight:600;text-underline-offset:4px;white-space:nowrap}
+@media (min-width:860px){.wk-panel{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;margin-top:24px}}
 </style>
 <section class="section work" id="work" aria-labelledby="work-h">
   <div class="wrap">
     <p class="label">Selected work</p>
     <h2 class="big" id="work-h">What the work looks like</h2>
-    <p class="sub">Samples are redrawn from real projects and shown with illustrative data. Tap a sample to enlarge it.</p>
-    <div class="cases">
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample investor page with a headline, four key figures and a net sales bridge from 2026 to the 2027 plan. Illustrative data."><rect width="400" height="250" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SAMPLE BRAND CO.</text><text x="386" y="17" class="b" font-size="7.5" fill="#F1E4C8" text-anchor="end">Why now · Product · Economics · Plan · The raise</text><line x1="0" y1="26.5" x2="400" y2="26.5" stroke="#7A5030"/><text x="14" y="50" class="m" font-size="7.5" fill="#F4C95D" letter-spacing="1">SERIES A · INVESTOR OVERVIEW</text><text x="14" y="76" class="d" font-size="22" fill="#FBF4E4">The plan, chapter</text><text x="14" y="100" class="d" font-size="22" fill="#F4C95D">by chapter.</text><text x="14" y="117" class="b" font-size="8.5" fill="#F1E4C8">Each figure links to its support in the data room.</text><line x1="14" y1="130.5" x2="386" y2="130.5" stroke="#7A5030"/><text x="14" y="154" class="d" font-size="17" fill="#F4C95D">$6M</text><text x="14" y="168" class="b" font-size="7.5" fill="#F1E4C8">Series A raise</text><line x1="101.5" y1="136" x2="101.5" y2="174" stroke="#7A5030"/><text x="109" y="154" class="d" font-size="17" fill="#F4C95D">$9.4M</text><text x="109" y="168" class="b" font-size="7.5" fill="#F1E4C8">2026 net sales</text><line x1="196.5" y1="136" x2="196.5" y2="174" stroke="#7A5030"/><text x="204" y="154" class="d" font-size="17" fill="#F4C95D">$21M</text><text x="204" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 plan</text><line x1="291.5" y1="136" x2="291.5" y2="174" stroke="#7A5030"/><text x="299" y="154" class="d" font-size="17" fill="#F4C95D">18%</text><text x="299" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 EBITDA margin</text><text x="14" y="204" class="m" font-size="7" fill="#F4C95D" letter-spacing="1">NET SALES BRIDGE</text><text x="14" y="216" class="b" font-size="7.5" fill="#F1E4C8">2026 to the 2027 plan</text><rect x="150" y="215.4" width="44" height="20.6" fill="#FBF4E4"/><text x="172" y="211.9" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$9.4M</text><text x="172" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2026</text><rect x="212" y="210.8" width="44" height="4.6" fill="#E6A91F"/><text x="234" y="207.3" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$2.1M</text><text x="234" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Online</text><rect x="274" y="190.0" width="44" height="20.8" fill="#E6A91F"/><text x="296" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$9.5M</text><text x="296" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Retail</text><rect x="336" y="190.0" width="44" height="46.0" fill="#FBF4E4"/><text x="358" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$21M</text><text x="358" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2027 plan</text></svg></div>
+    <p class="sub">Real projects, rebuilt with a sample brand and illustrative figures. Tap a picture to enlarge it.</p>
+    <div class="wk">
+      <div class="wk-tabs" role="tablist" aria-label="Samples">
+        <button type="button" role="tab" id="wkt-pitch" aria-controls="wk-pitch" aria-selected="true">Investor pitch</button>
+        <button type="button" role="tab" id="wkt-licensing" aria-controls="wk-licensing" aria-selected="false">Licensing proposal</button>
+        <button type="button" role="tab" id="wkt-cash" aria-controls="wk-cash" aria-selected="false">Cash forecast</button>
+        <button type="button" role="tab" id="wkt-close" aria-controls="wk-close" aria-selected="false">Month-end close</button>
+        <button type="button" role="tab" id="wkt-map" aria-controls="wk-map" aria-selected="false">System map</button>
+      </div>
+      <article class="wk-panel" id="wk-pitch" role="tabpanel" aria-labelledby="wkt-pitch">
         <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample pitch: the headline, a short summary and three key figures."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample pitch: the headline, a short summary and three key figures."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/pitch-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on unit economics: one order broken down step by step."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/pitch-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on the 2027 plan: four key figures and what adds to net revenue."></button>
+          </div>
+        </div>
+        <div class="wk-text">
           <p class="tag">Story Stack</p>
           <h3>A live investor story backed by the model and data room</h3>
           <dl>
@@ -362,9 +380,16 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample licensing proposal with three forecasts and the partner's payments by year. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" letter-spacing="1.2" fill="#F4C95D">LICENSING PROPOSAL</text><text x="386" y="17" text-anchor="end" class="b" font-size="8.5" fill="#F1E4C8">Sample Brand Co. for Partner Brand</text><text x="14" y="46" class="d" font-size="13" fill="#5A3418">What the partner receives</text><text x="386" y="46" text-anchor="end" class="m" font-size="7.5" fill="#7A5234">2027–2031</text><rect x="14" y="56" width="118" height="70" rx="6" fill="#5A3418"/><text x="24" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#F4C95D">BASE</text><text x="24" y="93" class="d" font-size="20" fill="#F4C95D">$1.8M</text><text x="24" y="106" class="b" font-size="8" fill="#F1E4C8">to the partner</text><text x="24" y="118" class="b" font-size="8" font-weight="600" fill="#FBF4E4">$30M net revenue</text><rect x="141.5" y="56.5" width="117" height="69" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="151" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">UPSIDE</text><text x="151" y="93" class="d" font-size="20" fill="#5A3418">$4.0M</text><text x="151" y="106" class="b" font-size="8" fill="#7A5234">to the partner</text><text x="151" y="118" class="b" font-size="8" font-weight="600" fill="#5A3418">$62M net revenue</text><rect x="268.5" y="56.5" width="117" height="69" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="278" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">STRETCH</text><text x="278" y="93" class="d" font-size="20" fill="#5A3418">$9.6M</text><text x="278" y="106" class="b" font-size="8" fill="#7A5234">to the partner</text><text x="278" y="118" class="b" font-size="8" font-weight="600" fill="#5A3418">$140M net revenue</text><text x="14" y="150" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">GUARANTEED</text><text x="14" y="167" class="d" font-size="15" fill="#5A3418">$250K</text><text x="14" y="188" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">ROYALTY</text><text x="14" y="205" class="d" font-size="15" fill="#5A3418">5% to 7%</text><text x="14" y="217" class="b" font-size="8" fill="#7A5234">of net revenue</text><rect x="14" y="230" width="6" height="6" fill="#E6A91F"/><text x="23" y="236" class="b" font-size="7.5" fill="#7A5234">Royalty</text><rect x="58" y="230" width="6" height="6" fill="#5A3418"/><text x="67" y="236" class="b" font-size="7.5" fill="#7A5234">License fee</text><line x1="140" y1="224.5" x2="386" y2="224.5" stroke="#E0D0A8"/><rect x="150" y="213" width="36" height="6" fill="#E6A91F"/><rect x="150" y="219" width="36" height="5" fill="#5A3418"/><text x="168" y="209" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$100K</text><text x="168" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2027</text><rect x="198" y="197" width="36" height="22" fill="#E6A91F"/><rect x="198" y="219" width="36" height="5" fill="#5A3418"/><text x="216" y="193" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$250K</text><text x="216" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2028</text><rect x="246" y="186" width="36" height="33" fill="#E6A91F"/><rect x="246" y="219" width="36" height="5" fill="#5A3418"/><text x="264" y="182" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$350K</text><text x="264" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2029</text><rect x="294" y="176" width="36" height="43" fill="#E6A91F"/><rect x="294" y="219" width="36" height="5" fill="#5A3418"/><text x="312" y="172" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$450K</text><text x="312" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2030</text><rect x="342" y="154" width="36" height="65" fill="#E6A91F"/><rect x="342" y="219" width="36" height="5" fill="#5A3418"/><text x="360" y="150" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$650K</text><text x="360" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2031</text></svg></div>
+      <article class="wk-panel" id="wk-licensing" role="tabpanel" aria-labelledby="wkt-licensing">
         <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/licensing-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample licensing proposal: what the partner is guaranteed, expected and could earn."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/licensing-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample licensing proposal: what the partner is guaranteed, expected and could earn."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/licensing-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal section on what the deal pays: three forecasts to pick from and a sales slider."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/licensing-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal chart of what the partner is paid each year, with the royalty steps under it."></button>
+          </div>
+        </div>
+        <div class="wk-text">
           <p class="tag">Story Stack for a licensing partner</p>
           <h3>A licensing proposal with a working royalty model</h3>
           <dl>
@@ -374,13 +399,16 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-    </div>
-    <details class="more-work">
-      <summary>Show three more samples</summary>
-      <div class="cases">
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample 13-week cash forecast with four summary figures and a weekly cash line above a cash floor. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">13-WEEK CASH FORECAST</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><rect x="14" y="34" width="66" height="16" rx="8" fill="#5A3418"/><text x="47.0" y="45" class="b" font-size="8" fill="#FBF4E4" text-anchor="middle" font-weight="600">Consolidated</text><rect x="84.5" y="34.5" width="45" height="15" rx="7.5" fill="none" stroke="#E0D0A8"/><text x="107.0" y="45" class="b" font-size="8" fill="#7A5234" text-anchor="middle" font-weight="500">Brand A</text><rect x="134.5" y="34.5" width="45" height="15" rx="7.5" fill="none" stroke="#E0D0A8"/><text x="157.0" y="45" class="b" font-size="8" fill="#7A5234" text-anchor="middle" font-weight="500">Brand B</text><text x="386" y="45" class="m" font-size="7.5" fill="#7A5234" text-anchor="end">13 weeks from 4 Jan</text><rect x="14.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="23" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">CASH TODAY</text><text x="23" y="89" class="d" font-size="15" fill="#5A3418">$842K</text><text x="23" y="99" class="b" font-size="7" fill="#7A5234">reconciled balances</text><rect x="109.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="118" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">LOW POINT</text><text x="118" y="89" class="d" font-size="15" fill="#5A3418">$310K</text><text x="118" y="99" class="b" font-size="7" fill="#7A5234">week 9</text><rect x="204.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="213" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">WEEK 13</text><text x="213" y="89" class="d" font-size="15" fill="#5A3418">$560K</text><text x="213" y="99" class="b" font-size="7" fill="#7A5234">closing cash</text><rect x="299.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="308" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">13-WEEK NET</text><text x="308" y="89" class="d" font-size="15" fill="#5A3418">($282K)</text><text x="308" y="99" class="b" font-size="7" fill="#7A5234">receipts less spend</text><line x1="44" y1="222.0" x2="386" y2="222.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="224.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$0</text><line x1="44" y1="173.0" x2="386" y2="173.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="175.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$500K</text><line x1="44" y1="124.0" x2="386" y2="124.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="126.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$1.0M</text><line x1="44" y1="197.5" x2="386" y2="197.5" stroke="#C7792B" stroke-width="1" stroke-dasharray="3 3"/><text x="386" y="206.5" class="b" font-size="7" fill="#A05F1F" text-anchor="end">cash floor $250K</text><polygon points="44,222.0 44.0,139.5 70.3,144.6 96.6,151.4 122.9,147.5 149.2,159.3 175.5,167.1 201.8,175.9 228.2,182.8 254.5,187.7 280.8,191.6 307.1,184.8 333.4,177.9 359.7,172.0 386.0,167.1 386,222.0" fill="#E6A91F" opacity=".16"/><polyline points="44.0,139.5 70.3,144.6 96.6,151.4 122.9,147.5 149.2,159.3 175.5,167.1 201.8,175.9 228.2,182.8 254.5,187.7 280.8,191.6 307.1,184.8 333.4,177.9 359.7,172.0 386.0,167.1" fill="none" stroke="#5A3418" stroke-width="1.6" stroke-linejoin="round"/><circle cx="44.0" cy="139.5" r="1.6" fill="#5A3418"/><circle cx="70.3" cy="144.6" r="1.6" fill="#5A3418"/><circle cx="96.6" cy="151.4" r="1.6" fill="#5A3418"/><circle cx="122.9" cy="147.5" r="1.6" fill="#5A3418"/><circle cx="149.2" cy="159.3" r="1.6" fill="#5A3418"/><circle cx="175.5" cy="167.1" r="1.6" fill="#5A3418"/><circle cx="201.8" cy="175.9" r="1.6" fill="#5A3418"/><circle cx="228.2" cy="182.8" r="1.6" fill="#5A3418"/><circle cx="254.5" cy="187.7" r="1.6" fill="#5A3418"/><circle cx="280.8" cy="191.6" r="3" fill="#E6A91F" stroke="#5A3418" stroke-width="1"/><circle cx="307.1" cy="184.8" r="1.6" fill="#5A3418"/><circle cx="333.4" cy="177.9" r="1.6" fill="#5A3418"/><circle cx="359.7" cy="172.0" r="1.6" fill="#5A3418"/><circle cx="386.0" cy="167.1" r="1.6" fill="#5A3418"/><text x="48.0" y="134.5" class="m" font-size="7.5" fill="#5A3418">$842K</text><text x="280.8" y="184.6" class="m" font-size="7.5" fill="#5A3418" text-anchor="middle">$310K</text><text x="70.3" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 1</text><text x="175.5" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 5</text><text x="280.8" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 9</text><text x="386.0" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="end">Wk 13</text></svg></div>
+      <article class="wk-panel" id="wk-cash" role="tabpanel" aria-labelledby="wkt-cash">
         <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Daily cash walk: ending cash by day for 26 weeks against the minimum cash line."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Season buys: what is ordered, what is planned and when each factory is paid."></button>
+          </div>
+        </div>
+        <div class="wk-text">
           <p class="tag">Base Stack</p>
           <h3>A 13-week cash forecast tied to production and inventory</h3>
           <dl>
@@ -390,10 +418,12 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample month-end close tracker with a progress bar, entity tabs and tasks showing prepared and reviewed sign-offs. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">MONTH-END CLOSE</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><text x="14" y="46" class="d" font-size="13" fill="#5A3418">March close</text><text x="386" y="42" class="b" font-size="8" fill="#5A3418" text-anchor="end" font-weight="600">41 of 52 done</text><rect x="286" y="47" width="100" height="4" rx="2" fill="#F3E7CB"/><rect x="286" y="47" width="79" height="4" rx="2" fill="#E6A91F"/><text x="14" y="67" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Entity A</text><text x="56.8" y="67" class="m" font-size="7.5" fill="#7A5234">18/22</text><text x="96" y="67" class="b" font-size="8.5" fill="#7A5234" font-weight="600">Entity B</text><text x="138.8" y="67" class="m" font-size="7.5" fill="#7A5234">16/21</text><text x="178" y="67" class="b" font-size="8.5" fill="#7A5234" font-weight="600">Consolidation</text><text x="243.8" y="67" class="m" font-size="7.5" fill="#7A5234">7/9</text><line x1="14" y1="74.5" x2="386" y2="74.5" stroke="#E0D0A8"/><rect x="14" y="73" width="66" height="2" fill="#5A3418"/><rect x="14.5" y="84.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="97" r="3.5" fill="#E6A91F"/><text x="38" y="100" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Bank reconciliations</text><text x="196" y="100" class="m" font-size="7.5" fill="#7A5234">Day 1</text><circle cx="248" cy="97" r="2.6" fill="#5A3418"/><text x="255" y="100" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="97" r="2.6" fill="#5A3418"/><text x="325" y="100" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Reviewed</text><rect x="14.5" y="115.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="128" r="3.5" fill="#E6A91F"/><text x="38" y="131" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Inventory roll-forward</text><text x="196" y="131" class="m" font-size="7.5" fill="#7A5234">Day 1</text><circle cx="248" cy="128" r="2.6" fill="#5A3418"/><text x="255" y="131" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="128" r="2.6" fill="#5A3418"/><text x="325" y="131" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Reviewed</text><rect x="14.5" y="146.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="159" r="3" fill="none" stroke="#E6A91F" stroke-width="1.4"/><text x="38" y="162" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Accruals and prepaids</text><text x="196" y="162" class="m" font-size="7.5" fill="#7A5234">Day 2</text><circle cx="248" cy="159" r="2.6" fill="#5A3418"/><text x="255" y="162" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="159" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="162" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text><rect x="14.5" y="177.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="190" r="3" fill="none" stroke="#E6A91F" stroke-width="1.4"/><text x="38" y="193" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Revenue cut-off</text><text x="196" y="193" class="m" font-size="7.5" fill="#7A5234">Day 2</text><circle cx="248" cy="190" r="2.6" fill="#5A3418"/><text x="255" y="193" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="190" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="193" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text><rect x="14.5" y="208.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="221" r="3" fill="none" stroke="#7A5234" stroke-width="1.4"/><text x="38" y="224" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Flux review</text><text x="196" y="224" class="m" font-size="7.5" fill="#7A5234">Day 3</text><circle cx="248" cy="221" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="255" y="224" class="b" font-size="7.5" fill="#A98B6B">Prepared</text><circle cx="318" cy="221" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="224" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text></svg></div>
+      <article class="wk-panel" id="wk-close" role="tabpanel" aria-labelledby="wkt-close">
         <div>
-          <p class="tag">Month-end close</p>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/close-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close tracker: tasks done by business day, a task list with prepared and reviewed sign-offs, and days to close by month."></button>
+        </div>
+        <div class="wk-text">
+          <p class="tag">Redrawn from a client project</p>
           <h3>A close tracker for a two-entity month-end</h3>
           <dl>
             <div><dt>The problem</dt><dd>Month-end close took 20 to 25 days.</dd></div>
@@ -402,10 +432,12 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample system map: six separate tools before, and one system after, with a central database fed by orders, suppliers and payables and read by the books, forecasts and dashboards."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SYSTEM MAP</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><defs><marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6z" fill="#7A5234"/></marker></defs><text x="14" y="44" class="m" font-size="7.5" fill="#7A5234" letter-spacing="1">BEFORE</text><text x="14" y="60" class="d" font-size="13" fill="#5A3418">6 tools</text><rect x="14.5" y="70.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="82" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Inventory software</text><rect x="14.5" y="98.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="110" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">ERP</text><rect x="14.5" y="125.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="137" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Commissions sheet</text><rect x="14.5" y="153.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="165" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Production records</text><rect x="14.5" y="180.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="192" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Quality records</text><rect x="14.5" y="208.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="220" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Scorecards</text><line x1="127" y1="148" x2="145" y2="148" stroke="#7A5234" stroke-width="1.4" marker-end="url(#ar)"/><text x="154" y="44" class="m" font-size="7.5" fill="#7A5234" letter-spacing="1">AFTER</text><text x="154" y="60" class="d" font-size="13" fill="#5A3418">1 system</text><rect x="154.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="189" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Orders</text><text x="189" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">web and wholesale</text><rect x="235.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="270" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Suppliers</text><text x="270" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">co-packers, vendors</text><rect x="316.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="351" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Payables</text><text x="351" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">bills and spend</text><rect x="154.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="189" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Books</text><text x="189" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">two entities</text><rect x="235.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="270" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Forecasts</text><text x="270" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">cash and demand</text><rect x="316.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="351" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Dashboards</text><text x="351" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">live, by team</text><rect x="196" y="126" width="148" height="44" rx="7" fill="#5A3418"/><text x="270" y="144" class="d" font-size="11.5" fill="#FBF4E4" text-anchor="middle">Central database</text><text x="270" y="158" class="b" font-size="7.2" fill="#F1E4C8" text-anchor="middle">warehouse · production · quality</text><line x1="189" y1="100" x2="236" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="236" y1="171" x2="189" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="270" y1="100" x2="270" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="270" y1="171" x2="270" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="351" y1="100" x2="304" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="304" y1="171" x2="351" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/></svg></div>
+      <article class="wk-panel" id="wk-map" role="tabpanel" aria-labelledby="wkt-map">
         <div>
-          <p class="tag">Short Stack</p>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="System map: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
+        </div>
+        <div class="wk-text">
+          <p class="tag">Short Stack, redrawn from a client project</p>
           <h3>Six tools consolidated into one system</h3>
           <dl>
             <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
@@ -414,8 +446,8 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-      </div>
-    </details>
+    </div>
+    <p class="wk-more">The live versions are interactive. We walk you through them after an intro call. <a href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></p>
   </div>
 </section>
 
@@ -565,20 +597,17 @@ details.addon[open] .ad-btn::after{content:"\2212"}
     <details class="addon tops">
       <summary>
         <svg class="ad-ic" viewBox="10 26 56 56" aria-hidden="true" shape-rendering="crispEdges"><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/></svg><h3>Toppings</h3><span class="ad-kind">Add-ons</span>
-        <span class="ad-p">Ten extras for when you need them.</span>
-        <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+7 more</span></span>
-        <span class="ad-btn"><span class="when-closed">See all ten</span><span class="when-open">Show fewer</span></span>
+        <span class="ad-p">Seven extras for when you need them.</span>
+        <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+4 more</span></span>
+        <span class="ad-btn"><span class="when-closed">See all seven</span><span class="when-open">Show fewer</span></span>
       </summary>
       <ul>
         <li><span><b>Fresh Batch:</b> your story re-cut for a new audience</span></li>
         <li><span><b>Made to Order:</b> something your business needs that is not on the menu, built on the stack you already have</span></li>
         <li>Automated daily cash forecast</li>
         <li>Continuous close setup, so the books stay current all month</li>
-        <li>Margin by product and channel</li>
-        <li>Licensing or partnership deal model</li>
-        <li>280E and other tax scenario models</li>
+        <li>Tax scenario models, including 280E</li>
         <li>ERP selection and rollout support</li>
-        <li>Team training on the new system</li>
         <li>Bookkeeping cleanup and monthly bookkeeping</li>
       </ul>
     </details>
@@ -628,7 +657,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
     <div class="qa">
       <details open><summary>Is this a pitch deck?</summary><p>No. A deck gets read. This is a live page your audience moves through, with current numbers and support behind every figure.</p></details>
       <details><summary>Who is it for?</summary><p>Whoever needs to say yes: investors, lenders, licensing partners, retail buyers, acquirers and boards. The story changes with the audience. The numbers underneath stay the same.</p></details>
-      <details><summary>Can we see one?</summary><p>Yes. We share samples after an intro call.</p></details>
+      <details><summary>Can we see one?</summary><p>Yes. <a href="https://pitch.flapjackfinance.com/">Our own pitch</a> is open to anyone, and <a href="#work">Work</a> shows screens from sample builds. We walk you through the live samples after an intro call.</p></details>
       <details><summary>Does this replace QuickBooks?</summary><p>Usually not. QuickBooks stays as your books, and we build the reporting and forecasting on top of it.</p></details>
       <details><summary>What if our books aren't clean?</summary><p>That's common. The Short Stack can start either way, and it tells you whether the books are ready. A build needs reliable books underneath it, so if cleanup is needed it comes first, as a separate quoted engagement with a bookkeeper we work with. After that, monthly bookkeeping is strongly recommended so the books stay clean. Very early-stage companies with simple operations may be able to automate it fully instead.</p></details>
       <details><summary>What does it work with?</summary><p>QuickBooks Online, NetSuite and Sage Intacct for accounting, plus sales and payables tools such as Shopify, WooCommerce and Bill.com.</p></details>
@@ -710,7 +739,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
 
 </main>
 
-<dialog class="zoom" aria-label="Enlarged sample">
+<dialog class="zoom" aria-label="Enlarged picture">
   <div class="zoom-bar"><span>Illustrative data</span><button type="button" class="zoom-x">Close</button></div>
   <div class="zoom-in"></div>
 </dialog>
@@ -746,22 +775,37 @@ details.addon[open] .ad-btn::after{content:"\2212"}
     });
   });
 })();
+/* Selected work: one sample at a time, a strip of screens for each, and a tap to enlarge. Without this script every sample shows. */
 (function () {
+  var wk = document.querySelector('.wk'); if (!wk) return;
+  var tabs = [].slice.call(wk.querySelectorAll('[role="tab"]')), panels = [].slice.call(wk.querySelectorAll('.wk-panel'));
+  function pick(i, focus) {
+    tabs.forEach(function (t, j) { var on = j === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(i); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+  wk.classList.add('js'); pick(0);
+  wk.querySelectorAll('.wk-thumbs').forEach(function (row) {
+    var main = row.parentNode.querySelector('.shot img');
+    row.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var im = b.querySelector('img'); main.src = im.src; main.alt = im.alt;
+      row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    });
+  });
   var dialog = document.querySelector('dialog.zoom');
   if (!dialog || !dialog.showModal) return;
   var holder = dialog.querySelector('.zoom-in');
-  document.querySelectorAll('.case .shot').forEach(function (shot) {
-    shot.setAttribute('role', 'button');
-    shot.setAttribute('aria-label', 'Enlarge this sample');
-    shot.tabIndex = 0;
-    function open() {
-      holder.textContent = '';
-      holder.appendChild(shot.querySelector('svg').cloneNode(true));
-      dialog.showModal();
-    }
-    shot.addEventListener('click', open);
-    shot.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+  wk.querySelectorAll('.shot').forEach(function (shot) {
+    shot.addEventListener('click', function () {
+      var im = shot.querySelector('img').cloneNode(); im.removeAttribute('loading');
+      holder.textContent = ''; holder.appendChild(im); dialog.showModal();
     });
   });
   dialog.addEventListener('click', function (e) {
