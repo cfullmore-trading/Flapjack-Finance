@@ -16,9 +16,9 @@ database setup and the private dashboard live in the flapjack-demo repository. A
 same script to be counted. The footer line on each page says the site keeps this log.
 
 ## Adding a search page
-Do not add it to the footer or the menu. Put it in its own folder, then:
-1. Add a card for it on `guides/index.html`, under the right topic.
-2. Add its address to `sitemap.xml`.
-3. Link to it from one or two related pages.
+Put it in its own folder, then:
+1. **A guide** (calculator, checklist, example): add it to the right industry shelf on `guides/index.html`. A guide can sit on more than one shelf.
+2. **A service:** add it to the Services menu. **An industry:** add it to the Industries menu and give it a shelf on `guides/index.html`.
+3. Add its address to `sitemap.xml`, and link to it from one or two related pages.
 
-Only a new service goes in the Services menu, which is repeated in each page's `index.html`.
+The menus are repeated in each page's `index.html`. The Industries menu shows up to three guides per industry, and the rest are on the Guides page. Do not add search pages to the footer.
