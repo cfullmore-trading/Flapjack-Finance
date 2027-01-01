@@ -50,7 +50,8 @@ a{color:inherit}
 .hero{background:var(--maple);color:var(--cream);position:relative;overflow:hidden}
 .promo{display:block;padding:10px 20px;background:var(--gold);color:#3E2410;font-size:15.5px;line-height:1.35;text-align:center;text-decoration:none}
 .promo[hidden]{display:none}
-@media (max-width:479px){.promo b{display:block}}
+.promo i{font-style:normal}.promo .sm{display:none}
+@media (max-width:479px){.promo{padding:12px 8px;font-size:clamp(12px,3.75vw,15px);white-space:nowrap}.promo .lg{display:none}.promo .sm{display:inline}}
 .promo b{font-family:var(--display);font-weight:600}
 .promo span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
 .promo:hover span{text-decoration-color:currentColor}
@@ -109,7 +110,7 @@ a{color:inherit}
 @media (min-width:1040px){.nav-links{display:flex}}
 @media (min-width:860px){.nav{padding-block:16px}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
-<a class="promo" id="promo" href="apply/" hidden><span><b>One Story Stack, on the house.</b> Apply by January 22.</span></a>
+<a class="promo" id="promo" href="apply/" hidden><span><b>One Story Stack, on the house.</b> Apply by <i class="lg">January</i><i class="sm">Jan</i> 22.</span></a>
 <div class="topbar">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
