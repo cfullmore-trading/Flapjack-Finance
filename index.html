@@ -339,8 +339,12 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .zoom-x{min-height:40px;padding:0 16px;border:1.5px solid var(--maple);border-radius:8px;background:none;color:var(--maple);font:600 15px var(--display);cursor:pointer}
 .zoom-in{overflow-x:auto}
 .zoom-in img{display:block;width:100%;min-width:760px;height:auto}
-.wk-text .tag{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-.wk-text h3{margin-top:8px;font-size:24px;line-height:1.2;max-width:22ch}
+.comes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.comes span{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.comes a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:6px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.comes a:hover{color:var(--cream)}
+.comes em{flex-basis:100%;font-style:normal;font-size:14.5px;line-height:1.4;color:var(--ink-soft)}
+.wk-text h3{margin-top:12px;font-size:24px;line-height:1.2;max-width:22ch}
 .wk-text dl{display:grid;gap:12px;margin:16px 0 0}
 .wk-text dt{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
 .wk-text dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;max-width:44ch}
@@ -371,7 +375,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </div>
         </div>
         <div class="wk-text">
-          <p class="tag">Story Stack</p>
+          <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Also part of the Full Stack.</em></p>
           <h3>A live investor story backed by the model and data room</h3>
           <dl>
             <div><dt>The problem</dt><dd>The company was preparing a raise and needed its numbers to hold up with investors.</dd></div>
@@ -390,7 +394,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </div>
         </div>
         <div class="wk-text">
-          <p class="tag">Story Stack for a licensing partner</p>
+          <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Built for a licensing partner. Also part of the Full Stack.</em></p>
           <h3>A licensing proposal with a working royalty model</h3>
           <dl>
             <div><dt>The problem</dt><dd>A brand was competing for a license and needed to show the partner what the deal could pay.</dd></div>
@@ -409,7 +413,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </div>
         </div>
         <div class="wk-text">
-          <p class="tag">Base Stack</p>
+          <p class="comes"><span>Comes with</span><a href="#base-stack">Base Stack</a><em>Also part of the Full Stack.</em></p>
           <h3>A 13-week cash forecast tied to production and inventory</h3>
           <dl>
             <div><dt>The problem</dt><dd>The business needed to see how production runs and inventory buys would move cash, week by week.</dd></div>
@@ -420,10 +424,14 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
       </article>
       <article class="wk-panel" id="wk-close" role="tabpanel" aria-labelledby="wkt-close">
         <div>
-          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/close-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close tracker: tasks done by business day, a task list with prepared and reviewed sign-offs, and days to close by month."></button>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/close-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close for the sample brand: tasks done, what is due today, what is waiting on review and the day the close will finish."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/close-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close for the sample brand: tasks done, what is due today, what is waiting on review and the day the close will finish."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/close-2.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Close checklist by entity: each task with its owner, due day, prepared and reviewed sign-offs and workpaper, beside days to close by month."></button>
+          </div>
         </div>
         <div class="wk-text">
-          <p class="tag">Redrawn from a client project</p>
+          <p class="comes"><span>Comes with</span><a href="#full-stack">Full Stack</a></p>
           <h3>A close tracker for a two-entity month-end</h3>
           <dl>
             <div><dt>The problem</dt><dd>Month-end close took 20 to 25 days.</dd></div>
@@ -434,10 +442,10 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
       </article>
       <article class="wk-panel" id="wk-map" role="tabpanel" aria-labelledby="wkt-map">
         <div>
-          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="System map: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="System map for the sample brand: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
         </div>
         <div class="wk-text">
-          <p class="tag">Short Stack, redrawn from a client project</p>
+          <p class="comes"><span>Comes with</span><a href="#short-stack">Short Stack</a><em>Every engagement starts here.</em></p>
           <h3>Six tools consolidated into one system</h3>
           <dl>
             <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
@@ -447,7 +455,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
         </div>
       </article>
     </div>
-    <p class="wk-more">The live versions are interactive. We walk you through them after an intro call. <a href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></p>
+    <p class="wk-more">The pitch, the proposal and the operating model are live and interactive. We walk you through them after an intro call. <a href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></p>
   </div>
 </section>
 
@@ -518,7 +526,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
     <p class="label">Projects</p>
     <h2 class="big" id="projects-h">Fixed scope, fixed fee</h2>
     <p class="sub">Scope and fee are agreed before work starts.</p>
-    <article class="card first">
+    <article class="card first" id="short-stack">
       <div class="first-main">
         <p class="stepline">Start here · Required</p>
         <h3>Short Stack</h3>
@@ -548,7 +556,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
       </ul>
     </div>
     <div class="cards">
-      <article class="card">
+      <article class="card" id="base-stack">
         <h3>Base Stack</h3>
         <p class="kind">The numbers</p>
         <p class="best">Best when your numbers need work.</p>
@@ -559,7 +567,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
           <li>Tied to the production and inventory plan</li>
         </ul>
       </article>
-      <article class="card">
+      <article class="card" id="story-stack">
         <h3>Story Stack</h3>
         <p class="kind">The live story</p>
         <p class="best">Best when your numbers already hold up.</p>
@@ -571,7 +579,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
           <li>A rehearsal session before you present</li>
         </ul>
       </article>
-      <article class="card">
+      <article class="card" id="full-stack">
         <h3>Full Stack</h3>
         <p class="kind">Base Stack + Story Stack</p>
         <p class="best">Best when you need both.</p>
