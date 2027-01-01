@@ -359,12 +359,45 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
     <p class="sub">Real projects, rebuilt with a sample brand and illustrative figures. Tap a picture to enlarge it.</p>
     <div class="wk">
       <div class="wk-tabs" role="tablist" aria-label="Samples">
-        <button type="button" role="tab" id="wkt-pitch" aria-controls="wk-pitch" aria-selected="true">Investor pitch</button>
-        <button type="button" role="tab" id="wkt-licensing" aria-controls="wk-licensing" aria-selected="false">Licensing proposal</button>
+        <button type="button" role="tab" id="wkt-map" aria-controls="wk-map" aria-selected="true">System map</button>
         <button type="button" role="tab" id="wkt-cash" aria-controls="wk-cash" aria-selected="false">Cash forecast</button>
+        <button type="button" role="tab" id="wkt-pitch" aria-controls="wk-pitch" aria-selected="false">Investor pitch</button>
+        <button type="button" role="tab" id="wkt-licensing" aria-controls="wk-licensing" aria-selected="false">Licensing proposal</button>
         <button type="button" role="tab" id="wkt-close" aria-controls="wk-close" aria-selected="false">Month-end close</button>
-        <button type="button" role="tab" id="wkt-map" aria-controls="wk-map" aria-selected="false">System map</button>
       </div>
+      <article class="wk-panel" id="wk-map" role="tabpanel" aria-labelledby="wkt-map">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="System map for the sample brand: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#short-stack">Short Stack</a><em>Every engagement starts here.</em></p>
+          <h3>Six tools consolidated into one system</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
+            <div><dt>What was built</dt><dd>One connected system. Orders, warehouse, production and quality feed a central database, and the books, forecasts and dashboards read from it.</dd></div>
+            <div><dt>The result</dt><dd>One source for production, inventory and cash.</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="wk-panel" id="wk-cash" role="tabpanel" aria-labelledby="wkt-cash">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Daily cash walk: ending cash by day for 26 weeks against the minimum cash line."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Season buys: what is ordered, what is planned and when each factory is paid."></button>
+          </div>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#base-stack">Base Stack</a><em>Also part of the Full Stack.</em></p>
+          <h3>A 13-week cash forecast tied to production and inventory</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>The business needed to see how production runs and inventory buys would move cash, week by week.</dd></div>
+            <div><dt>What was built</dt><dd>An operating model and 13-week cash forecast with a daily cash walk, by entity and consolidated.</dd></div>
+            <div><dt>The result</dt><dd>Cash low points show up 13 weeks ahead, measured against a set cash floor.</dd></div>
+          </dl>
+        </div>
+      </article>
       <article class="wk-panel" id="wk-pitch" role="tabpanel" aria-labelledby="wkt-pitch">
         <div>
           <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample pitch: the headline, a short summary and three key figures."></button>
@@ -403,25 +436,6 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
           </dl>
         </div>
       </article>
-      <article class="wk-panel" id="wk-cash" role="tabpanel" aria-labelledby="wkt-cash">
-        <div>
-          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
-          <div class="wk-thumbs">
-            <button type="button" aria-pressed="true"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
-            <button type="button" aria-pressed="false"><img src="img/work/cash-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Daily cash walk: ending cash by day for 26 weeks against the minimum cash line."></button>
-            <button type="button" aria-pressed="false"><img src="img/work/cash-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Season buys: what is ordered, what is planned and when each factory is paid."></button>
-          </div>
-        </div>
-        <div class="wk-text">
-          <p class="comes"><span>Comes with</span><a href="#base-stack">Base Stack</a><em>Also part of the Full Stack.</em></p>
-          <h3>A 13-week cash forecast tied to production and inventory</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>The business needed to see how production runs and inventory buys would move cash, week by week.</dd></div>
-            <div><dt>What was built</dt><dd>An operating model and 13-week cash forecast with a daily cash walk, by entity and consolidated.</dd></div>
-            <div><dt>The result</dt><dd>Cash low points show up 13 weeks ahead, measured against a set cash floor.</dd></div>
-          </dl>
-        </div>
-      </article>
       <article class="wk-panel" id="wk-close" role="tabpanel" aria-labelledby="wkt-close">
         <div>
           <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/close-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close for the sample brand: tasks done, what is due today, what is waiting on review and the day the close will finish."></button>
@@ -437,20 +451,6 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
             <div><dt>The problem</dt><dd>Month-end close took 20 to 25 days.</dd></div>
             <div><dt>What was built</dt><dd>A close tracker with every task by entity and business day, workpaper templates, and prepare and review sign-offs.</dd></div>
             <div><dt>The result</dt><dd>Close reduced to 3 to 5 days.</dd></div>
-          </dl>
-        </div>
-      </article>
-      <article class="wk-panel" id="wk-map" role="tabpanel" aria-labelledby="wkt-map">
-        <div>
-          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="System map for the sample brand: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
-        </div>
-        <div class="wk-text">
-          <p class="comes"><span>Comes with</span><a href="#short-stack">Short Stack</a><em>Every engagement starts here.</em></p>
-          <h3>Six tools consolidated into one system</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
-            <div><dt>What was built</dt><dd>One connected system. Orders, warehouse, production and quality feed a central database, and the books, forecasts and dashboards read from it.</dd></div>
-            <div><dt>The result</dt><dd>One source for production, inventory and cash.</dd></div>
           </dl>
         </div>
       </article>
