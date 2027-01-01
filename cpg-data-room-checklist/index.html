@@ -147,17 +147,49 @@ a{color:inherit}
 @media (min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <style>
-.tbl{margin-top:24px;overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#FFFDF7}
-.tbl table{width:100%;min-width:540px;border-collapse:collapse;font-size:15.5px}
-.tbl th,.tbl td{padding:11px 16px;text-align:right;border-bottom:1px solid var(--line)}
-.tbl th:first-child,.tbl td:first-child{text-align:left}
-.tbl th{font-weight:600;color:var(--ink-soft)}.tbl td{font-variant-numeric:tabular-nums}
-.tbl tr:last-child td{border-bottom:0}.tbl tr.sum td{font-weight:600;background:var(--oat)}
-.tbl.txt th,.tbl.txt td{text-align:left}
-@media (max-width:600px){.tbl table{min-width:0;font-size:12.5px;line-height:1.35}.tbl th,.tbl td{padding:10px 3px}.tbl th:first-child,.tbl td:first-child{padding-left:10px}.tbl th:last-child,.tbl td:last-child{padding-right:10px}.tbl.txt table{font-size:14px}.tbl.txt th,.tbl.txt td{padding:10px;vertical-align:top}}
-.prose p{margin-top:14px;max-width:66ch;font-size:17px}
+
+.ph .g{display:grid;gap:34px;align-items:center}.ph h1{max-width:16ch}
+.hc{min-width:0;max-width:560px;width:100%;padding:22px;border-radius:16px;background:var(--cream);color:var(--maple);box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hc h2{font-size:20px;line-height:1.25;max-width:none}.hc .n{margin-top:12px;font-size:14px;line-height:1.45;color:var(--ink-soft)}
+.led{margin:14px 0 0;font-size:15.5px}.led div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.led dt{margin:0}.led dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}.led .t{border:0;font-weight:600}
+.verd{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--maple);color:var(--cream)}.verd b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(25px,3vw,31px);line-height:1.15}.verd span{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--on-maple)}
+.ask2{display:grid;gap:0 48px;margin-top:24px}.ask2 li{padding-block:18px;border-top:1.5px dashed #D2BF90}.ask2 h3{font-size:20px;line-height:1.25}.ask2 p{margin-top:6px;font-size:16.5px;line-height:1.5;max-width:52ch}
+.stk{display:grid;gap:8px;margin-top:28px;max-width:980px}
+.stk li{position:relative;margin-inline:8px;padding:13px 18px 14px;background:var(--maple);color:var(--cream)}
+.stk li::before,.stk li::after{content:"";position:absolute;top:16px;bottom:16px;width:8px;background:inherit}.stk li::before{left:-8px}.stk li::after{right:-8px}
+.stk .a{width:72%;background:var(--gold);color:#3E2410}.stk .b{width:86%;background:#9C5A1C;color:#fff}
+.stk h3{font-size:20px;line-height:1.2}.stk p{margin-top:3px;font-size:16px;line-height:1.4}
+.split{display:grid;gap:18px 56px}.faqs{border-top:1px solid var(--line)}.oat .faqs,.oat .faqs details{border-color:#D9C79A}
+.faqs details{border-bottom:1px solid var(--line)}.faqs summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:13px 0;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3;cursor:pointer;list-style:none}
+.faqs summary::-webkit-details-marker{display:none}.faqs summary::after{content:"+";flex:none;font-family:var(--mono);font-size:22px;line-height:1;color:var(--ink-soft)}.faqs details[open] summary::after{content:"\2212"}.faqs details p{padding-bottom:20px;font-size:16.5px;line-height:1.55;max-width:64ch}
+.who2{display:grid;gap:22px 40px;align-items:center}.who2 img{display:block;width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.who2 p{margin-top:12px;font-size:17px;max-width:72ch}.who2 ul{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:18px}.who2 li{font-size:15px;line-height:1.4;max-width:24ch}.who2 li b{display:block;font-family:var(--display);font-weight:600;font-size:25px;line-height:1.2}
+.sw-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.sw-b button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--maple);font:600 15px/1.2 var(--body);cursor:pointer;text-align:left}.sw-b button:hover{border-color:var(--maple)}.sw-b button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.sw:not(.js) .sw-b{display:none}.sw .pn+.pn{margin-top:24px}.sw.js .pn+.pn{margin-top:0}.pn[hidden]{display:none}.pn h3{margin-top:16px;font-size:17px}.sw.js .pn h3{display:none}
+.bars{position:relative;display:flex;align-items:flex-end;gap:4px;height:170px;margin-top:38px;border-bottom:2px solid var(--maple)}
+.bars i{position:relative;flex:1;background:var(--maple)}.bars i.lo{background:#C0392B}.bars i b{position:absolute;left:50%;bottom:calc(100% + var(--g));transform:translateX(-50%);font:600 15px/1 var(--mono);white-space:nowrap}.bars i b::after{content:"";position:absolute;left:50%;top:calc(100% + 4px);height:calc(var(--g) - 6px);border-left:2px solid var(--maple)}
+.one{margin:0}.one img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.one figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.bars u{position:absolute;left:0;right:0;border-top:2px dashed var(--gold);text-decoration:none}
+.axis{display:flex;gap:4px;margin-top:5px}.axis span{flex:1;text-align:center;font:500 11px/1.2 var(--mono);color:var(--ink-soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13.5px;color:var(--ink-soft)}.key span::before{content:"";display:inline-block;width:14px;height:0;margin-right:7px;vertical-align:4px;border-top:2px dashed var(--gold)}
+.k2 span::before{width:0;height:16px;border-top:0;border-left:3px solid var(--gold);vertical-align:-3px}
+.read{margin-top:12px;font-size:16px;line-height:1.45}.read b{font-family:var(--display);font-weight:600}
+.yr{display:grid;gap:14px;margin-top:16px}.yr div{display:grid;grid-template-columns:54px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:15px}.yr em{position:relative;height:30px;font-style:normal;background:var(--oat)}.yr em i{position:absolute;inset:0 auto 0 0;background:var(--maple)}.yr em u{position:absolute;top:-5px;bottom:-5px;border-left:3px solid var(--gold)}.yr b{text-align:right;font-variant-numeric:tabular-nums}
+.line{position:relative;height:230px;margin-top:22px;border-bottom:2px solid var(--maple);border-left:2px solid var(--maple)}.line svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.line path{fill:none;stroke:#CDB98A;stroke-width:3;vector-effect:non-scaling-stroke}.line path.on{stroke:var(--maple);stroke-width:4.5}.line .fl{position:absolute;left:0;right:0;border-top:2px dashed var(--gold)}.line .dot{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#C0392B;border:2px solid var(--cream)}.line .tag{position:absolute;font:600 13px/1 var(--mono);transform:translate(-50%,12px);white-space:nowrap}
+.cmp{display:grid;gap:16px;margin-top:24px}.cmp>div{padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--cream)}.cmp h3{font-size:21px}.cmp .bar{display:flex;height:34px;margin-top:16px}.cmp .bar i{background:var(--maple)}.cmp .bar i.tx{background:#C0392B}.cmp .bar i.kp{background:var(--gold)}
+.ky{display:flex;gap:18px;margin-top:8px;font-size:13.5px;color:var(--ink-soft)}.ky span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--maple)}.ky .tx::before{background:#C0392B}.ky .kp::before{background:var(--gold)}
 .small{margin-top:14px;max-width:70ch;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
-.one{max-width:820px;margin:26px 0 0}.one img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.one figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.sec2 p.b{margin-top:14px;max-width:62ch;font-size:17px}
+.rule{display:grid;gap:0;margin-top:8px}.rule li{padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.45}.rule li:last-child{border:0;padding-bottom:0}.rule b{display:block;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.2}
+.sg{display:grid;gap:0 48px;margin-top:22px}.sg li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1.5px dashed #D2BF90;font-family:var(--display);font-weight:600;font-size:18.5px;line-height:1.3}.sg svg{display:block;width:28px;height:28px}
+.ck{display:grid;gap:26px 16px;margin-top:72px}.ck fieldset{position:relative;min-width:0;margin:0;padding:18px 20px 16px;border:0;border-radius:0 14px 14px 14px;background:var(--oat)}.ck legend{float:left;margin:-46px 0 0 -20px;padding:8px 16px;border-radius:10px 10px 0 0;background:var(--oat);font-family:var(--display);font-weight:600;font-size:18px;line-height:1.3}.ck legend em{font:500 13px var(--mono);color:var(--ink-soft);margin-left:8px}
+.ck .box{clear:both;display:grid}.ck label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;font-size:16.5px;line-height:1.4;cursor:pointer}.ck input{appearance:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--maple);border-radius:4px;background:#FFFDF7;cursor:pointer}.ck input:checked{background:var(--maple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath fill='%23F4C95D' d='M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z'/%3E%3C/svg%3E") center/100%}.ck input:checked+span{color:var(--ink-soft)}
+.prog{height:16px;margin-top:14px;background:var(--oat)}.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}.cnt{font-family:var(--display);font-weight:600;font-size:36px;line-height:1.1;margin-top:10px}.hc .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.hc .btns button,.hc .btns a{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border:1.5px solid var(--maple);border-radius:10px;background:none;color:var(--maple);font:600 15.5px var(--display);text-decoration:none;cursor:pointer}.nojs-hide{display:none}.js .nojs-hide{display:inline-flex}
+@media (min-width:640px){.ck{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:64px}.ck fieldset{align-self:stretch}.who2{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:639px){.ck{row-gap:64px}}
+@media (min-width:760px){.ask2,.cmp,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.stk li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;padding:18px 26px}.stk p{margin:0;font-size:17px}}
+@media (min-width:940px){.line{height:320px}.ph .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px}.hc{justify-self:end}.split{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.ck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.topbar,.foot,.ph .lead,.ph .act,.hc,.noprint,.end{display:none!important}.ph{background:none;color:#000;padding:0}.sec2:not(:first-child){display:none!important}.ph .label,.section .sub{display:none}.ph h1{font-size:26px;max-width:none}.section h2{display:none}.ck{grid-template-columns:1fr 1fr;row-gap:36px;margin-top:34px}.ck input{width:15px;height:15px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ck legend{margin-top:-38px;font-size:14px}.ck fieldset,.ck legend{background:none}.ck fieldset{border:1px solid #999;break-inside:avoid;padding:10px 14px}.ck legend{margin-left:-14px}.ck label{padding:3px 0;font-size:12px}.section{padding-block:10px}body{background:#fff}}
 </style>
 </head>
 <body>
@@ -204,39 +236,28 @@ a{color:inherit}
   </div>
 </div>
 <header class="ph">
-  <div class="wrap">
-    <p class="label">Free checklist</p>
-    <h1>Data room checklist for CPG brands</h1>
-    <p class="lead">What to have ready before investors, lenders or a buyer ask for it. It is written for companies that make and sell a physical product, so it goes further on cost, inventory and retail terms than a general startup list.</p>
-    <div class="act"><a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a><a class="more" href="https://pitch.flapjackfinance.com/">See our own pitch</a></div>
+  <div class="wrap g">
+    <div>
+      <p class="label">Free checklist</p>
+      <h1>Data room checklist for CPG brands</h1>
+      <p class="lead">34 things to have ready before investors, lenders or a buyer ask. Written for companies that make and sell a physical product, so it goes further on cost, inventory and retail terms than a general startup list.</p>
+      <div class="act"><a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a><a class="more" href="https://pitch.flapjackfinance.com/">See our own pitch</a></div>
+    </div>
+    <div class="hc" id="pr"><h2>Your data room</h2><p class="cnt" aria-live="polite"><span id="done">0</span> of 34 ready</p><div class="prog" aria-hidden="true"><i></i></div><div class="btns"><a href="#list">Start the checklist</a><button type="button" class="nojs-hide" id="print">Print it</button></div><p class="n">Tick what you have. Your ticks stay in this browser and are not sent to us.</p></div>
   </div>
 </header>
 <main>
-<section class="section">
-  <div class="wrap">
-    <h2>The checklist</h2>
-    <p class="sub">You may not need every file, and an investor may ask for more. If one does not apply, say so in the folder instead of leaving it empty.</p>
-    <div class="room"><div><h3>1. Company</h3><ul><li><span>Formation documents and good standing</span></li><li><span>Ownership (cap table), including options and notes</span></li><li><span>Earlier investment documents</span></li><li><span>Board minutes and consents</span></li><li><span>Team, roles and key agreements</span></li></ul></div><div><h3>2. Financials</h3><ul><li><span>Monthly profit and loss, balance sheet and cash flow, at least two years</span></li><li><span>This year against budget</span></li><li><span>Forecast with its assumptions shown</span></li><li><span>Debt, credit lines and terms</span></li><li><span>Tax returns and any open notices</span></li></ul></div><div><h3>3. Product cost</h3><ul><li><span>Bill of materials and landed cost by product</span></li><li><span>Supplier and co-packer agreements</span></li><li><span>Freight, duty and packaging costs</span></li><li><span>Minimum orders and lead times</span></li><li><span>Planned cost changes</span></li></ul></div><div><h3>4. Inventory</h3><ul><li><span>Units and value on hand, by location</span></li><li><span>Aging, expiry dates and write-offs</span></li><li><span>Open purchase orders and deposits</span></li><li><span>A count that ties to the books</span></li></ul></div><div><h3>5. Sales and margin</h3><ul><li><span>Sales by channel, product and account</span></li><li><span>Margin by channel after all deductions</span></li><li><span>Returns, discounts and promotions</span></li><li><span>Your largest customers and their share</span></li></ul></div><div><h3>6. Retail and wholesale</h3><ul><li><span>Retailer and distributor agreements</span></li><li><span>Trade spend, slotting and chargebacks</span></li><li><span>Door count and sell-through</span></li><li><span>Payment terms and overdue balances</span></li></ul></div><div><h3>7. Customers</h3><ul><li><span>Repeat purchase by month first bought</span></li><li><span>Cost to win a customer, by channel</span></li><li><span>Average order value over time</span></li><li><span>Reviews and complaint records</span></li></ul></div><div><h3>8. Legal and compliance</h3><ul><li><span>Trademarks, patents and licenses</span></li><li><span>Labels, testing and regulatory files</span></li><li><span>Insurance policies</span></li><li><span>Disputes, recalls and claims</span></li></ul></div></div>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><div id="list"></div><h2>The checklist</h2><p class="sub">Tick what you have. If something does not apply, say so in the folder instead of leaving it empty.</p><div class="ck" id="ck"><fieldset><legend>1. Company<em></em></legend><div class="box"><label><input type="checkbox"><span>Formation documents and good standing</span></label><label><input type="checkbox"><span>Ownership (cap table), with options and notes</span></label><label><input type="checkbox"><span>Earlier investment documents</span></label><label><input type="checkbox"><span>Board minutes and consents</span></label><label><input type="checkbox"><span>Team, roles and key agreements</span></label></div></fieldset><fieldset><legend>2. Financials<em></em></legend><div class="box"><label><input type="checkbox"><span>Monthly profit and loss, balance sheet and cash flow, at least two years</span></label><label><input type="checkbox"><span>This year against budget</span></label><label><input type="checkbox"><span>Forecast, with its assumptions shown</span></label><label><input type="checkbox"><span>Debt, credit lines and terms</span></label><label><input type="checkbox"><span>Tax returns and any open notices</span></label></div></fieldset><fieldset><legend>3. Product cost<em></em></legend><div class="box"><label><input type="checkbox"><span>Bill of materials and landed cost by product</span></label><label><input type="checkbox"><span>Supplier and co-packer agreements</span></label><label><input type="checkbox"><span>Freight, duty and packaging costs</span></label><label><input type="checkbox"><span>Minimum orders and lead times</span></label></div></fieldset><fieldset><legend>4. Inventory<em></em></legend><div class="box"><label><input type="checkbox"><span>Units and value on hand, by location</span></label><label><input type="checkbox"><span>Aging, expiry dates and write-offs</span></label><label><input type="checkbox"><span>Open purchase orders and deposits</span></label><label><input type="checkbox"><span>A count that ties to the books</span></label></div></fieldset><fieldset><legend>5. Sales and margin<em></em></legend><div class="box"><label><input type="checkbox"><span>Sales by channel, product and account</span></label><label><input type="checkbox"><span>Margin by channel, after all deductions</span></label><label><input type="checkbox"><span>Returns, discounts and promotions</span></label><label><input type="checkbox"><span>Your largest customers and their share</span></label></div></fieldset><fieldset><legend>6. Retail and wholesale<em></em></legend><div class="box"><label><input type="checkbox"><span>Retailer and distributor agreements</span></label><label><input type="checkbox"><span>Trade spend, slotting and chargebacks</span></label><label><input type="checkbox"><span>Door count and sell-through</span></label><label><input type="checkbox"><span>Payment terms and overdue balances</span></label></div></fieldset><fieldset><legend>7. Customers<em></em></legend><div class="box"><label><input type="checkbox"><span>Repeat purchase, by month first bought</span></label><label><input type="checkbox"><span>Cost to win a customer, by channel</span></label><label><input type="checkbox"><span>Average order value over time</span></label><label><input type="checkbox"><span>Reviews and complaint records</span></label></div></fieldset><fieldset><legend>8. Legal and compliance<em></em></legend><div class="box"><label><input type="checkbox"><span>Trademarks, patents and licenses</span></label><label><input type="checkbox"><span>Labels, testing and regulatory files</span></label><label><input type="checkbox"><span>Insurance policies</span></label><label><input type="checkbox"><span>Disputes, recalls and claims</span></label></div></fieldset></div></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>What investors notice first</h2>
-    <p class="sub">The files matter less than whether they agree with each other.</p>
-    <ul class="qs"><li><h3>Two versions of the same number</h3><p>Revenue in the pitch should match the books. If it does not, explain the difference in writing.</p></li><li><h3>Margin that leaves something out</h3><p>Show it after freight, trade spend, deductions and returns. They will work it out anyway.</p></li><li><h3>Inventory that does not tie</h3><p>If the count and the balance sheet disagree, every other number gets questioned.</p></li><li><h3>A forecast with no assumptions</h3><p>List what has to be true: price, volume, cost and timing.</p></li></ul>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><h2>Four things investors notice first</h2><p class="sub">The files matter less than whether they agree with each other.</p><ul class="ask2"><li><h3>Two versions of the same number</h3><p>Revenue in the pitch should match the books. If it does not, explain the difference in writing.</p></li><li><h3>Margin that leaves something out</h3><p>Show it after freight, trade spend, deductions and returns. They will work it out anyway.</p></li><li><h3>Inventory that does not tie</h3><p>If the count and the balance sheet disagree, every other number gets questioned.</p></li><li><h3>A forecast with no assumptions</h3><p>Say what has to be true: price, volume, cost and timing.</p></li></ul></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <h2>Setting it up</h2>
-    <div class="prose"><p>Number the folders and keep the same order as the checklist. Put a date in each file name. Give each person their own access, ask for an NDA before the first visit, and keep a list of what you have shared and with whom.</p><p>Put one person in charge of updates. Old files left next to new ones cause more questions than missing ones.</p></div><p class="small">This is a starting point, not legal advice. Ask your lawyer what to share, and when.</p>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><h2>Keeping it in order</h2><ul class="ask2"><li><h3>Name files the same way</h3><p>Number the folders like this checklist, and put a date in each file name.</p></li><li><h3>Control who gets in</h3><p>Give each person their own access, and ask for an NDA before the first visit.</p></li><li><h3>Keep a log</h3><p>Note what you shared, with whom and when.</p></li><li><h3>Put one person in charge</h3><p>Old files sitting next to new ones cause more questions than missing ones.</p></li></ul><p class="small">A starting point, not legal advice. Ask your lawyer what to share, and when.</p></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>Common questions</h2>
-    <div class="ans"><h3>When should we start the data room?</h3><p>Before you start pitching. The cost and inventory files usually take the longest, because they often need fixing first.</p><h3>What tool should we use?</h3><p>A dedicated data room tool lets you control access and see who opened what. A shared drive can work early on if you are careful with permissions.</p><h3>Should everything be open from the first meeting?</h3><p>Usually not. Many founders share a summary first and open the full room once there is serious interest. Ask your lawyer about customer and employee information.</p><h3>Can you build it for us?</h3><p>Yes. Supporting files are organized as part of every Story Stack, and a data room ready for diligence is part of the Full Stack. See <a href="/investor-pitch/">investor pitch and data room</a>.</p></div>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><div class="split"><h2>Common questions</h2><div class="faqs"><details open><summary>When should we start the data room?</summary><p>Before you start pitching. The cost and inventory files usually take the longest, because they often need fixing first.</p></details><details><summary>What tool should we use?</summary><p>A dedicated data room tool lets you control access and see who opened what. A shared drive can work early on if you are careful with permissions.</p></details><details><summary>Should everything be open from the first meeting?</summary><p>Usually not. Many founders share a summary first and open the full room once there is serious interest. Ask your lawyer about customer and employee information.</p></details><details><summary>Can you build it for us?</summary><p>Yes. Supporting files are organized as part of every Story Stack, and a data room ready for diligence is part of the Full Stack. See <a href="/investor-pitch/">investor pitch and data room</a>.</p></details></div></div></div>
 </section>
 <section class="section end">
   <div class="wrap">
@@ -246,6 +267,22 @@ a{color:inherit}
   </div>
 </section>
 </main>
+<script>
+(function () {
+  var c = [].slice.call(document.querySelectorAll('#ck input')), K = 'fj-dataroom', s = [];
+  document.documentElement.classList.add('js');
+  try { s = JSON.parse(localStorage.getItem(K)) || []; } catch (e) {}
+  function show() {
+    var n = c.filter(function (x) { return x.checked; }).length;
+    document.getElementById('done').textContent = n;
+    document.querySelector('.prog i').style.width = (n / c.length * 100) + '%';
+    document.querySelectorAll('#ck fieldset').forEach(function (f) { f.querySelector('em').textContent = f.querySelectorAll('input:checked').length + '/' + f.querySelectorAll('input').length; });
+  }
+  c.forEach(function (x, i) { x.checked = !!s[i]; x.addEventListener('change', function () { show(); try { localStorage.setItem(K, JSON.stringify(c.map(function (y) { return y.checked ? 1 : 0; }))); } catch (e) {} }); });
+  document.getElementById('print').addEventListener('click', function () { window.print(); });
+  show();
+})();
+</script>
 
 <style>
 .about .in a,.contact .lines a,.who a,.hero-cta a.more,.wk-more a,.ask-go,.foot a:not(.brand){display:inline-block;padding-block:12px;margin-block:-12px}

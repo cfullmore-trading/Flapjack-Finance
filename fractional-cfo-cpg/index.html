@@ -147,17 +147,49 @@ a{color:inherit}
 @media (min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <style>
-.tbl{margin-top:24px;overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#FFFDF7}
-.tbl table{width:100%;min-width:540px;border-collapse:collapse;font-size:15.5px}
-.tbl th,.tbl td{padding:11px 16px;text-align:right;border-bottom:1px solid var(--line)}
-.tbl th:first-child,.tbl td:first-child{text-align:left}
-.tbl th{font-weight:600;color:var(--ink-soft)}.tbl td{font-variant-numeric:tabular-nums}
-.tbl tr:last-child td{border-bottom:0}.tbl tr.sum td{font-weight:600;background:var(--oat)}
-.tbl.txt th,.tbl.txt td{text-align:left}
-@media (max-width:600px){.tbl table{min-width:0;font-size:12.5px;line-height:1.35}.tbl th,.tbl td{padding:10px 3px}.tbl th:first-child,.tbl td:first-child{padding-left:10px}.tbl th:last-child,.tbl td:last-child{padding-right:10px}.tbl.txt table{font-size:14px}.tbl.txt th,.tbl.txt td{padding:10px;vertical-align:top}}
-.prose p{margin-top:14px;max-width:66ch;font-size:17px}
+
+.ph .g{display:grid;gap:34px;align-items:center}.ph h1{max-width:16ch}
+.hc{min-width:0;max-width:560px;width:100%;padding:22px;border-radius:16px;background:var(--cream);color:var(--maple);box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hc h2{font-size:20px;line-height:1.25;max-width:none}.hc .n{margin-top:12px;font-size:14px;line-height:1.45;color:var(--ink-soft)}
+.led{margin:14px 0 0;font-size:15.5px}.led div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.led dt{margin:0}.led dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}.led .t{border:0;font-weight:600}
+.verd{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--maple);color:var(--cream)}.verd b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(25px,3vw,31px);line-height:1.15}.verd span{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--on-maple)}
+.ask2{display:grid;gap:0 48px;margin-top:24px}.ask2 li{padding-block:18px;border-top:1.5px dashed #D2BF90}.ask2 h3{font-size:20px;line-height:1.25}.ask2 p{margin-top:6px;font-size:16.5px;line-height:1.5;max-width:52ch}
+.stk{display:grid;gap:8px;margin-top:28px;max-width:980px}
+.stk li{position:relative;margin-inline:8px;padding:13px 18px 14px;background:var(--maple);color:var(--cream)}
+.stk li::before,.stk li::after{content:"";position:absolute;top:16px;bottom:16px;width:8px;background:inherit}.stk li::before{left:-8px}.stk li::after{right:-8px}
+.stk .a{width:72%;background:var(--gold);color:#3E2410}.stk .b{width:86%;background:#9C5A1C;color:#fff}
+.stk h3{font-size:20px;line-height:1.2}.stk p{margin-top:3px;font-size:16px;line-height:1.4}
+.split{display:grid;gap:18px 56px}.faqs{border-top:1px solid var(--line)}.oat .faqs,.oat .faqs details{border-color:#D9C79A}
+.faqs details{border-bottom:1px solid var(--line)}.faqs summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:13px 0;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3;cursor:pointer;list-style:none}
+.faqs summary::-webkit-details-marker{display:none}.faqs summary::after{content:"+";flex:none;font-family:var(--mono);font-size:22px;line-height:1;color:var(--ink-soft)}.faqs details[open] summary::after{content:"\2212"}.faqs details p{padding-bottom:20px;font-size:16.5px;line-height:1.55;max-width:64ch}
+.who2{display:grid;gap:22px 40px;align-items:center}.who2 img{display:block;width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.who2 p{margin-top:12px;font-size:17px;max-width:72ch}.who2 ul{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:18px}.who2 li{font-size:15px;line-height:1.4;max-width:24ch}.who2 li b{display:block;font-family:var(--display);font-weight:600;font-size:25px;line-height:1.2}
+.sw-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.sw-b button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--maple);font:600 15px/1.2 var(--body);cursor:pointer;text-align:left}.sw-b button:hover{border-color:var(--maple)}.sw-b button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.sw:not(.js) .sw-b{display:none}.sw .pn+.pn{margin-top:24px}.sw.js .pn+.pn{margin-top:0}.pn[hidden]{display:none}.pn h3{margin-top:16px;font-size:17px}.sw.js .pn h3{display:none}
+.bars{position:relative;display:flex;align-items:flex-end;gap:4px;height:170px;margin-top:38px;border-bottom:2px solid var(--maple)}
+.bars i{position:relative;flex:1;background:var(--maple)}.bars i.lo{background:#C0392B}.bars i b{position:absolute;left:50%;bottom:calc(100% + var(--g));transform:translateX(-50%);font:600 15px/1 var(--mono);white-space:nowrap}.bars i b::after{content:"";position:absolute;left:50%;top:calc(100% + 4px);height:calc(var(--g) - 6px);border-left:2px solid var(--maple)}
+.one{margin:0}.one img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.one figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.bars u{position:absolute;left:0;right:0;border-top:2px dashed var(--gold);text-decoration:none}
+.axis{display:flex;gap:4px;margin-top:5px}.axis span{flex:1;text-align:center;font:500 11px/1.2 var(--mono);color:var(--ink-soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13.5px;color:var(--ink-soft)}.key span::before{content:"";display:inline-block;width:14px;height:0;margin-right:7px;vertical-align:4px;border-top:2px dashed var(--gold)}
+.k2 span::before{width:0;height:16px;border-top:0;border-left:3px solid var(--gold);vertical-align:-3px}
+.read{margin-top:12px;font-size:16px;line-height:1.45}.read b{font-family:var(--display);font-weight:600}
+.yr{display:grid;gap:14px;margin-top:16px}.yr div{display:grid;grid-template-columns:54px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:15px}.yr em{position:relative;height:30px;font-style:normal;background:var(--oat)}.yr em i{position:absolute;inset:0 auto 0 0;background:var(--maple)}.yr em u{position:absolute;top:-5px;bottom:-5px;border-left:3px solid var(--gold)}.yr b{text-align:right;font-variant-numeric:tabular-nums}
+.line{position:relative;height:230px;margin-top:22px;border-bottom:2px solid var(--maple);border-left:2px solid var(--maple)}.line svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.line path{fill:none;stroke:#CDB98A;stroke-width:3;vector-effect:non-scaling-stroke}.line path.on{stroke:var(--maple);stroke-width:4.5}.line .fl{position:absolute;left:0;right:0;border-top:2px dashed var(--gold)}.line .dot{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#C0392B;border:2px solid var(--cream)}.line .tag{position:absolute;font:600 13px/1 var(--mono);transform:translate(-50%,12px);white-space:nowrap}
+.cmp{display:grid;gap:16px;margin-top:24px}.cmp>div{padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--cream)}.cmp h3{font-size:21px}.cmp .bar{display:flex;height:34px;margin-top:16px}.cmp .bar i{background:var(--maple)}.cmp .bar i.tx{background:#C0392B}.cmp .bar i.kp{background:var(--gold)}
+.ky{display:flex;gap:18px;margin-top:8px;font-size:13.5px;color:var(--ink-soft)}.ky span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--maple)}.ky .tx::before{background:#C0392B}.ky .kp::before{background:var(--gold)}
 .small{margin-top:14px;max-width:70ch;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
-.one{max-width:820px;margin:26px 0 0}.one img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.one figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.sec2 p.b{margin-top:14px;max-width:62ch;font-size:17px}
+.rule{display:grid;gap:0;margin-top:8px}.rule li{padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.45}.rule li:last-child{border:0;padding-bottom:0}.rule b{display:block;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.2}
+.sg{display:grid;gap:0 48px;margin-top:22px}.sg li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1.5px dashed #D2BF90;font-family:var(--display);font-weight:600;font-size:18.5px;line-height:1.3}.sg svg{display:block;width:28px;height:28px}
+.ck{display:grid;gap:26px 16px;margin-top:72px}.ck fieldset{position:relative;min-width:0;margin:0;padding:18px 20px 16px;border:0;border-radius:0 14px 14px 14px;background:var(--oat)}.ck legend{float:left;margin:-46px 0 0 -20px;padding:8px 16px;border-radius:10px 10px 0 0;background:var(--oat);font-family:var(--display);font-weight:600;font-size:18px;line-height:1.3}.ck legend em{font:500 13px var(--mono);color:var(--ink-soft);margin-left:8px}
+.ck .box{clear:both;display:grid}.ck label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;font-size:16.5px;line-height:1.4;cursor:pointer}.ck input{appearance:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--maple);border-radius:4px;background:#FFFDF7;cursor:pointer}.ck input:checked{background:var(--maple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath fill='%23F4C95D' d='M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z'/%3E%3C/svg%3E") center/100%}.ck input:checked+span{color:var(--ink-soft)}
+.prog{height:16px;margin-top:14px;background:var(--oat)}.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}.cnt{font-family:var(--display);font-weight:600;font-size:36px;line-height:1.1;margin-top:10px}.hc .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.hc .btns button,.hc .btns a{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border:1.5px solid var(--maple);border-radius:10px;background:none;color:var(--maple);font:600 15.5px var(--display);text-decoration:none;cursor:pointer}.nojs-hide{display:none}.js .nojs-hide{display:inline-flex}
+@media (min-width:640px){.ck{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:64px}.ck fieldset{align-self:stretch}.who2{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:639px){.ck{row-gap:64px}}
+@media (min-width:760px){.ask2,.cmp,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.stk li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;padding:18px 26px}.stk p{margin:0;font-size:17px}}
+@media (min-width:940px){.line{height:320px}.ph .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px}.hc{justify-self:end}.split{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.ck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.topbar,.foot,.ph .lead,.ph .act,.hc,.noprint,.end{display:none!important}.ph{background:none;color:#000;padding:0}.sec2:not(:first-child){display:none!important}.ph .label,.section .sub{display:none}.ph h1{font-size:26px;max-width:none}.section h2{display:none}.ck{grid-template-columns:1fr 1fr;row-gap:36px;margin-top:34px}.ck input{width:15px;height:15px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ck legend{margin-top:-38px;font-size:14px}.ck fieldset,.ck legend{background:none}.ck fieldset{border:1px solid #999;break-inside:avoid;padding:10px 14px}.ck legend{margin-left:-14px}.ck label{padding:3px 0;font-size:12px}.section{padding-block:10px}body{background:#fff}}
 </style>
 </head>
 <body>
@@ -204,53 +236,34 @@ a{color:inherit}
   </div>
 </div>
 <header class="ph">
-  <div class="wrap">
-    <p class="label">Fractional CFO</p>
-    <h1>Fractional CFO for CPG brands</h1>
-    <p class="lead">Senior finance help for consumer brands that are too complex for a bookkeeper and not ready for a full-time CFO. We work on cash, margin and inventory together, because in a product company they all draw on the same money.</p>
-    <div class="act"><a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a><a class="more" href="https://pitch.flapjackfinance.com/">See our own pitch</a></div>
+  <div class="wrap g">
+    <div>
+      <p class="label">Fractional CFO</p>
+      <h1>Fractional CFO for CPG brands</h1>
+      <p class="lead">Senior finance help for consumer brands that have outgrown a bookkeeper and are not ready for a full-time CFO. We look at cash, margin and inventory together, because in a product company they all draw on the same money.</p>
+      <div class="act"><a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a><a class="more" href="https://pitch.flapjackfinance.com/">See our own pitch</a></div>
+    </div>
+    <div class="hc"><h2>A retailer wants 6,000 units. Should you say yes?</h2><dl class="led"><div><dt>Order, at $5.00 a unit</dt><dd>$30,000</dd></div><div><dt>Trade spend and deductions, 12%</dt><dd>-$3,600</dd></div><div><dt>Product, landed</dt><dd>-$12,600</dd></div><div><dt>Freight to the retailer</dt><dd>-$1,500</dd></div><div><dt>Broker, 5%</dt><dd>-$1,500</dd></div><div class="t"><dt>What you keep</dt><dd>$10,800, or 36%</dd></div></dl><div class="verd"><b>Yes, if you can wait</b><span>You pay out $14,100 first, and get paid about 11 weeks later. Can your cash cover that?</span></div><p class="n">Illustrative figures. This is the kind of decision we work through with you.</p></div>
   </div>
 </header>
 <main>
-<section class="section">
-  <div class="wrap">
-    <h2>What a fractional CFO does for a CPG brand</h2>
-    <p class="sub">The work is less about reports and more about the decisions they support.</p>
-    <ul class="qs"><li><h3>Cash</h3><p>A forecast that shows the low week before it arrives, and what an inventory buy does to it.</p></li><li><h3>Margin by channel</h3><p>What you keep online, in wholesale and in retail, after trade spend, deductions, freight and returns.</p></li><li><h3>Inventory and production</h3><p>How much to buy and when, with the cash to pay for it. Landed cost that matches the books.</p></li><li><h3>Pricing and retail terms</h3><p>What a new account, a promotion or a price change does to margin before you agree to it.</p></li><li><h3>Month-end close</h3><p>Numbers you can use within days of month end, not weeks.</p></li><li><h3>Investors, lenders and the board</h3><p>Reporting that holds up to questions, and a pitch with a file behind every figure.</p></li></ul>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><h2>The questions we help you answer</h2><p class="sub">Reports are only useful if they help you decide something.</p><ul class="ask2"><li><h3>Can we afford this inventory buy?</h3><p>See the low week before it arrives, and what moving the order does to it.</p></li><li><h3>Which channel makes us money?</h3><p>What you keep online, in wholesale and in retail, after trade spend, deductions, freight and returns.</p></li><li><h3>What does this promotion cost us?</h3><p>What a price change, a discount or a new account does to margin before you agree to it.</p></li><li><h3>How much should we make, and when?</h3><p>Production and buying plans that match your sales, your stock and your cash.</p></li><li><h3>Why does the close take so long?</h3><p>A month-end you can rely on, within days instead of weeks.</p></li><li><h3>Are we ready to raise or borrow?</h3><p>Reporting that holds up to questions, with a file behind every figure.</p></li></ul></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>Signs you are ready</h2>
-    <p class="sub">You do not need all of these. Two or three is usually enough.</p>
-    <div class="room"><div><h3>Growth</h3><ul><li><span>You are moving from online into retail or wholesale</span></li><li><span>Inventory buys are getting larger than you can fund from sales</span></li><li><span>You are raising, borrowing or thinking about a sale</span></li></ul></div><div><h3>Numbers</h3><ul><li><span>The close takes weeks, or nobody trusts it</span></li><li><span>You cannot say what you keep from one order</span></li><li><span>Cash surprises you</span></li></ul></div></div>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><h2>Who does what</h2><p class="sub">The layers stack. Each one depends on the one below it.</p><ul class="stk"><li class="a"><h3>Fractional CFO</h3><p>What should we do next? Cash, pricing, growth and funding.</p></li><li class="b"><h3>Controller</h3><p>Are the numbers right? A close you can trust, on time every month.</p></li><li class="c"><h3>Bookkeeper</h3><p>What happened? Every sale, bill and payment recorded correctly.</p></li></ul></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <h2>Bookkeeper, controller or fractional CFO?</h2>
-    <p class="sub">They do different jobs, and many brands need more than one.</p>
-    <div class="tbl txt"><table><thead><tr><th scope="col">Role</th><th scope="col">Looks at</th><th scope="col">Best when</th></tr></thead><tbody><tr><td>Bookkeeper</td><td>What happened</td><td>Transactions need recording correctly</td></tr><tr><td>Controller</td><td>Whether it is right</td><td>The close is slow or unreliable</td></tr><tr><td>Fractional CFO</td><td>What happens next</td><td>Decisions about cash, growth or funding are on the table</td></tr></tbody></table></div>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><h2>Signs it is time</h2><p class="sub">You do not need all six. Two or three is usually enough.</p><ul class="sg"><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>You are moving from online into retail or wholesale</span></li><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>Inventory buys are bigger than you can fund from sales</span></li><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>You are raising, borrowing or thinking about a sale</span></li><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>The close takes weeks, or nobody trusts it</span></li><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>You cannot say what you keep from one order</span></li><li><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="10" height="10" fill="#5A3418"/><path fill="#F4C95D" d="M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z"/></svg><span>Cash keeps surprising you</span></li></ul></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>How we work</h2>
-    <p class="sub">Start small, and go further only if it helps.</p>
-    <ol class="steps"><li><h3>Short Stack</h3><b>$2,500, 1 week</b><p>Every engagement starts here. We check your close, reporting and systems, and give you written findings, a 90-day roadmap and the work we recommend. The fee is credited toward a build.</p></li><li><h3>Base Stack</h3><b>from $15,000, 4–6 weeks</b><p>Live cash and KPI dashboards and a 13-week cash forecast, tied to your production and inventory plan.</p></li><li><h3>Monthly plan</h3><b>quoted on the call</b><p>Care plan, finance lead or fractional CFO, depending on how much you need each month.</p></li></ol><p><a href="/#projects">See everything in each package</a></p>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><div class="who2"><img src="/img/principal.jpg?v=3" width="720" height="900" loading="lazy" alt="Christine Fullmore"><div><h2>Christine Fullmore leads every project</h2><p>Ten years running finance for product companies as a controller and interim CFO, including as the first finance hire. Production planning and inventory have been part of her job, not just the books. We work with consumer brands doing about $1M to $50M a year.</p><ul><li><b>3–5 days</b>month-end close, reduced from 20–25</li><li><b>6 into 1</b>tools consolidated for production, inventory and cash</li></ul></div></div></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <h2>Who does the work</h2>
-    <div class="prose"><p>Christine Fullmore leads every project. She has spent ten years running finance for product companies as a controller and interim CFO, including as the first finance hire. Production planning and inventory have been part of her job, not just the books.</p><p>We work with consumer brands doing about $1M to $50M a year in food and beverage, beauty, apparel, home and wellness.</p></div>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><h2>How it works and what it costs</h2><p class="sub">Scope and fee are agreed before work starts.</p><ol class="steps"><li><h3>Short Stack</h3><b>$2,500, 1 week</b><p>Every engagement starts here. We check your close, reporting and systems, and give you written findings, a 90-day roadmap and the work we recommend. The fee is credited toward a build.</p></li><li><h3>Base Stack</h3><b>from $15,000, 4–6 weeks</b><p>Live cash and KPI dashboards and a 13-week cash forecast, tied to your production and inventory plan.</p></li><li><h3>Monthly plan</h3><b>quoted on the call</b><p>Care plan, finance lead or fractional CFO, depending on how much you need each month.</p></li></ol><p><a href="/#projects">See everything in each package</a></p></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>Common questions</h2>
-    <div class="ans"><h3>What does a fractional CFO for a CPG brand cost?</h3><p>It depends on how much you need each month, so we quote monthly plans on the call. Every engagement starts with a one-week Short Stack at $2,500, which tells us both what the right plan is.</p><h3>Do you replace our bookkeeper or accountant?</h3><p>No. We work with whoever keeps your books and files your taxes. If you need bookkeeping or cleanup, it is quoted separately with a bookkeeper we work with.</p><h3>What systems do you work with?</h3><p>QuickBooks Online, NetSuite and Sage Intacct for accounting, plus sales and payables tools such as Shopify, WooCommerce and Bill.com.</p><h3>When should we hire a full-time CFO instead?</h3><p>When there is enough senior finance work to fill every week, often around a large raise, an acquisition or several entities. Until then, part-time help usually covers it.</p></div>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><div class="split"><h2>Common questions</h2><div class="faqs"><details open><summary>What does a fractional CFO for a CPG brand cost?</summary><p>It depends on how much you need each month, so we quote monthly plans on the call. Every engagement starts with a one-week Short Stack at $2,500, which tells us both what the right plan is.</p></details><details><summary>Do you replace our bookkeeper or accountant?</summary><p>No. We work with whoever keeps your books and files your taxes. If you need bookkeeping or cleanup, it is quoted separately with a bookkeeper we work with.</p></details><details><summary>What systems do you work with?</summary><p>QuickBooks Online, NetSuite and Sage Intacct for accounting, plus sales and payables tools such as Shopify, WooCommerce and Bill.com.</p></details><details><summary>When should we hire a full-time CFO instead?</summary><p>When there is enough senior finance work to fill every week, often around a large raise, an acquisition or several entities. Until then, part-time help usually covers it.</p></details></div></div></div>
 </section>
 <section class="section end">
   <div class="wrap">
@@ -260,6 +273,7 @@ a{color:inherit}
   </div>
 </section>
 </main>
+
 
 <style>
 .about .in a,.contact .lines a,.who a,.hero-cta a.more,.wk-more a,.ask-go,.foot a:not(.brand){display:inline-block;padding-block:12px;margin-block:-12px}
