@@ -14,3 +14,11 @@ Every page carries a short script, just above the Cloudflare Web Analytics line,
 collector the page was opened (`https://demo.flapjackfinance.com/collect`). The collector, the
 database setup and the private dashboard live in the flapjack-demo repository. A new page needs the
 same script to be counted. The footer line on each page says the site keeps this log.
+
+## Adding a search page
+Do not add it to the footer or the menu. Put it in its own folder, then:
+1. Add a card for it on `guides/index.html`, under the right topic.
+2. Add its address to `sitemap.xml`.
+3. Link to it from one or two related pages.
+
+Only a new service goes in the Services menu, which is repeated in each page's `index.html`.

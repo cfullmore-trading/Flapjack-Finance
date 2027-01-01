@@ -108,6 +108,13 @@ a{color:inherit}
 .hero .ask .ask-ms{margin-top:8px;font-family:var(--mono);font-size:12.5px;font-weight:500;color:#A8661C}
 .ask-go{justify-self:start;font-weight:600;font-size:15.5px;text-underline-offset:4px}
 @media (min-width:1040px){.nav-links{display:flex}}
+/* services menu */
+.svc{position:relative}.svc summary{display:flex;align-items:center;gap:7px;min-height:44px;color:var(--on-maple);cursor:pointer;list-style:none}.svc summary::-webkit-details-marker{display:none}.svc summary:hover{color:var(--cream)}
+.svc summary::after,.msv summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.svc[open] summary::after,.msv[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.svc .menu-panel{left:-20px;right:auto;top:calc(100% + 8px);width:250px}.nav-links .menu-panel a,.nav-links .menu-panel a:hover{color:var(--maple);text-decoration:none}
+.menu .msv summary{display:flex;justify-content:space-between;align-items:center;width:auto;height:auto;padding:11px 16px 11px 12px;border:0;border-radius:8px;background:none;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.25}.menu .msv summary:hover{background:var(--oat)}.menu .msv a{padding-left:28px;font-size:16px}
+@media (min-width:1040px) and (max-width:1160px){.nav-links{gap:20px}}
+/* end services menu */
 @media (min-width:860px){.nav{padding-block:16px}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
 <style>
@@ -208,6 +215,7 @@ a{color:inherit}
       </a>
       <div class="nav-links">
         <a href="https://pitch.flapjackfinance.com/">See our pitch</a>
+        <details class="svc"><summary>Services</summary><div class="menu-panel"><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/fractional-cfo-hemp-thc-cannabis/" aria-current="page">Hemp and cannabis</a><a href="/investor-pitch/">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a><hr><a href="/guides/">Guides</a></div></details>
         <a href="/#work">Work</a>
         <a href="/#projects">Pricing</a>
         <a href="/#how">How it works</a>
@@ -219,6 +227,7 @@ a{color:inherit}
         <details class="menu">
           <summary aria-label="Menu"><span></span></summary>
           <div class="menu-panel">
+            <details class="msv"><summary>Services</summary><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/fractional-cfo-hemp-thc-cannabis/" aria-current="page">Hemp and cannabis</a><a href="/investor-pitch/">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a><hr><a href="/guides/">Guides</a></details>
             <a href="/#work">Work</a>
             <a href="/#projects">Pricing</a>
             <a href="/#how">How it works</a>
@@ -287,7 +296,6 @@ document.querySelectorAll('.sw').forEach(function (w) {
 .ask-go[hidden]{display:none}
 .foot{padding-block:28px 40px;font-size:14px;color:var(--ink-soft)}
 .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
-.pages{flex-basis:100%;display:flex;flex-wrap:wrap;gap:12px 24px}
 .foot .fine{flex-basis:100%;font-size:13px}
 .foot .brand b{font-size:15px;color:var(--maple)}
 .foot .brand i{font-size:9px;margin-top:6px;color:var(--maple)}
@@ -307,11 +315,18 @@ document.querySelectorAll('.sw').forEach(function (w) {
     </a>
     <span>Serving numbers you can trust.</span>
     <a href="/apply/" style="color:inherit">Apply for a free build</a>
+    <a href="/guides/" style="color:inherit">Guides</a>
     <a href="https://www.linkedin.com/company/flapjack-finance/" target="_blank" rel="noopener" style="color:inherit">Flapjack Finance on LinkedIn</a>
-    <span class="pages"><a href="/fractional-cfo-cpg/" style="color:inherit">Fractional CFO for CPG brands</a><a href="/investor-pitch/" style="color:inherit">Investor pitch and data room</a><a href="/cpg-data-room-checklist/" style="color:inherit">Data room checklist</a><a href="/13-week-cash-forecast/" style="color:inherit">13-week cash forecast</a><a href="/licensing-proposal-royalty-model/" style="color:inherit">Licensing proposals</a></span>
     <span class="fine">© 2027 Flapjack Finance. This site uses Google Analytics and our own visit log, which set cookies, to count visits and see which pages are read. If you arrive through a personal link or a demo password we sent you, your visits are connected to that invitation. Details you send by email are used only to reply to you.</span>
   </div>
 </footer>
+<!-- services menu --><script>
+(function () {
+  var s = document.querySelector('.svc'); if (!s) return;
+  document.addEventListener('click', function (e) { if (s.open && (!s.contains(e.target) || e.target.closest('a'))) s.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && s.open) { s.open = false; s.querySelector('summary').focus(); } });
+})();
+</script><!-- end services menu -->
 <script>
 (function () {
   var m = document.querySelector('details.menu'); if (!m) return;
