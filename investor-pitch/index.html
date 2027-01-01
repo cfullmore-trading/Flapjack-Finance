@@ -146,6 +146,55 @@ a{color:inherit}
 @media (min-width:760px){.qs,.room,.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
+<style>
+.ph .g{display:grid;gap:34px;align-items:center}.ph h1{max-width:16ch}
+.hc{min-width:0;max-width:560px;width:100%;padding:22px;border-radius:16px;background:var(--cream);color:var(--maple);box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hc h2{font-size:20px;line-height:1.25;max-width:none}.hc .n{margin-top:12px;font-size:14px;line-height:1.45;color:var(--ink-soft)}
+.led{margin:14px 0 0;font-size:15.5px}.led div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.led dt{margin:0}.led dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}.led .t{border:0;font-weight:600}
+.verd{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--maple);color:var(--cream)}.verd b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(25px,3vw,31px);line-height:1.15}.verd span{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--on-maple)}
+.ask2{display:grid;gap:0 48px;margin-top:24px}.ask2 li{padding-block:18px;border-top:1.5px dashed #D2BF90}.ask2 h3{font-size:20px;line-height:1.25}.ask2 p{margin-top:6px;font-size:16.5px;line-height:1.5;max-width:52ch}
+.stk{display:grid;gap:8px;margin-top:28px;max-width:980px}
+.stk li{position:relative;margin-inline:8px;padding:13px 18px 14px;background:var(--maple);color:var(--cream)}
+.stk li::before,.stk li::after{content:"";position:absolute;top:16px;bottom:16px;width:8px;background:inherit}.stk li::before{left:-8px}.stk li::after{right:-8px}
+.stk .a{width:72%;background:var(--gold);color:#3E2410}.stk .b{width:86%;background:#9C5A1C;color:#fff}
+.stk h3{font-size:20px;line-height:1.2}.stk p{margin-top:3px;font-size:16px;line-height:1.4}
+.split{display:grid;gap:18px 56px}.faqs{border-top:1px solid var(--line)}.oat .faqs,.oat .faqs details{border-color:#D9C79A}
+.faqs details{border-bottom:1px solid var(--line)}.faqs summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:13px 0;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3;cursor:pointer;list-style:none}
+.faqs summary::-webkit-details-marker{display:none}.faqs summary::after{content:"+";flex:none;font-family:var(--mono);font-size:22px;line-height:1;color:var(--ink-soft)}.faqs details[open] summary::after{content:"\2212"}.faqs details p{padding-bottom:20px;font-size:16.5px;line-height:1.55;max-width:64ch}
+.who2{display:grid;gap:22px 40px;align-items:center}.who2 img{display:block;width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.who2 p{margin-top:12px;font-size:17px;max-width:72ch}.who2 ul{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:18px}.who2 li{font-size:15px;line-height:1.4;max-width:24ch}.who2 li b{display:block;font-family:var(--display);font-weight:600;font-size:25px;line-height:1.2}
+.sw-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.sw-b button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--maple);font:600 15px/1.2 var(--body);cursor:pointer;text-align:left}.sw-b button:hover{border-color:var(--maple)}.sw-b button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.sw:not(.js) .sw-b{display:none}.sw .pn+.pn{margin-top:24px}.sw.js .pn+.pn{margin-top:0}.pn[hidden]{display:none}.pn h3{margin-top:16px;font-size:17px}.sw.js .pn h3{display:none}
+.bars{position:relative;display:flex;align-items:flex-end;gap:4px;height:170px;margin-top:38px;border-bottom:2px solid var(--maple)}
+.bars i{position:relative;flex:1;background:var(--maple)}.bars i.lo{background:#C0392B}.bars i b{position:absolute;left:50%;bottom:calc(100% + var(--g));transform:translateX(-50%);font:600 15px/1 var(--mono);white-space:nowrap}.bars i b::after{content:"";position:absolute;left:50%;top:calc(100% + 4px);height:calc(var(--g) - 6px);border-left:2px solid var(--maple)}
+.one{margin:0}.one img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.one figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.bars u{position:absolute;left:0;right:0;border-top:2px dashed var(--gold);text-decoration:none}
+.axis{display:flex;gap:4px;margin-top:5px}.axis span{flex:1;text-align:center;font:500 11px/1.2 var(--mono);color:var(--ink-soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13.5px;color:var(--ink-soft)}.key span::before{content:"";display:inline-block;width:14px;height:0;margin-right:7px;vertical-align:4px;border-top:2px dashed var(--gold)}
+.k2 span::before{width:0;height:16px;border-top:0;border-left:3px solid var(--gold);vertical-align:-3px}
+.read{margin-top:12px;font-size:16px;line-height:1.45}.read b{font-family:var(--display);font-weight:600}
+.yr{display:grid;gap:14px;margin-top:16px}.yr div{display:grid;grid-template-columns:54px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:15px}.yr em{position:relative;height:30px;font-style:normal;background:var(--oat)}.yr em i{position:absolute;inset:0 auto 0 0;background:var(--maple)}.yr em u{position:absolute;top:-5px;bottom:-5px;border-left:3px solid var(--gold)}.yr b{text-align:right;font-variant-numeric:tabular-nums}
+.line{position:relative;height:230px;margin-top:22px;border-bottom:2px solid var(--maple);border-left:2px solid var(--maple)}.line svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.line path{fill:none;stroke:#CDB98A;stroke-width:3;vector-effect:non-scaling-stroke}.line path.on{stroke:var(--maple);stroke-width:4.5}.line .fl{position:absolute;left:0;right:0;border-top:2px dashed var(--gold)}.line .dot{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#C0392B;border:2px solid var(--cream)}.line .tag{position:absolute;font:600 13px/1 var(--mono);transform:translate(-50%,12px);white-space:nowrap}
+.cmp{display:grid;gap:16px;margin-top:24px}.cmp>div{padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--cream)}.cmp h3{font-size:21px}.cmp .bar{display:flex;height:34px;margin-top:16px}.cmp .bar i{background:var(--maple)}.cmp .bar i.tx{background:#C0392B}.cmp .bar i.kp{background:var(--gold)}
+.ky{display:flex;gap:18px;margin-top:8px;font-size:13.5px;color:var(--ink-soft)}.ky span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--maple)}.ky .tx::before{background:#C0392B}.ky .kp::before{background:var(--gold)}
+.small{margin-top:14px;max-width:70ch;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+.sec2 p.b{margin-top:14px;max-width:62ch;font-size:17px}
+.rule{display:grid;gap:0;margin-top:8px}.rule li{padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.45}.rule li:last-child{border:0;padding-bottom:0}.rule b{display:block;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.2}
+.sg{display:grid;gap:0 48px;margin-top:22px}.sg li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1.5px dashed #D2BF90;font-family:var(--display);font-weight:600;font-size:18.5px;line-height:1.3}.sg svg{display:block;width:28px;height:28px}
+.ck{display:grid;gap:26px 16px;margin-top:72px}.ck fieldset{position:relative;min-width:0;margin:0;padding:18px 20px 16px;border:0;border-radius:0 14px 14px 14px;background:var(--oat)}.ck legend{float:left;margin:-46px 0 0 -20px;padding:8px 16px;border-radius:10px 10px 0 0;background:var(--oat);font-family:var(--display);font-weight:600;font-size:18px;line-height:1.3}.ck legend em{font:500 13px var(--mono);color:var(--ink-soft);margin-left:8px}
+.ck .box{clear:both;display:grid}.ck label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;font-size:16.5px;line-height:1.4;cursor:pointer}.ck input{appearance:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--maple);border-radius:4px;background:#FFFDF7;cursor:pointer}.ck input:checked{background:var(--maple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath fill='%23F4C95D' d='M1 4h1v2H1zM2 5h1v2H2zM3 6h1v2H3zM4 5h1v2H4zM5 4h1v2H5zM6 3h1v2H6zM7 2h1v2H7zM8 1h1v2H8z'/%3E%3C/svg%3E") center/100%}.ck input:checked+span{color:var(--ink-soft)}
+.prog{height:16px;margin-top:14px;background:var(--oat)}.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}.cnt{font-family:var(--display);font-weight:600;font-size:36px;line-height:1.1;margin-top:10px}.hc .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.hc .btns button,.hc .btns a{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border:1.5px solid var(--maple);border-radius:10px;background:none;color:var(--maple);font:600 15.5px var(--display);text-decoration:none;cursor:pointer}.nojs-hide{display:none}.js .nojs-hide{display:inline-flex}
+@media (min-width:640px){.ck{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:64px}.ck fieldset{align-self:stretch}.who2{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:639px){.ck{row-gap:64px}}
+@media (min-width:760px){.ask2,.cmp,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.stk li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;padding:18px 26px}.stk p{margin:0;font-size:17px}}
+@media (min-width:940px){.line{height:320px}.ph .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px}.hc{justify-self:end}.split{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.ck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.topbar,.foot,.ph .lead,.ph .act,.hc,.noprint,.end{display:none!important}.ph{background:none;color:#000;padding:0}.sec2:not(:first-child){display:none!important}.ph .label,.section .sub{display:none}.ph h1{font-size:26px;max-width:none}.section h2{display:none}.ck{grid-template-columns:1fr 1fr;row-gap:36px;margin-top:34px}.ck input{width:15px;height:15px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ck legend{margin-top:-38px;font-size:14px}.ck fieldset,.ck legend{background:none}.ck fieldset{border:1px solid #999;break-inside:avoid;padding:10px 14px}.ck legend{margin-left:-14px}.ck label{padding:3px 0;font-size:12px}.section{padding-block:10px}body{background:#fff}}
+.pn .q{margin-top:16px;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3}.pn .led{margin-top:6px}
+.fb{display:flex;gap:10px;align-items:center;margin-top:14px;padding:11px 14px;border-radius:10px;background:var(--oat);font-size:15px;line-height:1.35}.fb svg{flex:none;width:18px;height:22px}.fb b{display:block;font-weight:600}
+.ask2 .by{display:block;margin-top:8px;font-size:15px;font-weight:500;color:var(--ink-soft)}
+.fd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 12px;margin-top:52px}.fd li{position:relative;padding:14px 16px 16px;border-radius:0 0 12px 12px;background:var(--cream);font-size:15px;line-height:1.4;color:var(--ink-soft)}.fd li::before{content:"";position:absolute;left:0;bottom:calc(100% - 1px);width:58px;height:12px;border-radius:8px 8px 0 0;background:var(--gold)}.fd li{border-top:3px solid var(--gold)}.fd h3{margin-bottom:4px;font-size:18px;line-height:1.25;color:var(--maple)}.fd+p{margin-top:24px}
+@media (min-width:940px){.fd{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 16px}}
+</style>
 </head>
 <body>
 <div class="topbar">
@@ -191,73 +240,45 @@ a{color:inherit}
   </div>
 </div>
 <header class="ph">
-  <div class="wrap">
-    <p class="label">Investor pitch and data room</p>
-    <h1>An investor pitch for consumer brands, with the proof behind it</h1>
-    <p class="lead">We build your pitch as a live page, not a slide deck, and organize the data room that supports it. An investor can open the file behind any figure while they are looking at it.</p>
-    <div class="act"><a class="btn" href="https://pitch.flapjackfinance.com/">See our own pitch</a><a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></div>
+  <div class="wrap g">
+    <div>
+      <p class="label">Investor pitch and data room</p>
+      <h1>An investor pitch for consumer brands, with the proof behind it</h1>
+      <p class="lead">We build your pitch as a live page and organize the data room behind it. Investors can open the file behind a figure while they are looking at it.</p>
+      <div class="act"><a class="btn" href="https://pitch.flapjackfinance.com/">See our own pitch</a><a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></div>
+    </div>
+    <div class="hc"><h2>Three questions to be ready for</h2><div class="sw"><div class="sw-b" role="group" aria-label="Choose a question"><button type="button" aria-pressed="false">One order</button><button type="button" aria-pressed="false">Lowest cash</button><button type="button" aria-pressed="false">Use of funds</button></div><div class="pn"><h3>One order</h3><p class="q">What do you keep from one order?</p><dl class="led"><div><dt>Order, after discounts</dt><dd>$80</dd></div><div><dt>Returns</dt><dd>-$8</dd></div><div><dt>Product, landed</dt><dd>-$22</dd></div><div><dt>Shipping and payment fees</dt><dd>-$13</dd></div><div><dt>Marketing</dt><dd>-$17</dd></div><div class="t"><dt>What you keep</dt><dd>$20</dd></div></dl><p class="read"><b>That is 25% of the order.</b></p><p class="fb"><svg viewBox="0 0 9 11" aria-hidden="true" shape-rendering="crispEdges"><path fill="#5A3418" d="M0 0h6v1h1v1h1v1h1v8H0z"/><path fill="#F4C95D" d="M2 4h5v1H2zM2 6h5v1H2zM2 8h3v1H2z"/></svg><span><b>The file behind it</b>Unit economics by product</span></p></div><div class="pn"><h3>Lowest cash</h3><p class="q">When does cash run lowest, and why?</p><dl class="led"><div><dt>Cash today</dt><dd>$480K</dd></div><div><dt>Customer payments</dt><dd>$390K</dd></div><div><dt>Payroll and rent</dt><dd>-$240K</dd></div><div><dt>Marketing</dt><dd>-$100K</dd></div><div><dt>Fall inventory buy</dt><dd>-$280K</dd></div><div class="t"><dt>Cash in week 9</dt><dd>$250K</dd></div></dl><p class="read"><b>Week 9, when the fall inventory buy is due.</b></p><p class="fb"><svg viewBox="0 0 9 11" aria-hidden="true" shape-rendering="crispEdges"><path fill="#5A3418" d="M0 0h6v1h1v1h1v1h1v8H0z"/><path fill="#F4C95D" d="M2 4h5v1H2zM2 6h5v1H2zM2 8h3v1H2z"/></svg><span><b>The file behind it</b>13-week cash forecast</span></p></div><div class="pn"><h3>Use of funds</h3><p class="q">What is the money for?</p><dl class="led"><div><dt>Inventory for two retail launches</dt><dd>$900K</dd></div><div><dt>Marketing</dt><dd>$500K</dd></div><div><dt>New hires</dt><dd>$350K</dd></div><div><dt>Systems</dt><dd>$50K</dd></div><div><dt>Cash reserve</dt><dd>$200K</dd></div><div class="t"><dt>The raise</dt><dd>$2,000K</dd></div></dl><p class="read"><b>Inventory is the largest part, at 45%.</b></p><p class="fb"><svg viewBox="0 0 9 11" aria-hidden="true" shape-rendering="crispEdges"><path fill="#5A3418" d="M0 0h6v1h1v1h1v1h1v8H0z"/><path fill="#F4C95D" d="M2 4h5v1H2zM2 6h5v1H2zM2 8h3v1H2z"/></svg><span><b>The file behind it</b>Use of funds, linked to the model</span></p></div></div><p class="n">Illustrative figures for an invented brand.</p></div>
   </div>
 </header>
 <main>
-<section class="section">
-  <div class="wrap">
-    <h2>What investors ask consumer brands</h2>
-    <p class="sub">Most of the hard questions are about margin, cash and inventory. Each one should have a number you can give on the spot, and a file that backs it up.</p>
-    <ul class="qs">
-      <li><h3>What do you keep from one order?</h3><p>Order value less product, shipping, payment fees, returns and marketing.</p><span>Backed by: Unit economics by product</span></li>
-      <li><h3>What is your margin by channel?</h3><p>Online, wholesale and retail shown separately, after trade spend, discounts and returns.</p><span>Backed by: Margin by channel</span></li>
-      <li><h3>How much cash do you need, and when does it run low?</h3><p>The lowest week in the forecast, and what causes it. For most product companies that is an inventory buy.</p><span>Backed by: 13-week cash forecast</span></li>
-      <li><h3>What is sitting in inventory?</h3><p>Units and cost on hand, weeks of cover, and what is aged or slow.</p><span>Backed by: Inventory report, tied to the books</span></li>
-      <li><h3>Do customers come back?</h3><p>Repeat purchase by the month customers first bought, or reorders by store for retail.</p><span>Backed by: Customer cohorts or sell-through</span></li>
-      <li><h3>What will you spend the money on?</h3><p>The raise split by use, and what each part does to sales and cash.</p><span>Backed by: Use of funds, linked to the model</span></li>
-    </ul>
-  </div>
+<section class="section sec2">
+  <div class="wrap"><h2>What else investors ask consumer brands</h2><p class="sub">Most of the hard questions are about margin, cash and inventory. Have a number ready for each, and a file that backs it up.</p><ul class="ask2"><li><h3>What is your margin by channel?</h3><p>Online, wholesale and retail shown separately, after trade spend, discounts and returns.</p><span class="by">Show them: margin by channel</span></li><li><h3>What is sitting in inventory?</h3><p>Units and cost on hand, weeks of cover, and what is aged or slow.</p><span class="by">Show them: an inventory report that ties to the books</span></li><li><h3>Do customers come back?</h3><p>Repeat purchase by the month customers first bought, or reorders by store for retail.</p><span class="by">Show them: customer cohorts or sell-through</span></li><li><h3>What if sales come in lower?</h3><p>What you would cut, when you would cut it, and how long the cash lasts.</p><span class="by">Show them: a lower-sales version of the forecast</span></li></ul></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>What belongs in the data room</h2>
-    <p class="sub">A starting checklist for a product company. Investors will ask for more, but having these ready cuts down the back and forth.</p>
-    <div class="room">
-      <div><h3>Financials</h3><ul><li><span>Profit and loss, balance sheet and cash flow, monthly, for at least two years</span></li><li><span>A forecast with its assumptions shown</span></li><li><span>Debt, credit lines and who is owed what</span></li></ul></div>
-      <div><h3>Product and inventory</h3><ul><li><span>Landed cost by product</span></li><li><span>Inventory on hand, with aging</span></li><li><span>Supplier and co-packer agreements</span></li></ul></div>
-      <div><h3>Sales and customers</h3><ul><li><span>Sales by channel, product and account</span></li><li><span>Repeat purchase or sell-through</span></li><li><span>Retailer terms, deductions and trade spend</span></li></ul></div>
-      <div><h3>Company and legal</h3><ul><li><span>Ownership (cap table) and earlier investment documents</span></li><li><span>Trademarks, licenses and insurance</span></li><li><span>Key contracts and the team</span></li></ul></div>
-    </div>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><h2>Why a live page instead of a deck</h2><p class="sub">Your audience can follow the story, then check any number for themselves.</p><div class="room" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><div><h3>A slide deck</h3><ul><li><span>Goes out of date once it is sent</span></li><li><span>Questions wait for the next email</span></li><li><span>Files are sent separately</span></li></ul></div><div><h3>A live pitch</h3><ul><li><span>One link, updated as your numbers change</span></li><li><span>Forecasts they can switch between</span></li><li><span>The file behind a figure opens on the spot</span></li></ul></div></div></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <h2>What we build</h2>
-    <p class="sub">Two screens from a sample pitch for an invented activewear brand. The sample uses drawn art. Yours would use your own brand photos and video.</p>
-    <div class="pics">
+<section class="section sec2">
+  <div class="wrap"><h2>What we build</h2><p class="sub">Two screens from a sample pitch for an invented activewear brand. The sample uses drawn art. Yours would use your own brand photos and video.</p><div class="pics">
       <figure><img src="/img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of a sample investor pitch for an activewear brand, with planned revenue, gross margin and round size."><figcaption>The opening: the story, and the three numbers that matter most.</figcaption></figure>
       <figure><img src="/img/work/pitch-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Sample pitch chapter showing unit economics: one order broken down from sale to what is left after marketing."><figcaption>The economics: one order, from the sale to what is left.</figcaption></figure>
-    </div>
-  </div>
+    </div></div>
 </section>
-<section class="section oat">
-  <div class="wrap">
-    <h2>How it works and what it costs</h2>
-    <p class="sub">Scope and fee are agreed before work starts.</p>
-    <ol class="steps">
+<section class="section sec2 oat">
+  <div class="wrap"><h2>What goes in the data room</h2><p class="sub">We organize the files behind the pitch into eight folders, so nobody has to go looking.</p><ul class="fd"><li><h3>Company</h3>Cap table, formation documents</li><li><h3>Financials</h3>Two years of monthly results, forecast</li><li><h3>Product cost</h3>Landed cost, supplier agreements</li><li><h3>Inventory</h3>Units on hand, aging, open orders</li><li><h3>Sales and margin</h3>Margin by channel, top customers</li><li><h3>Retail and wholesale</h3>Retailer terms, trade spend</li><li><h3>Customers</h3>Repeat purchase, cost to win one</li><li><h3>Legal and compliance</h3>Trademarks, insurance, testing</li></ul><p><a href="/cpg-data-room-checklist/">Use the free 34-item data room checklist</a></p></div>
+</section>
+<section class="section sec2">
+  <div class="wrap"><h2>How it works and what it costs</h2><p class="sub">Scope and fee are agreed before work starts.</p><ol class="steps">
       <li><h3>Short Stack</h3><b>$2,500, 1 week</b><p>A readiness check. We find out whether your numbers will hold up with investors, and tell you what to fix first. The fee is credited toward your build.</p></li>
       <li><h3>Story Stack</h3><b>from $15,000, 3–4 weeks</b><p>The live pitch, the supporting files organized behind it, and a rehearsal before you present. Best when your numbers already hold up.</p></li>
       <li><h3>Full Stack</h3><b>from $25,000, 8–10 weeks</b><p>The pitch plus the numbers underneath: cash forecast, a rolling 12-month model, board reporting and a data room ready for diligence.</p></li>
     </ol>
-    <p><a href="/#projects">See everything in each package</a></p>
-  </div>
+    <p><a href="/#projects">See everything in each package</a></p></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <h2>Common questions</h2>
-    <div class="ans">
-      <h3>How is this different from a pitch deck?</h3><p>A deck is read once and goes out of date. This is a live page your audience moves through, with current numbers and a file behind each figure.</p>
-      <h3>How long does it take?</h3><p>Three to four weeks for the Story Stack, after a one-week readiness check. If your numbers need work first, the Full Stack takes eight to ten weeks.</p>
-      <h3>Our books are not perfect. Can we still do this?</h3><p>You can start. The readiness check tells you whether the numbers will hold up and what to fix first. If cleanup is needed, it happens before the pitch is built.</p>
-      <h3>Who can see our pitch?</h3><p>Only the people you choose. The page sits behind a password, and the supporting files stay in a data room in your own account.</p>
-      <h3>Will you introduce us to investors?</h3><p>No. We build the pitch and the proof behind it. We do not solicit investors, take a fee on money raised or promise a raise.</p>
-    </div>
-  </div>
+<section class="section sec2 oat">
+  <div class="wrap"><div class="who2"><img src="/img/principal.jpg?v=3" width="720" height="900" loading="lazy" alt="Christine Fullmore"><div><h2>Christine Fullmore leads every project</h2><p>Ten years running finance for product companies as a controller and interim CFO, including as the first finance hire. Production planning and inventory have been part of her job, not just the books.</p><ul><li><b>3–5 days</b>month-end close, reduced from 20–25</li><li><b>6 into 1</b>tools consolidated for production, inventory and cash</li></ul></div></div></div>
+</section>
+<section class="section sec2">
+  <div class="wrap"><div class="split"><h2>Common questions</h2><div class="faqs"><details open><summary>How long does it take?</summary><p>Three to four weeks for the Story Stack, after a one-week readiness check. If your numbers need work first, the Full Stack takes eight to ten weeks.</p></details><details><summary>Our books are not perfect. Can we still do this?</summary><p>You can start. The readiness check tells you whether the numbers will hold up and what to fix first. If cleanup is needed, it happens before the pitch is built.</p></details><details><summary>Who can see our pitch?</summary><p>Only the people you choose. The page sits behind a password, and the supporting files stay in a data room in your own account.</p></details><details><summary>Will you introduce us to investors?</summary><p>No. We build the pitch and the proof behind it. We do not solicit investors, take a fee on money raised or promise a raise.</p></details></div></div></div>
 </section>
 <section class="section end">
   <div class="wrap">
@@ -267,6 +288,14 @@ a{color:inherit}
   </div>
 </section>
 </main>
+<script>
+document.querySelectorAll('.sw').forEach(function (w) {
+  var b = [].slice.call(w.querySelectorAll('.sw-b button')), p = [].slice.call(w.querySelectorAll('.pn'));
+  function pick(i) { b.forEach(function (x, j) { x.setAttribute('aria-pressed', j === i); p[j].hidden = j !== i; }); }
+  b.forEach(function (x, i) { x.addEventListener('click', function () { pick(i); }); });
+  w.classList.add('js'); pick(0);
+});
+</script>
 <style>
 .about .in a,.contact .lines a,.who a,.hero-cta a.more,.wk-more a,.ask-go,.foot a:not(.brand){display:inline-block;padding-block:12px;margin-block:-12px}
 .ask-go[hidden]{display:none}
