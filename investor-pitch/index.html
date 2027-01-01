@@ -113,7 +113,10 @@ a{color:inherit}
 .svc summary::after,.msv summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.svc[open] summary::after,.msv[open] summary::after{margin-top:4px;transform:rotate(225deg)}
 .svc .menu-panel{left:-20px;right:auto;top:calc(100% + 8px);width:250px}.nav-links .menu-panel a,.nav-links .menu-panel a:hover{color:var(--maple);text-decoration:none}
 .menu .msv summary{display:flex;justify-content:space-between;align-items:center;width:auto;height:auto;padding:11px 16px 11px 12px;border:0;border-radius:8px;background:none;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.25}.menu .msv summary:hover{background:var(--oat)}.menu .msv a{padding-left:28px;font-size:16px}
-@media (min-width:1040px) and (max-width:1160px){.nav-links{gap:20px}}
+.menu-panel .gd{padding-block:9px;font-family:var(--body);font-weight:500;font-size:15px}
+.ind{position:static}.nav-links{position:relative}.ind .menu-panel{left:50%;transform:translateX(-50%);width:780px;padding:20px 20px 12px}.ind .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px}.ind .cols svg{display:block;width:44px;height:44px;margin:0 0 6px 12px}.ind .cols a:not(.gd){font-size:18px}.ind .all{margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.menu .msv .gd{padding-left:44px;font-size:15.5px}
+@media (min-width:1040px) and (max-width:1200px){.nav-links{gap:15px;font-size:14.5px}.svc summary{gap:5px}}
 /* end services menu */
 @media (min-width:860px){.nav{padding-block:16px}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
@@ -219,7 +222,8 @@ a{color:inherit}
       </a>
       <div class="nav-links">
         <a href="https://pitch.flapjackfinance.com/">See our pitch</a>
-        <details class="svc"><summary>Services</summary><div class="menu-panel"><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/fractional-cfo-hemp-thc-cannabis/">Hemp and cannabis</a><a href="/fractional-cfo-licensed-products/">Licensed products</a><a href="/fractional-cfo-functional-beverages/">Functional drinks</a><a href="/investor-pitch/" aria-current="page">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a><hr><a href="/guides/">Guides</a></div></details>
+        <details class="svc"><summary>Services</summary><div class="menu-panel"><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/investor-pitch/" aria-current="page">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a></div></details>
+        <details class="svc ind"><summary>Industries</summary><div class="menu-panel"><div class="cols"><div><svg viewBox="4 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#B9A679" d="M6 0h4v1h-4zM6 15h4v1h-4z"/><path fill="#DCCB9F" d="M5 1h6v1h-6zM5 14h6v1h-6z"/><path fill="#A93226" d="M4 2h8v12h-8z"/><path fill="#FBF4E4" d="M4 6h8v4h-8z"/><path fill="#A93226" d="M6 7h4v2h-4z"/></svg><a href="/fractional-cfo-functional-beverages/">Functional drinks</a><a class="gd" href="/trade-spend-calculator/">Trade spend calculator</a><a class="gd" href="/retail-order-calculator/">Retail order calculator</a></div><div><svg viewBox="1 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#E6A91F" d="M7 1h2v2h-2zM6 3h4v2h-4zM1 5h14v2h-14zM2 7h12v1h-12zM3 8h10v2h-10zM3 10h10v1h-10zM2 11h5v2h-5zM9 11h5v2h-5zM2 13h3v1h-3zM11 13h3v1h-3z"/><path fill="#A93226" d="M6 6h4v4h-4z"/><path fill="#FBF4E4" d="M7 7h2v2h-2z"/></svg><a href="/fractional-cfo-licensed-products/">Licensed products</a><a class="gd" href="/royalty-calculator/">Royalty calculator</a><a class="gd" href="/13-week-cash-forecast/">13-week cash forecast</a></div><div><svg viewBox="1 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#C7792B" d="M7 11h2v4h-2z"/><path fill="#E6A91F" d="M7 1h2v10h-2zM6 3h4v6h-4z"/><path fill="#C7792B" d="M3 4h2v2h-2zM4 6h2v2h-2zM5 8h2v2h-2zM11 4h2v2h-2zM10 6h2v2h-2zM9 8h2v2h-2zM1 9h3v2h-3zM4 10h3v1h-3zM12 9h3v2h-3zM9 10h3v1h-3z"/></svg><a href="/fractional-cfo-hemp-thc-cannabis/">Hemp and cannabis</a><a class="gd" href="/hemp-brand-cash-plan/">Hemp brand cash plan</a><a class="gd" href="/13-week-cash-forecast/">13-week cash forecast</a></div></div><div class="all"><a href="/guides/">All guides</a></div></div></details>
         <a href="/#work">Work</a>
         <a href="/#projects">Pricing</a>
         <a href="/#how">How it works</a>
@@ -231,7 +235,8 @@ a{color:inherit}
         <details class="menu">
           <summary aria-label="Menu"><span></span></summary>
           <div class="menu-panel">
-            <details class="msv"><summary>Services</summary><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/fractional-cfo-hemp-thc-cannabis/">Hemp and cannabis</a><a href="/fractional-cfo-licensed-products/">Licensed products</a><a href="/fractional-cfo-functional-beverages/">Functional drinks</a><a href="/investor-pitch/" aria-current="page">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a><hr><a href="/guides/">Guides</a></details>
+            <details class="msv"><summary>Services</summary><a href="/fractional-cfo-cpg/">Fractional CFO</a><a href="/investor-pitch/" aria-current="page">Investor pitch</a><a href="/licensing-proposal-royalty-model/">Licensing proposals</a></details>
+            <details class="msv"><summary>Industries</summary><a href="/fractional-cfo-functional-beverages/">Functional drinks</a><a class="gd" href="/trade-spend-calculator/">Trade spend calculator</a><a class="gd" href="/retail-order-calculator/">Retail order calculator</a><a href="/fractional-cfo-licensed-products/">Licensed products</a><a class="gd" href="/royalty-calculator/">Royalty calculator</a><a class="gd" href="/13-week-cash-forecast/">13-week cash forecast</a><a href="/fractional-cfo-hemp-thc-cannabis/">Hemp and cannabis</a><a class="gd" href="/hemp-brand-cash-plan/">Hemp brand cash plan</a><a class="gd" href="/13-week-cash-forecast/">13-week cash forecast</a><a href="/guides/">All guides</a></details>
             <a href="/#work">Work</a>
             <a href="/#projects">Pricing</a>
             <a href="/#how">How it works</a>
@@ -336,9 +341,10 @@ document.querySelectorAll('.sw').forEach(function (w) {
 </footer>
 <!-- services menu --><script>
 (function () {
-  var s = document.querySelector('.svc'); if (!s) return;
-  document.addEventListener('click', function (e) { if (s.open && (!s.contains(e.target) || e.target.closest('a'))) s.open = false; });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && s.open) { s.open = false; s.querySelector('summary').focus(); } });
+  var l = [].slice.call(document.querySelectorAll('.svc')); if (!l.length) return;
+  l.forEach(function (s) { s.addEventListener('toggle', function () { if (s.open) l.forEach(function (o) { if (o !== s) o.open = false; }); }); });
+  document.addEventListener('click', function (e) { l.forEach(function (s) { if (s.open && (!s.contains(e.target) || e.target.closest('a'))) s.open = false; }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') l.forEach(function (s) { if (s.open) { s.open = false; s.querySelector('summary').focus(); } }); });
 })();
 </script><!-- end services menu -->
 <script>
