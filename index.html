@@ -150,7 +150,7 @@ a{color:inherit}
       <div>
         <p class="label">For founders pitching investors, lenders, partners or buyers</p>
         <h1><span>A story they can walk through.</span> <span>Numbers they can check.</span></h1>
-        <p>Flapjack Finance brings experiential storytelling to consumer brands, for whoever needs to say yes. It runs on numbers that hold up, with fractional CFO and finance systems work underneath.</p>
+        <p>Flapjack Finance brings experiential storytelling to consumer brands: your pitch as a live page, not a slide deck. Your audience moves through it, with current numbers and a file behind every figure. Fractional CFO and finance systems work sit underneath.</p>
         <div class="hero-cta">
           <a class="btn" href="https://pitch.flapjackfinance.com/">Take the investor&rsquo;s seat</a>
           <a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
@@ -284,7 +284,7 @@ a{color:inherit}
     <div class="who">
       <img class="photo" src="img/principal-small.jpg?v=3" width="56" height="56" alt="Christine Fullmore">
       <p class="who-name">Christine Fullmore, MBA <span>Principal, Flapjack Finance</span></p>
-      <p class="who-line">Our principal leads every project.</p>
+      <p class="who-line">These results come from her work as a finance lead and consultant. She leads every Flapjack project.</p>
       <a href="#about">About Flapjack Finance</a>
     </div>
   </div>
@@ -292,6 +292,7 @@ a{color:inherit}
 
 <style>
 .fit h2.big,.projects h2.big,.how h2.big,.work h2.big,.faq h2.big{margin-top:14px;font-size:clamp(28px,4vw,38px);line-height:1.15;max-width:22ch}
+.fit .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500}
 .fit-list{display:grid;gap:0 48px;margin-top:24px;border-bottom:1.5px dashed #D2BF90}
 .fit-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;padding-block:15px;border-top:1.5px dashed #D2BF90}
 .tick{display:block;width:28px;height:28px;margin-top:1px}
@@ -305,6 +306,7 @@ a{color:inherit}
   <div class="wrap">
     <p class="label">Who it's for</p>
     <h2 class="big" id="fit-h">Is this you?</h2>
+    <p class="sub">We work with consumer brands doing about $1M to $50M a year.</p>
     <ul class="fit-list">
       <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>A slide deck is not doing the business justice</h3><p>You are preparing for a raise, a sale, a lender review or a licensing deal.</p></div></li>
       <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>The numbers come too slowly</h3><p>The people you are pitching keep asking for figures you cannot pull quickly.</p></div></li>
@@ -470,6 +472,13 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .price span{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ink-soft)}
 .card ul{display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
 .card li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
+.incl{padding-top:14px;border-top:1px solid var(--line)}
+.incl ul{padding-top:0;border-top:0}
+.incl summary{display:none;align-items:center;justify-content:space-between;min-height:44px;font-family:var(--display);font-weight:600;font-size:16.5px;cursor:pointer;list-style:none}
+.incl summary::-webkit-details-marker{display:none}
+.incl summary::after{content:"+";font-family:var(--mono);font-size:20px;line-height:1}
+.incl[open] summary::after{content:"\2212"}
+@media (max-width:859px){.incl{padding-top:4px}.incl summary{display:flex}.incl[open] ul{padding:4px 0 6px}}
 .card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
 .card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
 .addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
@@ -561,36 +570,45 @@ details.addon[open] .ad-btn::after{content:"\2212"}
         <p class="kind">The numbers</p>
         <p class="best">Best when your numbers need work.</p>
         <div class="price"><b>from $15,000</b><span>4–6 weeks</span></div>
-        <ul>
-          <li>Live KPI and cash dashboards</li>
-          <li>A 13-week cash forecast</li>
-          <li>Tied to the production and inventory plan</li>
-        </ul>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>Live KPI and cash dashboards</li>
+            <li>A 13-week cash forecast</li>
+            <li>Tied to the production and inventory plan</li>
+          </ul>
+        </details>
       </article>
       <article class="card" id="story-stack">
         <h3>Story Stack</h3>
         <p class="kind">The live story</p>
         <p class="best">Best when your numbers already hold up.</p>
         <div class="price"><b>from $15,000</b><span>3–4 weeks</span></div>
-        <ul>
-          <li>A live, branded story of the business, built on your numbers</li>
-          <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
-          <li>Supporting files organized behind it</li>
-          <li>A rehearsal session before you present</li>
-        </ul>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>A live, branded story of the business, built on your numbers</li>
+            <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
+            <li>Supporting files organized behind it</li>
+            <li>A rehearsal session before you present</li>
+          </ul>
+        </details>
       </article>
       <article class="card" id="full-stack">
         <h3>Full Stack</h3>
         <p class="kind">Base Stack + Story Stack</p>
         <p class="best">Best when you need both.</p>
         <div class="price"><b>from $25,000</b><span>8–10 weeks</span></div>
-        <ul>
-          <li>Everything in Base Stack</li>
-          <li>Everything in Story Stack</li>
-          <li>A faster month-end close and board reporting</li>
-          <li>A rolling 12-month interactive financial model</li>
-          <li>A data room ready for diligence</li>
-        </ul>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>Everything in Base Stack</li>
+            <li>Everything in Story Stack</li>
+            <li>A faster month-end close and board reporting</li>
+            <li>A rolling 12-month interactive financial model</li>
+            <li>A data room ready for diligence</li>
+          </ul>
+        </details>
       </article>
     </div>
     <div class="addon">
@@ -664,8 +682,9 @@ details.addon[open] .ad-btn::after{content:"\2212"}
     <h2 class="big" id="faq-h">What founders ask first</h2>
     <div class="qa">
       <details open><summary>Is this a pitch deck?</summary><p>No. A deck gets read. This is a live page your audience moves through, with current numbers and support behind every figure.</p></details>
-      <details><summary>Who is it for?</summary><p>Whoever needs to say yes: investors, lenders, licensing partners, retail buyers, acquirers and boards. The story changes with the audience. The numbers underneath stay the same.</p></details>
+      <details><summary>Who is it for?</summary><p>Consumer brands doing about $1M to $50M a year. The story itself is for whoever needs to say yes: investors, lenders, licensing partners, retail buyers, acquirers and boards. The story changes with the audience. The numbers underneath stay the same.</p></details>
       <details><summary>Can we see one?</summary><p>Yes. <a href="https://pitch.flapjackfinance.com/">Our own pitch</a> is open to anyone, and <a href="#work">Work</a> shows screens from sample builds. We walk you through the live samples after an intro call.</p></details>
+      <details><summary>Who can see our page?</summary><p>Only the people you choose. Your page sits behind a password, and each person can have their own. The supporting files stay in a data room in your own account, so you decide who opens them.</p></details>
       <details><summary>Does this replace QuickBooks?</summary><p>Usually not. QuickBooks stays as your books, and we build the reporting and forecasting on top of it.</p></details>
       <details><summary>What if our books aren't clean?</summary><p>That's common. The Short Stack can start either way, and it tells you whether the books are ready. A build needs reliable books underneath it, so if cleanup is needed it comes first, as a separate quoted engagement with a bookkeeper we work with. After that, monthly bookkeeping is strongly recommended so the books stay clean. Very early-stage companies with simple operations may be able to automate it fully instead.</p></details>
       <details><summary>What does it work with?</summary><p>QuickBooks Online, NetSuite and Sage Intacct for accounting, plus sales and payables tools such as Shopify, WooCommerce and Bill.com.</p></details>
@@ -686,6 +705,8 @@ details.addon[open] .ad-btn::after{content:"\2212"}
 .nc-logo{display:block;width:100%;height:auto}
 .namecard p{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.2vw,21px);line-height:1.35;text-wrap:pretty}
 .about .role{margin-top:6px;font-weight:500;color:var(--ink-soft)}
+.about .in{margin-top:8px;font-size:15.5px;font-weight:600}
+.about .in a{text-underline-offset:4px}
 .about p.bio{font-size:18px;line-height:1.6;max-width:58ch;text-wrap:pretty}
 .about p.bio + p.bio{margin-top:16px}
 .tags{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;font-size:14.5px;font-weight:500;color:var(--ink-soft)}
@@ -702,10 +723,11 @@ details.addon[open] .ad-btn::after{content:"\2212"}
         <div>
           <h2 id="about-h">Christine Fullmore, MBA</h2>
           <p class="role">Principal, Flapjack Finance</p>
+          <p class="in"><a href="https://www.linkedin.com/in/christinefullmore" target="_blank" rel="noopener">Christine on LinkedIn</a></p>
         </div>
       </div>
       <div>
-        <p class="bio">Christine has led finance as a controller and interim CFO, most recently in consumer products. She has been the first finance hire at growing companies, working directly with founders and CEOs to build the finance function and the systems around it.</p>
+        <p class="bio">Christine has spent ten years running finance for product companies, as a controller and interim CFO, most recently in consumer products. She has been the first finance hire at growing companies, working directly with founders and CEOs to build the finance function and the systems around it.</p>
         <p class="bio">Our work covers finance, production planning and inventory, because in a product company they all draw on the same cash.</p>
         <div class="namecard">
           <svg class="nc-logo" viewBox="12 28 96 76" aria-hidden="true"><rect x="16" y="68" width="64" height="16" fill="#5A3418"/><rect x="12" y="72" width="4" height="8" fill="#5A3418"/><rect x="80" y="72" width="4" height="8" fill="#5A3418"/><rect x="16" y="88" width="88" height="16" fill="#5A3418"/><rect x="12" y="92" width="4" height="8" fill="#5A3418"/><rect x="104" y="92" width="4" height="8" fill="#5A3418"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/></svg>
@@ -782,6 +804,13 @@ details.addon[open] .ad-btn::after{content:"\2212"}
       requestAnimationFrame(function () { requestAnimationFrame(function () { out.children[2].textContent = 'Answered in '+Math.max(1, Math.round(performance.now()-t))+' ms'; }); });
     });
   });
+})();
+/* On a phone each build's list starts folded, so the three prices sit close together. Without this script the lists stay open. */
+(function () {
+  if (!window.matchMedia) return;
+  var mq = matchMedia('(max-width:859px)');
+  function set() { document.querySelectorAll('details.incl').forEach(function (d) { d.open = !mq.matches; }); }
+  set(); if (mq.addEventListener) mq.addEventListener('change', set);
 })();
 /* Selected work: one sample at a time, a strip of screens for each, and a tap to enlarge. Without this script every sample shows. */
 (function () {
