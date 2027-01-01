@@ -345,6 +345,8 @@ a{color:inherit}
 .wk-thumbs button[aria-pressed="true"]{border-color:var(--maple)}
 .wk-thumbs button[aria-pressed="false"] img{opacity:.72}
 .wk-thumbs button:hover img{opacity:1}
+.wk-note{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start;margin-top:12px;padding:12px 16px;border-radius:10px;background:var(--oat);font-size:15.5px;line-height:1.45;font-weight:500}
+.wk-note::before{content:"";width:8px;height:8px;margin-top:7px;background:var(--gold)}
 dialog.zoom{width:min(1120px,96vw);max-width:none;max-height:92vh;padding:0;border:0;border-radius:14px;background:#FFFDF7;color:var(--maple);overflow:auto}
 dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;font-size:14px;color:var(--ink-soft)}
@@ -418,6 +420,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
             <button type="button" aria-pressed="false"><img src="img/work/pitch-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on unit economics: one order broken down step by step."></button>
             <button type="button" aria-pressed="false"><img src="img/work/pitch-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on the 2027 plan: four key figures and what adds to net revenue."></button>
           </div>
+          <p class="wk-note"><span>This sample uses drawn art. <b>A client build uses your own brand photos and video.</b></span></p>
         </div>
         <div class="wk-text">
           <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Also part of the Full Stack.</em></p>
@@ -437,6 +440,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
             <button type="button" aria-pressed="false"><img src="img/work/licensing-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal section on what the deal pays: three forecasts to pick from and a sales slider."></button>
             <button type="button" aria-pressed="false"><img src="img/work/licensing-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal chart of what the partner is paid each year, with the royalty steps under it."></button>
           </div>
+          <p class="wk-note"><span>This sample uses drawn art. <b>A client build uses your own brand photos and video.</b></span></p>
         </div>
         <div class="wk-text">
           <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Built for a licensing partner. Also part of the Full Stack.</em></p>
@@ -599,7 +603,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
         <details class="incl" open>
           <summary>What is included</summary>
           <ul>
-            <li>A live, branded story of the business, built on your numbers</li>
+            <li>A live, branded story of the business, built on your numbers, with your own brand photos and video</li>
             <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
             <li>Supporting files organized behind it</li>
             <li>A rehearsal session before you present</li>
