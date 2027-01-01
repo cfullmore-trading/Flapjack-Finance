@@ -7,3 +7,10 @@
 - The page closes itself after 11:59 pm Eastern on January 22, 2027 (the `CLOSES` line) and points visitors to the intro call instead.
 - It carries a `noindex` line so search engines skip it. Remove that line to make it findable.
 - `img/pitch-seat.jpg` is the picture on its link to the pitch.
+
+## Visit log
+
+Every page carries a short script, just above the Cloudflare Web Analytics line, that tells our own
+collector the page was opened (`https://demo.flapjackfinance.com/collect`). The collector, the
+database setup and the private dashboard live in the flapjack-demo repository. A new page needs the
+same script to be counted. The footer line on each page says the site keeps this log.
