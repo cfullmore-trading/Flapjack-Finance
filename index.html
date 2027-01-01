@@ -12,13 +12,13 @@
 <!-- End Google tag -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flapjack Finance | Experiential storytelling for consumer brands</title>
-<meta name="description" content="Flapjack Finance brings experiential storytelling to consumer brands: a story they can walk through and numbers they can check, for the investors, lenders, partners and buyers who need to say yes. Fractional CFO and finance systems work sit underneath.">
+<meta name="description" content="Flapjack Finance brings experiential storytelling to consumer brands: your pitch as a live page, not a slide deck, with current numbers and a file behind every figure. Fractional CFO and finance systems work sit underneath.">
 <link rel="canonical" href="https://flapjackfinance.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://flapjackfinance.com/">
 <meta property="og:title" content="Flapjack Finance">
-<meta property="og:description" content="A story they can walk through. Numbers they can check. Experiential storytelling for consumer brands.">
+<meta property="og:description" content="Your pitch as a live page, not a slide deck. A story they can walk through, and numbers they can check.">
 <meta property="og:image" content="https://flapjackfinance.com/img/social.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,6 +48,12 @@ a{color:inherit}
 
 <style>
 .hero{background:var(--maple);color:var(--cream);position:relative;overflow:hidden}
+.promo{display:block;padding:10px 20px;background:var(--gold);color:#3E2410;font-size:15.5px;line-height:1.35;text-align:center;text-decoration:none}
+.promo[hidden]{display:none}
+@media (max-width:479px){.promo b{display:block}}
+.promo b{font-family:var(--display);font-weight:600}
+.promo span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.promo:hover span{text-decoration-color:currentColor}
 .topbar{position:sticky;top:0;z-index:30;background:var(--maple);color:var(--cream);border-bottom:1px solid #694225}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
@@ -103,6 +109,7 @@ a{color:inherit}
 @media (min-width:1040px){.nav-links{display:flex}}
 @media (min-width:860px){.nav{padding-block:16px}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
+<a class="promo" id="promo" href="apply/" hidden><span><b>One Story Stack, on the house.</b> Apply by January 22.</span></a>
 <div class="topbar">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
@@ -482,6 +489,8 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 @media (max-width:859px){.incl{padding-top:4px}.incl summary{display:flex}.incl[open] ul{padding:4px 0 6px}}
 .card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
 .card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
+.addons{display:grid;gap:0 16px;align-items:start}
+@media (min-width:900px){.addons{grid-template-columns:repeat(2,minmax(0,1fr))}.addons .addon ul:not(.chips){grid-template-columns:minmax(0,1fr)}}
 .addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
 .ad-top{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:center}
 .ad-ic{grid-row:span 2;display:block;width:40px;height:40px}
@@ -560,8 +569,8 @@ details.addon[open] .ad-btn::after{content:"\2212"}
         <rect x="20" y="28" width="20" height="16" fill="#E6A91F"/>
       </svg>
       <ul>
-        <li class="l-story"><b>Story Stack</b> is the layer on top: the live story.</li>
         <li class="l-base"><b>Base Stack</b> is the layers underneath: the numbers.</li>
+        <li class="l-story"><b>Story Stack</b> is the layer on top: the live story.</li>
         <li class="l-full"><b>Full Stack</b> is the whole plate, built together.</li>
       </ul>
     </div>
@@ -612,32 +621,34 @@ details.addon[open] .ad-btn::after{content:"\2212"}
         </details>
       </article>
     </div>
-    <div class="addon">
-      <div class="ad-top"><svg class="ad-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="0" width="1" height="2" fill="#E6A91F"/><rect x="5" y="0" width="1" height="2" fill="#E6A91F"/><rect x="1" y="3" width="6" height="7" fill="#5A3418"/><rect x="7" y="4" width="2" height="1" fill="#5A3418"/><rect x="8" y="5" width="1" height="2" fill="#5A3418"/><rect x="7" y="7" width="2" height="1" fill="#5A3418"/><rect x="2" y="4" width="4" height="1" fill="#C7792B"/></svg><h3>Refills</h3><p class="ad-kind">Monthly plans</p></div>
-      <p class="ad-p">Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</p>
-      <ul class="chips">
-        <li>Care plan</li>
-        <li>Finance lead</li>
-        <li>Fractional CFO</li>
-      </ul>
+    <div class="addons">
+      <div class="addon">
+        <div class="ad-top"><svg class="ad-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="0" width="1" height="2" fill="#E6A91F"/><rect x="5" y="0" width="1" height="2" fill="#E6A91F"/><rect x="1" y="3" width="6" height="7" fill="#5A3418"/><rect x="7" y="4" width="2" height="1" fill="#5A3418"/><rect x="8" y="5" width="1" height="2" fill="#5A3418"/><rect x="7" y="7" width="2" height="1" fill="#5A3418"/><rect x="2" y="4" width="4" height="1" fill="#C7792B"/></svg><h3>Refills</h3><p class="ad-kind">Monthly plans</p></div>
+        <p class="ad-p">Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</p>
+        <ul class="chips">
+          <li>Care plan</li>
+          <li>Finance lead</li>
+          <li>Fractional CFO</li>
+        </ul>
+      </div>
+      <details class="addon tops">
+        <summary>
+          <svg class="ad-ic" viewBox="10 26 56 56" aria-hidden="true" shape-rendering="crispEdges"><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/></svg><h3>Toppings</h3><span class="ad-kind">Add-ons</span>
+          <span class="ad-p">Seven extras for when you need them.</span>
+          <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+4 more</span></span>
+          <span class="ad-btn"><span class="when-closed">See all seven</span><span class="when-open">Show fewer</span></span>
+        </summary>
+        <ul>
+          <li><span><b>Fresh Batch:</b> your story re-cut for a new audience</span></li>
+          <li><span><b>Made to Order:</b> something your business needs that is not on the menu, built on the stack you already have</span></li>
+          <li>Automated daily cash forecast</li>
+          <li>Continuous close setup, so the books stay current all month</li>
+          <li>Tax scenario models, including 280E</li>
+          <li>ERP selection and rollout support</li>
+          <li>Bookkeeping cleanup and monthly bookkeeping</li>
+        </ul>
+      </details>
     </div>
-    <details class="addon tops">
-      <summary>
-        <svg class="ad-ic" viewBox="10 26 56 56" aria-hidden="true" shape-rendering="crispEdges"><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/></svg><h3>Toppings</h3><span class="ad-kind">Add-ons</span>
-        <span class="ad-p">Seven extras for when you need them.</span>
-        <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+4 more</span></span>
-        <span class="ad-btn"><span class="when-closed">See all seven</span><span class="when-open">Show fewer</span></span>
-      </summary>
-      <ul>
-        <li><span><b>Fresh Batch:</b> your story re-cut for a new audience</span></li>
-        <li><span><b>Made to Order:</b> something your business needs that is not on the menu, built on the stack you already have</span></li>
-        <li>Automated daily cash forecast</li>
-        <li>Continuous close setup, so the books stay current all month</li>
-        <li>Tax scenario models, including 280E</li>
-        <li>ERP selection and rollout support</li>
-        <li>Bookkeeping cleanup and monthly bookkeeping</li>
-      </ul>
-    </details>
   </div>
 </section>
 
@@ -775,6 +786,11 @@ details.addon[open] .ad-btn::after{content:"\2212"}
   <div class="zoom-in"></div>
 </dialog>
 <script>
+/* The free build strip shows only while applications are open: Jan 12 to 11:59 pm Eastern on Jan 22, 2027. */
+(function () {
+  var el = document.getElementById('promo'), now = Date.now();
+  if (el && now >= Date.UTC(2027, 0, 12, 5, 0) && now < Date.UTC(2027, 0, 23, 5, 0)) el.hidden = false;
+})();
 /* The menu closes when a link is chosen, on a tap outside it, and on Escape. */
 (function () {
   var m = document.querySelector('details.menu'); if (!m) return;
@@ -853,6 +869,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
 </script>
 
 <style>
+.about .in a,.contact .lines a,.who a,.hero-cta a.more,.wk-more a,.ask-go,.foot a:not(.brand){display:inline-block;padding-block:12px;margin-block:-12px}
 .foot{padding-block:28px 40px;font-size:14px;color:var(--ink-soft)}
 .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
 .foot .fine{flex-basis:100%;font-size:13px}
@@ -872,6 +889,7 @@ details.addon[open] .ad-btn::after{content:"\2212"}
       <span><b>Flapjack</b><i>Finance</i></span>
     </a>
     <span>Serving numbers you can trust.</span>
+    <a href="apply/" style="color:inherit">Apply for a free build</a>
     <a href="https://www.linkedin.com/company/flapjack-finance/" target="_blank" rel="noopener" style="color:inherit">Flapjack Finance on LinkedIn</a>
     <span class="fine">© 2027 Flapjack Finance. This site uses Google Analytics, which sets cookies, to count visits. Details you send by email are used only to reply to you.</span>
   </div>
