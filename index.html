@@ -76,7 +76,8 @@ a{color:inherit}
 .hero h1{margin-top:14px;font-size:clamp(34px,4.4vw,60px);line-height:1.08;letter-spacing:-0.02em;max-width:19ch}
 .hero h1 span{display:block}
 .hero p{margin-top:18px;max-width:56ch;font-size:clamp(17px,1.5vw,21px);color:var(--on-maple);text-wrap:pretty}
-.hero p.label{margin-top:0;max-width:none;font-size:12px;color:var(--butter)}
+.hero p.label{margin-top:0;max-width:none;font-size:12px;color:var(--butter);align-items:flex-start}
+.hero p.label::before{margin-top:4px}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
 .hero-cta a.more{font-weight:500;color:var(--cream);text-underline-offset:4px}
 .hero-note{margin-top:14px!important;font-size:15px!important;color:var(--on-maple)}
@@ -88,7 +89,12 @@ a{color:inherit}
 .ask-q button:hover{border-color:var(--maple)}
 .ask-q button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
 .ask-a{min-height:132px;padding-top:14px;border-top:1.5px dashed var(--line)}
-.hero .ask .ask-hint{font-size:15.5px;color:var(--ink-soft)}
+.hero .ask .ask-hint{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3;color:var(--maple)}
+.race{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 12px;align-items:center;margin-top:14px;font-family:var(--mono);font-size:12.5px;font-weight:500;line-height:1.2;color:var(--ink-soft)}
+.race-k{text-transform:uppercase;letter-spacing:.06em}
+.race-bar{height:12px;background:repeating-linear-gradient(90deg,var(--maple) 0 8px,transparent 8px 11px)}
+.race-bar.now{background:linear-gradient(90deg,var(--gold) 0 8px,transparent 8px)}
+.race-v{text-align:right;color:var(--maple)}
 .ask-big{display:block;font-family:var(--display);font-weight:600;font-size:clamp(34px,4vw,44px);line-height:1.05;letter-spacing:-0.02em}
 .hero .ask .ask-line{margin-top:8px;font-size:16px;line-height:1.45}
 .hero .ask .ask-ms{margin-top:8px;font-family:var(--mono);font-size:12.5px;font-weight:500;color:#A8661C}
@@ -142,9 +148,9 @@ a{color:inherit}
   <div class="wrap">
     <div class="hero-body">
       <div>
-        <p class="label">For investors, lenders, partners and buyers</p>
+        <p class="label">For founders pitching investors, lenders, partners or buyers</p>
         <h1><span>A story they can walk through.</span> <span>Numbers they can check.</span></h1>
-        <p>Flapjack Finance brings experiential storytelling to consumer brands, for the investors, lenders, partners and buyers who need to say yes. It runs on numbers that hold up, with fractional CFO and finance systems work underneath.</p>
+        <p>Flapjack Finance brings experiential storytelling to consumer brands, for whoever needs to say yes. It runs on numbers that hold up, with fractional CFO and finance systems work underneath.</p>
         <div class="hero-cta">
           <a class="btn" href="https://pitch.flapjackfinance.com/">Take the investor&rsquo;s seat</a>
           <a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
@@ -158,7 +164,13 @@ a{color:inherit}
           <button type="button" data-q="margin" aria-pressed="false">What&rsquo;s your margin by channel?</button>
           <button type="button" data-q="cash" aria-pressed="false">How fast does a sale turn into cash?</button>
         </div>
-        <div class="ask-a" id="ask-a" aria-live="polite"><p class="ask-hint">Tap one. A deck would take three days to get back to you.</p></div>
+        <div class="ask-a" id="ask-a" aria-live="polite">
+          <p class="ask-hint">Tap one and time the answer.</p>
+          <div class="race" role="img" aria-label="A deck takes about three days to get back to you. This page answers in under a second.">
+            <span class="race-k">A deck</span><span class="race-bar"></span><span class="race-v">about 3 days</span>
+            <span class="race-k">This page</span><span class="race-bar now"></span><span class="race-v">under a second</span>
+          </div>
+        </div>
         <a class="ask-go" id="ask-go" href="https://pitch.flapjackfinance.com/" hidden>Open the file behind that number</a>
       </div>
     </div>
@@ -170,16 +182,23 @@ a{color:inherit}
 <style>
 .seats h2.big{font-size:clamp(28px,4vw,38px);line-height:1.15}
 .seats .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:52ch}
-.seatgrid{display:grid;gap:14px;margin-top:28px}
-.seatc{display:flex;flex-direction:column;gap:10px;padding:18px 20px 20px;border:1.5px solid var(--line);border-radius:14px;background:var(--oat);text-decoration:none}
-.seatc:hover{border-color:var(--maple)}
-.seat-k{padding-bottom:10px;border-bottom:1.5px dashed #D2BF90;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
-.seatc h3{font-size:24px;line-height:1.15}
-.seatc p{font-size:16px;line-height:1.45}
-.seat-go{margin-top:auto;padding-top:6px;font-weight:600;font-size:15.5px;text-decoration:underline;text-underline-offset:4px}
-@media (max-width:639px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.seatc{padding:14px 14px 16px}.seatc p{display:none}.seatc h3{font-size:20px}.seat-go{font-size:14.5px}}
-@media (min-width:640px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1100px){.seatgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.seatgrid{display:grid;gap:12px;margin-top:28px}
+.seatc{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 92px;overflow:hidden;border-radius:14px;background:var(--oat);text-decoration:none;transition:transform .15s}
+.seatc:hover{transform:translateY(-2px)}
+.seat-main{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start;padding:16px 14px 16px 16px}
+.seat-ic{display:block;width:34px;height:34px;margin-top:2px}
+.seatc h3{font-size:21px;line-height:1.15}
+.seat-d{display:none;margin-top:8px;font-size:16px;line-height:1.45}
+.seat-ask{margin-top:8px;font-size:15.5px;line-height:1.35;font-weight:600}
+.seat-ask span{display:block;margin-bottom:3px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.seat-stub{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 8px;border-left:2px dashed var(--cream);background:var(--maple);color:var(--cream);text-align:center}
+.seat-stub::before,.seat-stub::after{content:"";position:absolute;left:-9px;width:16px;height:16px;border-radius:50%;background:var(--cream)}
+.seat-stub::before{top:-8px}.seat-stub::after{bottom:-8px}
+.seat-k{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--butter)}
+.seat-stub b{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.1;white-space:nowrap}
+.seat-go{font-size:13.5px;font-weight:600;line-height:1.25;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:640px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.seatc{grid-template-columns:minmax(0,1fr) 108px}.seat-main{padding:20px 16px 20px 20px}.seatc h3{font-size:24px}.seat-d{display:block}.seat-ask{margin-top:12px}}
+@media (min-width:1100px){.seatc{grid-template-columns:minmax(0,1fr) 124px}.seat-main{grid-template-columns:40px minmax(0,1fr);gap:18px;padding:24px 20px 24px 24px}.seat-ic{width:40px;height:40px}.seat-stub b{font-size:22px}.seat-go{font-size:14.5px}}
 </style>
 <section class="section seats" id="seats" aria-labelledby="seats-h">
   <div class="wrap">
@@ -187,28 +206,48 @@ a{color:inherit}
     <p class="sub">Pick their seat and take 90 seconds of our own pitch from it.</p>
     <div class="seatgrid">
       <a class="seatc" href="https://pitch.flapjackfinance.com/?cut=short">
-        <span class="seat-k">Admit one</span>
-        <h3>Investor</h3>
-        <p>Investors read a hundred decks a week. Yours is the one they get to walk through.</p>
-        <span class="seat-go">Take the investor&rsquo;s seat</span>
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="1" y="6" width="2" height="3" fill="#5A3418"/><rect x="4" y="4" width="2" height="5" fill="#5A3418"/><rect x="7" y="1" width="2" height="8" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Investor</h3>
+            <p class="seat-d">Investors read a hundred decks a week. Yours is the one they get to walk through.</p>
+            <p class="seat-ask"><span>They ask</span>What&rsquo;s your margin by channel?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the investor&rsquo;s seat</span></div>
       </a>
       <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=lender&amp;cut=short">
-        <span class="seat-k">Admit one</span>
-        <h3>Lender</h3>
-        <p>A lender wants to see where the cash goes. Show them, week by week.</p>
-        <span class="seat-go">Take the lender&rsquo;s seat</span>
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="0" width="2" height="1" fill="#5A3418"/><rect x="2" y="1" width="6" height="1" fill="#5A3418"/><rect x="0" y="2" width="10" height="1" fill="#5A3418"/><rect x="1" y="4" width="2" height="4" fill="#5A3418"/><rect x="7" y="4" width="2" height="4" fill="#5A3418"/><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="4" y="4" width="2" height="4" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Lender</h3>
+            <p class="seat-d">A lender wants to see where the cash goes. Show them, week by week.</p>
+            <p class="seat-ask"><span>They ask</span>How fast does a sale turn into cash?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the lender&rsquo;s seat</span></div>
       </a>
       <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=buyer&amp;cut=short">
-        <span class="seat-k">Admit one</span>
-        <h3>Retail buyer</h3>
-        <p>A buyer has a short meeting and a full shelf. Walk them through why yours moves.</p>
-        <span class="seat-go">Take the buyer&rsquo;s seat</span>
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="4" width="10" height="1" fill="#5A3418"/><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="1" y="1" width="2" height="3" fill="#5A3418"/><rect x="7" y="1" width="2" height="3" fill="#5A3418"/><rect x="1" y="6" width="3" height="3" fill="#5A3418"/><rect x="8" y="6" width="1" height="3" fill="#5A3418"/><rect x="4" y="2" width="2" height="2" fill="#E6A91F"/><rect x="5" y="7" width="2" height="2" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Retail buyer</h3>
+            <p class="seat-d">A buyer has a short meeting and a full shelf. Walk them through why yours moves.</p>
+            <p class="seat-ask"><span>They ask</span>What&rsquo;s your margin after my deductions?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the buyer&rsquo;s seat</span></div>
       </a>
       <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=partner&amp;cut=short">
-        <span class="seat-k">Admit one</span>
-        <h3>Licensing partner</h3>
-        <p>A licensor is weighing you against bigger names. Let them watch the deal work.</p>
-        <span class="seat-go">Take the partner&rsquo;s seat</span>
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="0" width="2" height="2" fill="#E6A91F"/><rect x="3" y="2" width="4" height="1" fill="#E6A91F"/><rect x="0" y="3" width="10" height="1" fill="#E6A91F"/><rect x="1" y="4" width="8" height="1" fill="#E6A91F"/><rect x="2" y="5" width="6" height="2" fill="#E6A91F"/><rect x="1" y="7" width="3" height="1" fill="#E6A91F"/><rect x="6" y="7" width="3" height="1" fill="#E6A91F"/><rect x="1" y="8" width="2" height="1" fill="#E6A91F"/><rect x="7" y="8" width="2" height="1" fill="#E6A91F"/><rect x="0" y="9" width="2" height="1" fill="#E6A91F"/><rect x="8" y="9" width="2" height="1" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Licensing partner</h3>
+            <p class="seat-d">A licensor is weighing you against bigger names. Let them watch the deal work.</p>
+            <p class="seat-ask"><span>They ask</span>What royalty can one sale carry?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the partner&rsquo;s seat</span></div>
       </a>
     </div>
   </div>
@@ -253,8 +292,13 @@ a{color:inherit}
 
 <style>
 .fit h2.big,.projects h2.big,.how h2.big,.work h2.big,.faq h2.big{margin-top:14px;font-size:clamp(28px,4vw,38px);line-height:1.15;max-width:22ch}
-.fit-list{display:grid;gap:20px 40px;margin-top:28px}
-.fit-list li{padding-left:16px;border-left:2px solid var(--maple);font-size:18px;line-height:1.5;max-width:44ch}
+.fit-list{display:grid;gap:0 48px;margin-top:24px;border-bottom:1.5px dashed #D2BF90}
+.fit-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;padding-block:15px;border-top:1.5px dashed #D2BF90}
+.tick{display:block;width:28px;height:28px;margin-top:1px}
+.fit-list h3{font-size:19px;line-height:1.25}
+.fit-list p{margin-top:4px;font-size:16px;line-height:1.45;color:var(--ink-soft);max-width:44ch}
+.fit-next{margin-top:20px;font-size:17px;font-weight:500}
+.fit-next a{font-weight:600;text-underline-offset:4px}
 @media (min-width:720px){.fit-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="section fit" aria-labelledby="fit-h">
@@ -262,11 +306,12 @@ a{color:inherit}
     <p class="label">Who it's for</p>
     <h2 class="big" id="fit-h">Is this you?</h2>
     <ul class="fit-list">
-      <li>You are preparing for a raise, a sale, a lender review or a licensing deal, and a slide deck is not doing the business justice.</li>
-      <li>The people you are pitching keep asking for numbers you cannot pull quickly.</li>
-      <li>Your close is slow, or nobody trusts the inventory and margin figures.</li>
-      <li>You are outgrowing your finance function, or you have been quoted for an ERP you may not need.</li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>A slide deck is not doing the business justice</h3><p>You are preparing for a raise, a sale, a lender review or a licensing deal.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>The numbers come too slowly</h3><p>The people you are pitching keep asking for figures you cannot pull quickly.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>Nobody trusts the figures</h3><p>Your close is slow, or the inventory and margin numbers get second-guessed.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>You are outgrowing your finance function</h3><p>Or you have been quoted for an ERP you may not need.</p></div></li>
     </ul>
+    <p class="fit-next">If any of these is you, start with a one-week <a href="#projects">Short Stack</a>.</p>
   </div>
 </section>
 
@@ -388,9 +433,17 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
 .card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
 .addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
-.addon-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
-.addon b{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
-.addon-head span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
+.ad-top{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:center}
+.ad-ic{grid-row:span 2;display:block;width:40px;height:40px}
+.addon h3{font-size:22px;line-height:1.2}
+.ad-kind{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.ad-p{display:block;margin-top:12px;font-size:16px;line-height:1.5;max-width:74ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips li,.chips span{display:block;padding:7px 12px;border:1.5px solid var(--line);border-radius:8px;background:#FFFDF7;font-size:15px;font-weight:600;line-height:1.3}
+.chips .more{border-style:dashed;background:none;color:var(--ink-soft)}
+.addon ul.chips{display:flex;gap:8px;padding-top:0;border-top:0}
+.addon ul.chips li{display:block}
+.addon ul.chips li::before{content:none}
 .addon ul{display:grid;gap:8px 32px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
 .addon li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
 .addon li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
@@ -414,11 +467,17 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 .stackfig li{padding-left:16px;border-left:6px solid var(--maple)}
 .stackfig li.l-story{border-color:#C7792B}.stackfig li.l-full{border-image:linear-gradient(#E6A91F 0 18%,#C7792B 18% 45%,#5A3418 45%) 1}
 .stackfig + .cards{margin-top:14px}
-details.addon summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;cursor:pointer;list-style:none}
+details.addon summary{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:center;cursor:pointer;list-style:none}
+details.addon summary>.ad-p,details.addon summary>.chips,details.addon summary>.ad-btn{grid-column:1/-1}
+details.addon summary>.ad-btn{justify-self:start}
 details.addon summary::-webkit-details-marker{display:none}
-details.addon summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:20px;line-height:1;color:var(--maple)}
-details.addon[open] summary::after{content:"\2212"}
-details.addon summary span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
+.ad-btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;padding:0 18px;border:1.5px solid var(--maple);border-radius:10px;font-family:var(--display);font-weight:600;font-size:16px}
+.ad-btn::after{content:"+";font-size:20px;line-height:1}
+details.addon summary:hover .ad-btn{background:var(--oat)}
+details.addon .when-open,details.addon[open] .when-closed,details.addon[open] .chips{display:none}
+details.addon[open] .when-open{display:inline}
+details.addon[open] .ad-btn::after{content:"\2212"}
+.addon li b{font-weight:600}
 @media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
 .card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
 </style>
@@ -495,18 +554,24 @@ details.addon summary span{font-size:15px;line-height:1.45;color:var(--ink-soft)
       </article>
     </div>
     <div class="addon">
-      <p class="addon-head"><b>Refills</b><span>Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</span></p>
-      <ul>
+      <div class="ad-top"><svg class="ad-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="0" width="1" height="2" fill="#E6A91F"/><rect x="5" y="0" width="1" height="2" fill="#E6A91F"/><rect x="1" y="3" width="6" height="7" fill="#5A3418"/><rect x="7" y="4" width="2" height="1" fill="#5A3418"/><rect x="8" y="5" width="1" height="2" fill="#5A3418"/><rect x="7" y="7" width="2" height="1" fill="#5A3418"/><rect x="2" y="4" width="4" height="1" fill="#C7792B"/></svg><h3>Refills</h3><p class="ad-kind">Monthly plans</p></div>
+      <p class="ad-p">Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</p>
+      <ul class="chips">
         <li>Care plan</li>
         <li>Finance lead</li>
         <li>Fractional CFO</li>
       </ul>
     </div>
-    <details class="addon">
-      <summary><b>Toppings</b><span>Ten add-ons for when you need them. Tap to see the menu.</span></summary>
+    <details class="addon tops">
+      <summary>
+        <svg class="ad-ic" viewBox="10 26 56 56" aria-hidden="true" shape-rendering="crispEdges"><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/></svg><h3>Toppings</h3><span class="ad-kind">Add-ons</span>
+        <span class="ad-p">Ten extras for when you need them.</span>
+        <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+7 more</span></span>
+        <span class="ad-btn"><span class="when-closed">See all ten</span><span class="when-open">Show fewer</span></span>
+      </summary>
       <ul>
-        <li>Fresh Batch: your story re-cut for a new audience</li>
-        <li>Made to Order: something your business needs that is not on the menu, built on the stack you already have</li>
+        <li><span><b>Fresh Batch:</b> your story re-cut for a new audience</span></li>
+        <li><span><b>Made to Order:</b> something your business needs that is not on the menu, built on the stack you already have</span></li>
         <li>Automated daily cash forecast</li>
         <li>Continuous close setup, so the books stay current all month</li>
         <li>Margin by product and channel</li>
@@ -577,28 +642,38 @@ details.addon summary span{font-size:15px;line-height:1.45;color:var(--ink-soft)
 <style>
 .about{background:var(--oat)}
 .about-grid{display:grid;gap:24px 56px;margin-top:18px}
-.about .portrait{display:block;width:100%;max-width:220px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
-.about h2{margin-top:18px;font-size:clamp(26px,3.6vw,32px);line-height:1.15}
+.about-id{display:grid;grid-template-columns:124px minmax(0,1fr);gap:18px;align-items:center}
+.about .portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.about h2{font-size:clamp(25px,3.6vw,32px);line-height:1.15}
+.namecard{display:grid;grid-template-columns:clamp(64px,16vw,96px) minmax(0,1fr);gap:clamp(16px,4vw,28px);align-items:center;margin-top:24px;padding:20px 22px;border-radius:14px;background:var(--cream);max-width:640px}
+.nc-logo{display:block;width:100%;height:auto}
+.namecard p{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.2vw,21px);line-height:1.35;text-wrap:pretty}
 .about .role{margin-top:6px;font-weight:500;color:var(--ink-soft)}
 .about p.bio{font-size:18px;line-height:1.6;max-width:58ch;text-wrap:pretty}
 .about p.bio + p.bio{margin-top:16px}
 .tags{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;font-size:14.5px;font-weight:500;color:var(--ink-soft)}
 .tags li{display:flex;align-items:center;gap:9px}
 .tags li::before{content:"";width:6px;height:6px;background:var(--gold)}
-@media (min-width:860px){.about-grid{grid-template-columns:280px minmax(0,1fr);align-items:start}.about .portrait{max-width:none}}
+@media (min-width:860px){.about-grid{grid-template-columns:280px minmax(0,1fr);align-items:start}.about-id{display:block}.about h2{margin-top:18px}}
 </style>
 <section class="section about" id="about" aria-labelledby="about-h">
   <div class="wrap">
     <p class="label">About</p>
     <div class="about-grid">
-      <div>
+      <div class="about-id">
         <img class="portrait" src="img/principal.jpg?v=3" width="720" height="900" alt="Christine Fullmore, Principal of Flapjack Finance">
-        <h2 id="about-h">Christine Fullmore, MBA</h2>
-        <p class="role">Principal, Flapjack Finance</p>
+        <div>
+          <h2 id="about-h">Christine Fullmore, MBA</h2>
+          <p class="role">Principal, Flapjack Finance</p>
+        </div>
       </div>
       <div>
         <p class="bio">Christine has led finance as a controller and interim CFO, most recently in consumer products. She has been the first finance hire at growing companies, working directly with founders and CEOs to build the finance function and the systems around it.</p>
-        <p class="bio">Our work covers finance, production planning and inventory, because in a product company they all draw on the same cash. And yes, the name is a nod to the full stack: the story on top, with the finance, operations and systems underneath.</p>
+        <p class="bio">Our work covers finance, production planning and inventory, because in a product company they all draw on the same cash.</p>
+        <div class="namecard">
+          <svg class="nc-logo" viewBox="12 28 96 76" aria-hidden="true"><rect x="16" y="68" width="64" height="16" fill="#5A3418"/><rect x="12" y="72" width="4" height="8" fill="#5A3418"/><rect x="80" y="72" width="4" height="8" fill="#5A3418"/><rect x="16" y="88" width="88" height="16" fill="#5A3418"/><rect x="12" y="92" width="4" height="8" fill="#5A3418"/><rect x="104" y="92" width="4" height="8" fill="#5A3418"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/></svg>
+          <p>And yes, the name is a nod to the full stack: the story on top, with the finance, operations and systems underneath.</p>
+        </div>
       </div>
     </div>
   </div>
