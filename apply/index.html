@@ -499,7 +499,7 @@ a{color:inherit}
         <a class="more" href="https://flapjackfinance.com/">flapjackfinance.com</a>
         <span>hello@flapjackfinance.com</span>
       </div>
-      <small>&copy; 2027 Flapjack Finance. This site uses Google Analytics, which sets cookies, to count visits. One Story Stack is offered in this round. The build is described in a written agreement, and nothing on this page is a promise of a raise or any investor outcome.</small>
+      <small>&copy; 2027 Flapjack Finance. This site uses Google Analytics and our own visit log, which set cookies, to count visits and see which pages are read. If you arrive through a personal link or a demo password we sent you, your visits are connected to that invitation. One Story Stack is offered in this round. The build is described in a written agreement, and nothing on this page is a promise of a raise or any investor outcome.</small>
     </div>
   </div>
 </footer>
@@ -581,6 +581,21 @@ a{color:inherit}
   });
 })();
 </script>
+<!-- Flapjack visit log: tells our own collector that this page was opened. Dashboard and details: the flapjack-demo repository. -->
+<script>
+(function () {
+  try {
+    fetch("https://demo.flapjackfinance.com/collect", {
+      method: "POST",
+      credentials: "include",
+      keepalive: true,
+      headers: { "content-type": "text/plain" },
+      body: JSON.stringify({ u: location.href, t: document.title, r: document.referrer })
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
+<!-- End Flapjack visit log -->
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b712f378e97244bab52d03cc50c79147"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
