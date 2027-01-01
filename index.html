@@ -11,15 +11,15 @@
 </script>
 <!-- End Google tag -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flapjack Finance | Experiential investor storytelling for consumer brands</title>
-<meta name="description" content="Flapjack Finance brings experiential investor storytelling to consumer brands: a pitch investors can walk around in, built on numbers that hold up. Fractional CFO and finance systems work sit underneath.">
+<title>Flapjack Finance | Experiential storytelling for consumer brands</title>
+<meta name="description" content="Flapjack Finance brings experiential storytelling to consumer brands: your pitch as a live page, not a slide deck, with current numbers and a file behind every figure. Fractional CFO and finance systems work sit underneath.">
 <link rel="canonical" href="https://flapjackfinance.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://flapjackfinance.com/">
 <meta property="og:title" content="Flapjack Finance">
-<meta property="og:description" content="A pitch investors can walk around in. Experiential investor storytelling for consumer brands.">
-<meta property="og:image" content="https://flapjackfinance.com/img/social.png?v=2">
+<meta property="og:description" content="Your pitch as a live page, not a slide deck. A story they can walk through, and numbers they can check.">
+<meta property="og:image" content="https://flapjackfinance.com/img/social.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -48,6 +48,13 @@ a{color:inherit}
 
 <style>
 .hero{background:var(--maple);color:var(--cream);position:relative;overflow:hidden}
+.promo{display:block;padding:10px 20px;background:var(--gold);color:#3E2410;font-size:15.5px;line-height:1.35;text-align:center;text-decoration:none}
+.promo[hidden]{display:none}
+.promo i{font-style:normal}.promo .sm{display:none}
+@media (max-width:479px){.promo{padding:12px 8px;font-size:clamp(12px,3.75vw,15px);white-space:nowrap}.promo .lg{display:none}.promo .sm{display:inline}}
+.promo b{font-family:var(--display);font-weight:600}
+.promo span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.promo:hover span{text-decoration-color:currentColor}
 .topbar{position:sticky;top:0;z-index:30;background:var(--maple);color:var(--cream);border-bottom:1px solid #694225}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
@@ -57,14 +64,54 @@ a{color:inherit}
 .nav-links a{text-decoration:none;color:var(--on-maple)}
 .nav-links a:hover{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
 .nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+.nav-end{display:flex;align-items:center;gap:10px}
+.nav .btn{white-space:nowrap}
+@media (max-width:430px){.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14.5px}.nav-end{gap:8px}.brand{gap:8px}.brand svg{width:42px;height:34px}.brand b{font-size:17px;letter-spacing:.12em}.brand i{letter-spacing:.42em}}
+.menu{position:relative}
+@media (min-width:1040px){.menu{display:none}}
+@media (max-width:350px){.nav .btn{display:none}}
+.menu summary{display:grid;place-items:center;width:40px;height:40px;border:1.5px solid #7A5030;border-radius:10px;cursor:pointer;list-style:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary span{display:block;width:18px;height:2px;background:var(--cream);box-shadow:0 6px 0 var(--cream),0 -6px 0 var(--cream)}
+.menu[open] summary{background:var(--cream);border-color:var(--cream)}
+.menu[open] summary span{background:var(--maple);box-shadow:0 6px 0 var(--maple),0 -6px 0 var(--maple)}
+.menu-panel{position:absolute;right:0;top:calc(100% + 12px);width:min(300px,calc(100vw - 40px));max-height:calc(100vh - 96px);overflow:auto;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--cream);color:var(--maple);box-shadow:0 24px 48px -20px rgba(0,0,0,.55)}
+.menu-panel hr{margin:6px 12px;border:0;border-top:1px solid var(--line)}
+.menu-panel a{display:block;padding:11px 12px;border-radius:8px;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.25;text-decoration:none}
+.menu-panel a:hover{background:var(--oat)}
 .hero-body{display:grid;gap:40px;align-items:center;padding-block:clamp(36px,7vw,72px) clamp(48px,8vw,88px)}
-.hero h1{font-size:clamp(34px,4.4vw,60px);line-height:1.08;letter-spacing:-0.02em;max-width:19ch}
+.hero h1{margin-top:14px;font-size:clamp(34px,4.4vw,60px);line-height:1.08;letter-spacing:-0.02em;max-width:19ch}
+.hero h1 span{display:block}
 .hero p{margin-top:18px;max-width:56ch;font-size:clamp(17px,1.5vw,21px);color:var(--on-maple);text-wrap:pretty}
+.hero p.label{margin-top:0;max-width:none;font-size:12px;color:var(--butter);align-items:flex-start}
+.hero p.label::before{margin-top:4px}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
 .hero-cta a.more{font-weight:500;color:var(--cream);text-underline-offset:4px}
-.hero-shot{max-width:640px;border-color:#7A5030;box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
-@media (min-width:860px){.nav{padding-block:16px}.nav-links{display:flex}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
+.hero-note{margin-top:14px!important;font-size:15px!important;color:var(--on-maple)}
+@media (max-width:639px){.hero-more{display:none}.hero-body{gap:32px}.hero-cta{margin-top:22px}}
+.ask{display:grid;gap:14px;max-width:560px;padding:22px;border-radius:16px;background:var(--cream);color:var(--maple);box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hero .ask p{margin:0;max-width:none;color:inherit}
+.hero .ask .ask-k{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.25}
+.mari{display:inline-block;height:1.5em;width:auto;margin-right:3px;vertical-align:-.43em}
+.ask-q{display:grid;gap:8px}
+.ask-q button{display:block;width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:inherit;font:600 16px/1.3 var(--body);text-align:left;cursor:pointer}
+.ask-q button:hover{border-color:var(--maple)}
+.ask-q button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.ask-a{min-height:132px;padding-top:14px;border-top:1.5px dashed var(--line)}
+.hero .ask .ask-hint{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3;color:var(--maple)}
+.race{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 12px;align-items:center;margin-top:14px;font-family:var(--mono);font-size:12.5px;font-weight:500;line-height:1.2;color:var(--ink-soft)}
+.race-k{text-transform:uppercase;letter-spacing:.06em}
+.race-bar{height:12px;background:repeating-linear-gradient(90deg,var(--maple) 0 8px,transparent 8px 11px)}
+.race-bar.now{background:linear-gradient(90deg,var(--gold) 0 8px,transparent 8px)}
+.race-v{text-align:right;color:var(--maple)}
+.ask-big{display:block;font-family:var(--display);font-weight:600;font-size:clamp(34px,4vw,44px);line-height:1.05;letter-spacing:-0.02em}
+.hero .ask .ask-line{margin-top:8px;font-size:16px;line-height:1.45}
+.hero .ask .ask-ms{margin-top:8px;font-family:var(--mono);font-size:12.5px;font-weight:500;color:#A8661C}
+.ask-go{justify-self:start;font-weight:600;font-size:15.5px;text-underline-offset:4px}
+@media (min-width:1040px){.nav-links{display:flex}}
+@media (min-width:860px){.nav{padding-block:16px}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
+<a class="promo" id="promo" href="apply/" hidden><span><b>One Story Stack, on the house.</b> Apply by <i class="lg">January</i><i class="sm">Jan</i> 22.</span></a>
 <div class="topbar">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
@@ -79,12 +126,31 @@ a{color:inherit}
         <span><b>Flapjack</b><i>Finance</i></span>
       </a>
       <div class="nav-links">
-        <a href="#projects">Projects</a>
+        <a href="https://pitch.flapjackfinance.com/">See our pitch</a>
         <a href="#work">Work</a>
+        <a href="#projects">Pricing</a>
         <a href="#how">How it works</a>
+        <a href="#questions">FAQ</a>
         <a href="#about">About</a>
       </div>
-      <a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a call</a>
+      <div class="nav-end">
+        <a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a call</a>
+        <details class="menu">
+          <summary aria-label="Menu"><span></span></summary>
+          <div class="menu-panel">
+            <a href="#work">Work</a>
+            <a href="#projects">Pricing</a>
+            <a href="#how">How it works</a>
+            <a href="#questions">FAQ</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <hr>
+            <a href="https://pitch.flapjackfinance.com/">See our pitch</a>
+            <a href="apply/">Apply for a free build</a>
+            <a href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a call</a>
+          </div>
+        </details>
+      </div>
     </nav>
   </div>
 </div>
@@ -92,14 +158,31 @@ a{color:inherit}
   <div class="wrap">
     <div class="hero-body">
       <div>
-        <h1>A pitch investors can walk around in</h1>
-        <p>Flapjack Finance brings experiential investor storytelling to consumer brands, on numbers that hold up. Fractional CFO and finance systems work sit underneath.</p>
+        <p class="label">For founders pitching investors, lenders, partners or buyers</p>
+        <h1><span>A story they can walk through.</span> <span>Numbers they can check.</span></h1>
+        <p>Flapjack Finance brings &ldquo;experiential storytelling&rdquo; to consumer brands: your pitch as a live page, not a slide deck.<span class="hero-more"> Your audience moves through it, with current numbers and a file behind every figure. Fractional CFO and finance systems work sit underneath.</span></p>
         <div class="hero-cta">
-          <a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
-          <a class="more" href="#how">See how it works</a>
+          <a class="btn" href="https://pitch.flapjackfinance.com/">Take the investor&rsquo;s seat</a>
+          <a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
         </div>
+        <p class="hero-note">Our own pitch, built the way we build yours. About seven minutes, no sign-up.</p>
       </div>
-      <div class="shot hero-shot"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SAMPLE BRAND CO.</text><text x="386" y="17" class="b" font-size="7.5" fill="#F1E4C8" text-anchor="end">Why now · Product · Economics · Plan · The raise</text><line x1="0" y1="26.5" x2="400" y2="26.5" stroke="#7A5030"/><text x="14" y="50" class="m" font-size="7.5" fill="#F4C95D" letter-spacing="1">SERIES A · INVESTOR OVERVIEW</text><text x="14" y="76" class="d" font-size="22" fill="#FBF4E4">The plan, chapter</text><text x="14" y="100" class="d" font-size="22" fill="#F4C95D">by chapter.</text><text x="14" y="117" class="b" font-size="8.5" fill="#F1E4C8">Every figure backed by the model and data room.</text><line x1="14" y1="130.5" x2="386" y2="130.5" stroke="#7A5030"/><text x="14" y="154" class="d" font-size="17" fill="#F4C95D">$6M</text><text x="14" y="168" class="b" font-size="7.5" fill="#F1E4C8">Series A raise</text><line x1="101.5" y1="136" x2="101.5" y2="174" stroke="#7A5030"/><text x="109" y="154" class="d" font-size="17" fill="#F4C95D">$9.4M</text><text x="109" y="168" class="b" font-size="7.5" fill="#F1E4C8">2026 net sales</text><line x1="196.5" y1="136" x2="196.5" y2="174" stroke="#7A5030"/><text x="204" y="154" class="d" font-size="17" fill="#F4C95D">$21M</text><text x="204" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 plan</text><line x1="291.5" y1="136" x2="291.5" y2="174" stroke="#7A5030"/><text x="299" y="154" class="d" font-size="17" fill="#F4C95D">18%</text><text x="299" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 EBITDA margin</text><text x="14" y="204" class="m" font-size="7" fill="#F4C95D" letter-spacing="1">NET SALES BRIDGE</text><text x="14" y="216" class="b" font-size="7.5" fill="#F1E4C8">2026 to the 2027 plan</text><rect x="150" y="215.4" width="44" height="20.6" fill="#FBF4E4"/><text x="172" y="211.9" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$9.4M</text><text x="172" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2026</text><rect x="212" y="210.8" width="44" height="4.6" fill="#E6A91F"/><text x="234" y="207.3" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$2.1M</text><text x="234" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Online</text><rect x="274" y="190.0" width="44" height="20.8" fill="#E6A91F"/><text x="296" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$9.5M</text><text x="296" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Retail</text><rect x="336" y="190.0" width="44" height="46.0" fill="#FBF4E4"/><text x="358" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$21M</text><text x="358" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2027 plan</text></svg></div>
+      <div class="ask" id="ask">
+        <p class="ask-k"><svg class="mari" viewBox="0 0 190 46" role="img" aria-label="Marisole"><circle cx="23" cy="23" r="22" fill="#F8E3A3"/><circle cx="23" cy="23" r="13" fill="#E05A2B"/><circle cx="23" cy="23" r="10" fill="#F8E3A3"/><path d="M23 13v20M13 23h20M15.9 15.9l14.2 14.2M30.1 15.9 15.9 30.1" stroke="#E05A2B" stroke-width="1.8" stroke-linecap="round"/><circle cx="23" cy="23" r="2.2" fill="#E05A2B"/><path transform="translate(58 33.85)" fill="#C8102E" d="M8.10 -13.46L8.10 -4.00Q8.10 -3.20 8.19 -2.89Q8.29 -2.59 8.53 -2.43L8.82 -2.25Q9.38 -1.86 9.38 -1.19Q9.38 -0.00 8.21 -0.00L2.23 -0.00Q1.63 -0.00 1.27 -0.32Q0.92 -0.64 0.92 -1.19Q0.92 -1.61 1.11 -1.90Q1.29 -2.19 1.64 -2.42L1.91 -2.57Q2.13 -2.72 2.25 -3.00Q2.36 -3.27 2.36 -4.00L2.36 -9.34Q2.36 -9.98 2.20 -10.22Q2.04 -10.46 1.77 -10.59L1.44 -10.70Q1.12 -10.89 0.93 -11.13Q0.73 -11.37 0.73 -11.76Q0.73 -12.20 1.00 -12.51Q1.26 -12.82 1.85 -13.04L4.80 -14.19Q5.51 -14.47 5.97 -14.60Q6.44 -14.73 6.94 -14.73Q7.48 -14.73 7.79 -14.37Q8.10 -14.01 8.10 -13.46ZM7.70 -9.33L6.63 -10.57L7.33 -11.24Q9.33 -13.17 10.82 -13.96Q12.30 -14.75 13.56 -14.75Q15.46 -14.75 16.64 -13.45Q17.81 -12.16 17.81 -10.04L17.81 -4.00Q17.81 -3.20 17.91 -2.90Q18.00 -2.60 18.24 -2.43L18.53 -2.25Q19.09 -1.86 19.09 -1.19Q19.09 -0.00 17.92 -0.00L11.97 -0.00Q10.79 -0.00 10.79 -1.19Q10.79 -1.86 11.36 -2.25L11.65 -2.43Q11.89 -2.59 11.98 -2.89Q12.08 -3.20 12.08 -4.00L12.08 -8.64Q12.08 -9.66 11.63 -10.18Q11.18 -10.71 10.40 -10.71Q9.88 -10.71 9.34 -10.51Q8.80 -10.31 8.23 -9.81L7.70 -9.33ZM17.30 -9.35L16.23 -10.59L16.92 -11.25Q18.89 -13.14 20.32 -13.94Q21.75 -14.75 22.97 -14.75Q24.82 -14.75 25.84 -13.48Q26.87 -12.21 27.09 -10.13L27.77 -4.00Q27.85 -3.27 27.93 -3.00Q28.01 -2.72 28.23 -2.57L28.49 -2.42Q28.83 -2.17 29.02 -1.89Q29.21 -1.61 29.21 -1.19Q29.21 -0.64 28.86 -0.32Q28.52 -0.00 27.90 -0.00L21.85 -0.00Q20.67 -0.00 20.67 -1.19Q20.67 -1.86 21.24 -2.25L21.53 -2.43Q21.77 -2.59 21.90 -2.89Q22.04 -3.19 21.96 -3.99L21.44 -8.67Q21.34 -9.68 20.95 -10.20Q20.57 -10.71 19.80 -10.71Q19.34 -10.71 18.86 -10.50Q18.38 -10.30 17.82 -9.82L17.30 -9.35ZM39.23 -2.35L39.23 -2.77L38.70 -2.91L38.70 -11.20Q38.70 -11.86 38.33 -12.25Q37.97 -12.64 37.34 -12.64Q36.84 -12.64 36.51 -12.42Q36.17 -12.19 36.17 -11.83L36.17 -10.91Q36.17 -9.74 35.38 -9.10Q34.59 -8.46 33.13 -8.46Q31.87 -8.46 31.25 -9.01Q30.64 -9.55 30.64 -10.52Q30.64 -11.50 31.55 -12.47Q32.47 -13.44 34.31 -14.08Q36.15 -14.72 38.91 -14.72Q41.70 -14.72 43.06 -13.57Q44.42 -12.42 44.42 -10.45L44.42 -3.77Q44.42 -3.53 44.55 -3.34Q44.69 -3.16 45.00 -3.16Q45.18 -3.16 45.29 -3.20Q45.40 -3.25 45.49 -3.32Q45.57 -3.37 45.66 -3.41Q45.74 -3.46 45.86 -3.46Q46.23 -3.46 46.44 -3.20Q46.64 -2.94 46.64 -2.56Q46.64 -1.86 46.18 -1.17Q45.73 -0.49 44.90 -0.04Q44.07 0.40 42.92 0.40Q41.35 0.40 40.29 -0.37Q39.23 -1.14 39.23 -2.35ZM30.08 -3.22Q30.08 -5.27 31.95 -6.48Q33.82 -7.69 36.92 -7.69Q37.78 -7.69 38.49 -7.59Q39.19 -7.48 39.64 -7.28L39.07 -5.63Q38.72 -5.80 38.37 -5.88Q38.02 -5.97 37.60 -5.97Q36.83 -5.97 36.36 -5.53Q35.90 -5.09 35.90 -4.35Q35.90 -3.58 36.35 -3.14Q36.80 -2.70 37.54 -2.70Q38.11 -2.70 38.58 -2.93Q39.05 -3.15 39.31 -3.47L39.69 -1.82Q38.94 -0.76 37.53 -0.18Q36.13 0.40 34.55 0.40Q32.51 0.40 31.30 -0.62Q30.08 -1.65 30.08 -3.22ZM53.77 -7.88Q53.77 -10.24 54.36 -11.76Q54.96 -13.28 56.00 -14.01Q57.04 -14.75 58.36 -14.75Q59.79 -14.75 60.63 -13.81Q61.46 -12.87 61.46 -11.03Q61.46 -9.24 60.75 -8.41Q60.04 -7.57 58.88 -7.57Q57.68 -7.57 57.07 -8.12Q56.46 -8.67 56.46 -9.61L56.46 -10.23Q56.46 -10.66 56.27 -10.86Q56.07 -11.06 55.75 -11.06Q55.40 -11.06 55.10 -10.75Q54.80 -10.44 54.62 -9.81Q54.45 -9.19 54.45 -8.25L53.77 -7.88ZM54.10 -13.30L54.45 -10.31L54.45 -4.00Q54.45 -3.33 54.64 -2.98Q54.83 -2.64 55.28 -2.57L56.35 -2.42Q56.88 -2.35 57.11 -2.01Q57.34 -1.68 57.34 -1.19Q57.34 -0.64 57.00 -0.32Q56.65 -0.00 56.03 -0.00L48.65 -0.00Q48.05 -0.00 47.70 -0.32Q47.34 -0.64 47.34 -1.19Q47.34 -1.61 47.53 -1.90Q47.72 -2.18 48.07 -2.42L48.33 -2.57Q48.56 -2.71 48.67 -2.99Q48.79 -3.27 48.79 -4.00L48.79 -9.34Q48.79 -9.98 48.63 -10.22Q48.47 -10.46 48.19 -10.59L47.87 -10.70Q47.55 -10.88 47.35 -11.12Q47.15 -11.37 47.15 -11.76Q47.15 -12.20 47.42 -12.51Q47.69 -12.82 48.28 -13.04L51.28 -14.19Q51.89 -14.43 52.32 -14.58Q52.74 -14.73 53.06 -14.73Q53.48 -14.73 53.74 -14.42Q54.01 -14.11 54.10 -13.30ZM69.62 -13.46L69.62 -4.00Q69.62 -3.27 69.74 -3.00Q69.86 -2.72 70.08 -2.57L70.34 -2.42Q70.68 -2.19 70.87 -1.90Q71.06 -1.61 71.06 -1.19Q71.06 -0.64 70.71 -0.32Q70.37 -0.00 69.75 -0.00L63.70 -0.00Q63.10 -0.00 62.74 -0.32Q62.39 -0.64 62.39 -1.19Q62.39 -1.61 62.58 -1.90Q62.76 -2.19 63.11 -2.42L63.38 -2.57Q63.60 -2.72 63.72 -3.00Q63.83 -3.27 63.83 -4.00L63.83 -9.34Q63.83 -9.98 63.67 -10.22Q63.51 -10.46 63.24 -10.59L62.91 -10.70Q62.59 -10.89 62.40 -11.13Q62.20 -11.37 62.20 -11.76Q62.20 -12.20 62.47 -12.51Q62.73 -12.82 63.32 -13.04L66.32 -14.19Q67.03 -14.47 67.49 -14.60Q67.96 -14.73 68.46 -14.73Q69.00 -14.73 69.31 -14.37Q69.62 -14.01 69.62 -13.46ZM66.40 -16.26Q64.85 -16.26 63.94 -17.00Q63.03 -17.75 63.03 -19.02Q63.03 -20.28 63.94 -21.01Q64.85 -21.73 66.40 -21.73Q67.96 -21.73 68.87 -21.01Q69.78 -20.28 69.78 -19.02Q69.78 -17.75 68.87 -17.00Q67.96 -16.26 66.40 -16.26ZM79.26 -1.87Q80.10 -1.87 80.49 -2.20Q80.89 -2.53 80.89 -2.98Q80.89 -3.28 80.71 -3.53Q80.52 -3.79 80.18 -3.97Q79.84 -4.16 79.36 -4.27Q76.92 -4.78 75.42 -5.53Q73.93 -6.29 73.25 -7.33Q72.57 -8.37 72.57 -9.71Q72.57 -12.01 74.15 -13.38Q75.74 -14.74 79.01 -14.74Q79.91 -14.74 80.58 -14.58Q81.25 -14.41 81.72 -14.25Q82.20 -14.08 82.52 -14.08Q82.83 -14.08 83.05 -14.25Q83.26 -14.42 83.48 -14.60Q83.71 -14.77 84.03 -14.77Q84.48 -14.77 84.84 -14.48Q85.21 -14.18 85.47 -13.48L86.03 -11.97Q86.40 -11.01 86.20 -10.34Q86.00 -9.66 85.43 -9.45Q84.85 -9.25 84.17 -9.47Q83.50 -9.68 83.03 -10.27Q82.54 -10.91 81.99 -11.42Q81.44 -11.93 80.77 -12.22Q80.10 -12.51 79.26 -12.51Q78.41 -12.51 77.99 -12.12Q77.57 -11.74 77.57 -11.15Q77.57 -10.74 77.79 -10.44Q78.01 -10.15 78.49 -9.94Q78.97 -9.74 79.74 -9.62Q81.90 -9.33 83.26 -8.63Q84.61 -7.93 85.25 -6.86Q85.89 -5.80 85.89 -4.41Q85.89 -2.97 85.09 -1.89Q84.28 -0.81 82.86 -0.21Q81.43 0.39 79.58 0.39Q78.40 0.39 77.68 0.23Q76.96 0.06 76.58 -0.11Q76.20 -0.28 76.06 -0.28Q75.76 -0.28 75.52 -0.11Q75.27 0.06 75.03 0.23Q74.78 0.39 74.48 0.39Q74.09 0.39 73.78 0.12Q73.47 -0.16 73.31 -0.83L72.88 -2.66Q72.70 -3.44 72.85 -4.08Q72.99 -4.71 73.59 -4.88Q74.09 -5.01 74.61 -4.74Q75.14 -4.47 75.60 -3.87Q76.30 -2.91 77.24 -2.39Q78.18 -1.87 79.26 -1.87ZM96.12 -14.74Q98.60 -14.74 100.45 -13.77Q102.30 -12.80 103.32 -11.09Q104.35 -9.37 104.35 -7.11Q104.35 -4.99 103.28 -3.29Q102.22 -1.59 100.32 -0.59Q98.41 0.40 95.90 0.40Q93.43 0.40 91.58 -0.57Q89.73 -1.53 88.70 -3.26Q87.67 -4.99 87.67 -7.29Q87.67 -9.37 88.74 -11.06Q89.80 -12.75 91.70 -13.75Q93.59 -14.74 96.12 -14.74ZM97.24 -2.54Q97.83 -2.69 98.17 -3.35Q98.51 -4.01 98.53 -5.11Q98.56 -6.22 98.18 -7.70Q97.78 -9.26 97.23 -10.23Q96.69 -11.20 96.07 -11.60Q95.45 -12.01 94.84 -11.85Q94.28 -11.71 93.93 -11.08Q93.58 -10.44 93.54 -9.34Q93.51 -8.24 93.90 -6.68Q94.30 -5.11 94.84 -4.15Q95.39 -3.18 96.01 -2.79Q96.64 -2.39 97.24 -2.54ZM113.01 -21.29L113.01 -4.00Q113.01 -3.27 113.13 -3.00Q113.26 -2.72 113.47 -2.57L113.73 -2.42Q114.08 -2.19 114.27 -1.90Q114.45 -1.61 114.45 -1.19Q114.45 -0.64 114.11 -0.32Q113.76 -0.00 113.15 -0.00L107.09 -0.00Q106.49 -0.00 106.14 -0.32Q105.78 -0.64 105.78 -1.19Q105.78 -1.61 105.97 -1.90Q106.16 -2.19 106.51 -2.42L106.77 -2.57Q107.00 -2.72 107.11 -3.00Q107.23 -3.27 107.23 -4.00L107.23 -17.18Q107.23 -17.81 107.07 -18.05Q106.91 -18.29 106.63 -18.43L106.31 -18.54Q105.99 -18.72 105.79 -18.96Q105.59 -19.21 105.59 -19.60Q105.59 -20.04 105.86 -20.35Q106.13 -20.66 106.72 -20.88L109.71 -22.03Q110.42 -22.30 110.89 -22.43Q111.35 -22.56 111.86 -22.56Q112.39 -22.56 112.70 -22.21Q113.01 -21.85 113.01 -21.29ZM130.40 -9.23Q130.40 -8.05 129.70 -7.42Q129.00 -6.79 127.74 -6.79L119.22 -6.79L119.22 -8.57L123.67 -8.57Q124.67 -8.57 124.67 -9.54Q124.67 -10.80 124.13 -11.40Q123.58 -12.00 122.85 -12.00Q122.25 -12.00 121.76 -11.65Q121.26 -11.31 120.97 -10.59Q120.68 -9.86 120.68 -8.72Q120.68 -6.15 121.89 -4.87Q123.11 -3.60 125.12 -3.60Q126.13 -3.60 127.04 -3.97Q127.94 -4.33 128.62 -4.95Q129.01 -5.28 129.23 -5.40Q129.46 -5.53 129.67 -5.50Q129.93 -5.49 130.15 -5.29Q130.36 -5.09 130.36 -4.60Q130.35 -3.30 129.50 -2.16Q128.64 -1.02 127.10 -0.31Q125.56 0.40 123.45 0.40Q121.05 0.40 119.27 -0.52Q117.50 -1.44 116.52 -3.10Q115.55 -4.76 115.55 -6.94Q115.55 -9.19 116.49 -10.95Q117.42 -12.71 119.24 -13.73Q121.05 -14.74 123.66 -14.74Q125.75 -14.74 127.26 -13.99Q128.78 -13.25 129.59 -11.99Q130.40 -10.74 130.40 -9.23Z"/></svg> is our sample brand. Ask it something hard.</p>
+        <div class="ask-q" role="group" aria-label="Hard questions">
+          <button type="button" data-q="keep" aria-pressed="false">What do you actually keep from one sale?</button>
+          <button type="button" data-q="margin" aria-pressed="false">What&rsquo;s your margin by channel?</button>
+          <button type="button" data-q="cash" aria-pressed="false">How fast does a sale turn into cash?</button>
+        </div>
+        <div class="ask-a" id="ask-a" aria-live="polite">
+          <p class="ask-hint">Tap one and time the answer.</p>
+          <div class="race" role="img" aria-label="A deck takes about three days to get back to you. This page answers in under a second.">
+            <span class="race-k">A deck</span><span class="race-bar"></span><span class="race-v">about 3 days</span>
+            <span class="race-k">This page</span><span class="race-bar now"></span><span class="race-v">under a second</span>
+          </div>
+        </div>
+        <a class="ask-go" id="ask-go" href="https://pitch.flapjackfinance.com/" hidden>Open the file behind that number</a>
+      </div>
     </div>
   </div>
 </header>
@@ -107,12 +190,90 @@ a{color:inherit}
 <main>
 
 <style>
+.seats h2.big{font-size:clamp(28px,4vw,38px);line-height:1.15}
+.seats .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:52ch}
+.seatgrid{display:grid;gap:12px;margin-top:28px}
+.seatc{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 92px;overflow:hidden;border-radius:14px;background:var(--oat);text-decoration:none;transition:transform .15s}
+.seatc:hover{transform:translateY(-2px)}
+.seat-main{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start;padding:16px 14px 16px 16px}
+.seat-ic{display:block;width:34px;height:34px;margin-top:2px}
+.seatc h3{font-size:21px;line-height:1.15}
+.seat-d{display:none;margin-top:8px;font-size:16px;line-height:1.45}
+.seat-ask{margin-top:8px;font-size:15.5px;line-height:1.35;font-weight:600}
+.seat-ask span{display:block;margin-bottom:3px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.seat-stub{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 8px;border-left:2px dashed var(--cream);background:var(--maple);color:var(--cream);text-align:center}
+.seat-stub::before,.seat-stub::after{content:"";position:absolute;left:-9px;width:16px;height:16px;border-radius:50%;background:var(--cream)}
+.seat-stub::before{top:-8px}.seat-stub::after{bottom:-8px}
+.seat-k{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--butter)}
+.seat-stub b{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.1;white-space:nowrap}
+.seat-go{font-size:13.5px;font-weight:600;line-height:1.25;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:640px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.seatc{grid-template-columns:minmax(0,1fr) 108px}.seat-main{padding:20px 16px 20px 20px}.seatc h3{font-size:24px}.seat-d{display:block}.seat-ask{margin-top:12px}}
+@media (min-width:1100px){.seatc{grid-template-columns:minmax(0,1fr) 124px}.seat-main{grid-template-columns:40px minmax(0,1fr);gap:18px;padding:24px 20px 24px 24px}.seat-ic{width:40px;height:40px}.seat-stub b{font-size:22px}.seat-go{font-size:14.5px}}
+</style>
+<section class="section seats" id="seats" aria-labelledby="seats-h">
+  <div class="wrap">
+    <h2 class="big" id="seats-h">Who needs to say yes?</h2>
+    <p class="sub">Pick their seat and take 90 seconds of our own pitch from it.</p>
+    <div class="seatgrid">
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?cut=short">
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="1" y="6" width="2" height="3" fill="#5A3418"/><rect x="4" y="4" width="2" height="5" fill="#5A3418"/><rect x="7" y="1" width="2" height="8" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Investor</h3>
+            <p class="seat-d">Investors read a hundred decks a week. Yours is the one they get to walk through.</p>
+            <p class="seat-ask"><span>They ask</span>What&rsquo;s your margin by channel?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the investor&rsquo;s seat</span></div>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=lender&amp;cut=short">
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="0" width="2" height="1" fill="#5A3418"/><rect x="2" y="1" width="6" height="1" fill="#5A3418"/><rect x="0" y="2" width="10" height="1" fill="#5A3418"/><rect x="1" y="4" width="2" height="4" fill="#5A3418"/><rect x="7" y="4" width="2" height="4" fill="#5A3418"/><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="4" y="4" width="2" height="4" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Lender</h3>
+            <p class="seat-d">A lender wants to see where the cash goes. Show them, week by week.</p>
+            <p class="seat-ask"><span>They ask</span>How fast does a sale turn into cash?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the lender&rsquo;s seat</span></div>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=buyer&amp;cut=short">
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="4" width="10" height="1" fill="#5A3418"/><rect x="0" y="9" width="10" height="1" fill="#5A3418"/><rect x="1" y="1" width="2" height="3" fill="#5A3418"/><rect x="7" y="1" width="2" height="3" fill="#5A3418"/><rect x="1" y="6" width="3" height="3" fill="#5A3418"/><rect x="8" y="6" width="1" height="3" fill="#5A3418"/><rect x="4" y="2" width="2" height="2" fill="#E6A91F"/><rect x="5" y="7" width="2" height="2" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Retail buyer</h3>
+            <p class="seat-d">A buyer has a short meeting and a full shelf. Walk them through why yours moves.</p>
+            <p class="seat-ask"><span>They ask</span>What&rsquo;s your margin after my deductions?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the buyer&rsquo;s seat</span></div>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=partner&amp;cut=short">
+        <div class="seat-main">
+          <svg class="seat-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="0" width="2" height="2" fill="#E6A91F"/><rect x="3" y="2" width="4" height="1" fill="#E6A91F"/><rect x="0" y="3" width="10" height="1" fill="#E6A91F"/><rect x="1" y="4" width="8" height="1" fill="#E6A91F"/><rect x="2" y="5" width="6" height="2" fill="#E6A91F"/><rect x="1" y="7" width="3" height="1" fill="#E6A91F"/><rect x="6" y="7" width="3" height="1" fill="#E6A91F"/><rect x="1" y="8" width="2" height="1" fill="#E6A91F"/><rect x="7" y="8" width="2" height="1" fill="#E6A91F"/><rect x="0" y="9" width="2" height="1" fill="#E6A91F"/><rect x="8" y="9" width="2" height="1" fill="#E6A91F"/></svg>
+          <div>
+            <h3>Licensing partner</h3>
+            <p class="seat-d">A licensor is weighing you against bigger names. Let them watch the deal work.</p>
+            <p class="seat-ask"><span>They ask</span>What royalty can one sale carry?</p>
+          </div>
+        </div>
+        <div class="seat-stub"><span class="seat-k">Admit one</span><b>90 sec</b><span class="seat-go">Take the partner&rsquo;s seat</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
 .results{padding-block:clamp(40px,6vw,64px) 0}
 .stats{display:grid;gap:16px;margin-top:16px}
 .stat{background:var(--oat);border-radius:14px;padding:22px 24px 24px}
 .stat b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(38px,5vw,48px);line-height:1.1;letter-spacing:-0.02em}
 .stat span{display:block;margin-top:8px;font-size:15.5px;line-height:1.5}
-@media (min-width:720px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stat b.w{font-size:clamp(26px,3.2vw,30px)!important;line-height:1.15;white-space:normal!important}
+@media (min-width:1180px){.stat b.w{min-height:2.3em}}
+.results{background:var(--oat)}.fit{background:var(--oat)}.stat{background:var(--cream)!important}.who{background:var(--cream)}
+@media (min-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1180px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat b{font-size:42px;white-space:nowrap}}
 .who{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;padding:12px 20px 12px 12px;border:1px solid var(--line);border-radius:999px}
 .photo{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
 .who-name{font-family:var(--display);font-weight:600;font-size:17.5px;line-height:1.25}
@@ -121,18 +282,19 @@ a{color:inherit}
 .who a{font-size:15.5px;font-weight:600;text-underline-offset:4px;white-space:nowrap}
 @media (max-width:599px){.who{border-radius:18px;padding:14px 16px}.who-line{flex-basis:100%}}
 </style>
-<section class="results" aria-labelledby="results-h">
+<section class="results" id="results" aria-labelledby="results-h">
   <div class="wrap">
     <h2 class="label" id="results-h">Selected results</h2>
     <div class="stats">
-      <div class="stat"><b>1 raise</b><span>Prepared end to end: financial model, board reporting and data room.</span></div>
       <div class="stat"><b>3–5 days</b><span>Month-end close, reduced from 20–25 days.</span></div>
       <div class="stat"><b>6 into 1</b><span>Tools consolidated into one system for production, inventory and cash.</span></div>
+      <div class="stat"><b class="w">Raise prepared</b><span>End to end: financial model, board reporting and data room.</span></div>
+      <div class="stat"><b class="w">Proposal selected</b><span>For a celebrity licensing deal.</span></div>
     </div>
     <div class="who">
       <img class="photo" src="img/principal-small.jpg?v=3" width="56" height="56" alt="Christine Fullmore">
       <p class="who-name">Christine Fullmore, MBA <span>Principal, Flapjack Finance</span></p>
-      <p class="who-line">Our principal leads every project.</p>
+      <p class="who-line">These results come from her work as a finance lead and consultant. She leads every Flapjack project.</p>
       <a href="#about">About Flapjack Finance</a>
     </div>
   </div>
@@ -140,20 +302,176 @@ a{color:inherit}
 
 <style>
 .fit h2.big,.projects h2.big,.how h2.big,.work h2.big,.faq h2.big{margin-top:14px;font-size:clamp(28px,4vw,38px);line-height:1.15;max-width:22ch}
-.fit-list{display:grid;gap:20px 40px;margin-top:28px}
-.fit-list li{padding-left:16px;border-left:2px solid var(--maple);font-size:18px;line-height:1.5;max-width:44ch}
+.fit .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500}
+.fit-list{display:grid;gap:0 48px;margin-top:24px;border-bottom:1.5px dashed #D2BF90}
+.fit-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;padding-block:15px;border-top:1.5px dashed #D2BF90}
+.tick{display:block;width:28px;height:28px;margin-top:1px}
+.fit-list h3{font-size:19px;line-height:1.25}
+.fit-list p{margin-top:4px;font-size:16px;line-height:1.45;color:var(--ink-soft);max-width:44ch}
+.fit-next{margin-top:20px;font-size:17px;font-weight:500}
+.fit-next a{font-weight:600;text-underline-offset:4px}
 @media (min-width:720px){.fit-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="section fit" aria-labelledby="fit-h">
   <div class="wrap">
     <p class="label">Who it's for</p>
     <h2 class="big" id="fit-h">Is this you?</h2>
+    <p class="sub">We work with consumer brands doing about $1M to $50M a year.</p>
     <ul class="fit-list">
-      <li>You are preparing for a raise, a sale, a lender review or a licensing deal, and a slide deck is not doing the business justice.</li>
-      <li>Investors keep asking for numbers you cannot pull quickly.</li>
-      <li>Your close is slow, or nobody trusts the inventory and margin figures.</li>
-      <li>You are outgrowing your finance function, or you have been quoted for an ERP you may not need.</li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>A slide deck is not doing the business justice</h3><p>You are preparing for a raise, a sale, a lender review or a licensing deal.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>The numbers come too slowly</h3><p>The people you are pitching keep asking for figures you cannot pull quickly.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>Nobody trusts the figures</h3><p>Your close is slow, or the inventory and margin numbers get second-guessed.</p></div></li>
+      <li><svg class="tick" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="#5A3418"/><rect x="1" y="4" width="1" height="2" fill="#F4C95D"/><rect x="2" y="5" width="1" height="2" fill="#F4C95D"/><rect x="3" y="6" width="1" height="2" fill="#F4C95D"/><rect x="4" y="5" width="1" height="2" fill="#F4C95D"/><rect x="5" y="4" width="1" height="2" fill="#F4C95D"/><rect x="6" y="3" width="1" height="2" fill="#F4C95D"/><rect x="7" y="2" width="1" height="2" fill="#F4C95D"/><rect x="8" y="1" width="1" height="2" fill="#F4C95D"/></svg><div><h3>You are outgrowing your finance function</h3><p>Or you have been quoted for an ERP you may not need.</p></div></li>
     </ul>
+    <p class="fit-next">If any of these is you, start with a one-week <a href="#projects">Short Stack</a>.</p>
+  </div>
+</section>
+
+<style>
+.work .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:56ch}
+.wk{margin-top:28px}
+.wk-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.wk-tabs button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--maple);font:600 15.5px/1.2 var(--display);cursor:pointer}
+.wk-tabs button:hover{border-color:var(--maple)}
+.wk-tabs button[aria-selected="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.wk:not(.js) .wk-tabs{display:none}
+.wk-panel{display:grid;gap:22px;align-items:start;margin-top:20px}
+.wk:not(.js) .wk-panel + .wk-panel{margin-top:56px}
+.wk-panel[hidden]{display:none}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#FFFDF7;box-shadow:0 1px 2px rgba(90,52,24,.06),0 14px 30px -20px rgba(90,52,24,.4);cursor:zoom-in}
+.shot img,.wk-thumbs img{display:block;width:100%;height:auto}
+.wk-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.wk-thumbs button{padding:0;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#FFFDF7;cursor:pointer}
+.wk-thumbs button[aria-pressed="true"]{border-color:var(--maple)}
+.wk-thumbs button[aria-pressed="false"] img{opacity:.72}
+.wk-thumbs button:hover img{opacity:1}
+.wk-note{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start;margin-top:12px;padding:12px 16px;border-radius:10px;background:var(--oat);font-size:15.5px;line-height:1.45;font-weight:500}
+.wk-note::before{content:"";width:8px;height:8px;margin-top:7px;background:var(--gold)}
+dialog.zoom{width:min(1120px,96vw);max-width:none;max-height:92vh;padding:0;border:0;border-radius:14px;background:#FFFDF7;color:var(--maple);overflow:auto}
+dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
+.zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;font-size:14px;color:var(--ink-soft)}
+.zoom-x{min-height:40px;padding:0 16px;border:1.5px solid var(--maple);border-radius:8px;background:none;color:var(--maple);font:600 15px var(--display);cursor:pointer}
+.zoom-in{overflow-x:auto}
+.zoom-in img{display:block;width:100%;min-width:760px;height:auto}
+.comes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.comes span{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.comes a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:6px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.comes a:hover{color:var(--cream)}
+.comes em{flex-basis:100%;font-style:normal;font-size:14.5px;line-height:1.4;color:var(--ink-soft)}
+.wk-text h3{margin-top:12px;font-size:24px;line-height:1.2;max-width:22ch}
+.wk-text dl{display:grid;gap:12px;margin:16px 0 0}
+.wk-text dt{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.wk-text dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;max-width:44ch}
+.wk-more{margin-top:32px;font-size:17px;font-weight:500;max-width:56ch}
+.wk-more a{font-weight:600;text-underline-offset:4px;white-space:nowrap}
+@media (min-width:860px){.wk-panel{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;margin-top:24px}}
+</style>
+<section class="section work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <p class="label">Selected work</p>
+    <h2 class="big" id="work-h">What the work looks like</h2>
+    <p class="sub">Real projects, rebuilt with a sample brand and illustrative figures. Tap a picture to enlarge it.</p>
+    <div class="wk">
+      <div class="wk-tabs" role="tablist" aria-label="Samples">
+        <button type="button" role="tab" id="wkt-map" aria-controls="wk-map" aria-selected="true">System map</button>
+        <button type="button" role="tab" id="wkt-cash" aria-controls="wk-cash" aria-selected="false">Cash forecast</button>
+        <button type="button" role="tab" id="wkt-pitch" aria-controls="wk-pitch" aria-selected="false">Investor pitch</button>
+        <button type="button" role="tab" id="wkt-licensing" aria-controls="wk-licensing" aria-selected="false">Licensing proposal</button>
+        <button type="button" role="tab" id="wkt-close" aria-controls="wk-close" aria-selected="false">Month-end close</button>
+      </div>
+      <article class="wk-panel" id="wk-map" role="tabpanel" aria-labelledby="wkt-map">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/map-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="System map for the sample brand: six separate tools before, and one connected system after, with a central database feeding the books, cash forecast, dashboards and board pack."></button>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#short-stack">Short Stack</a><em>Every engagement starts here.</em></p>
+          <h3>Six tools consolidated into one system</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
+            <div><dt>What was built</dt><dd>One connected system. Orders, warehouse, production and quality feed a central database, and the books, forecasts and dashboards read from it.</dd></div>
+            <div><dt>The result</dt><dd>One source for production, inventory and cash.</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="wk-panel" id="wk-cash" role="tabpanel" aria-labelledby="wkt-cash">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/cash-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Operating model summary: cash today, the low point, daily ending cash for 13 weeks and where the cash goes by week."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Daily cash walk: ending cash by day for 26 weeks against the minimum cash line."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/cash-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Season buys: what is ordered, what is planned and when each factory is paid."></button>
+          </div>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#base-stack">Base Stack</a><em>Also part of the Full Stack.</em></p>
+          <h3>A 13-week cash forecast tied to production and inventory</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>The business needed to see how production runs and inventory buys would move cash, week by week.</dd></div>
+            <div><dt>What was built</dt><dd>An operating model and 13-week cash forecast with a daily cash walk, by entity and consolidated.</dd></div>
+            <div><dt>The result</dt><dd>Cash low points show up 13 weeks ahead, measured against a set cash floor.</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="wk-panel" id="wk-pitch" role="tabpanel" aria-labelledby="wkt-pitch">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample pitch: the headline, a short summary and three key figures."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/pitch-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample pitch: the headline, a short summary and three key figures."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/pitch-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on unit economics: one order broken down step by step."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/pitch-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pitch chapter on the 2027 plan: four key figures and what adds to net revenue."></button>
+          </div>
+          <p class="wk-note"><span>This sample uses drawn art. <b>A client build uses your own brand photos and video.</b></span></p>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Also part of the Full Stack.</em></p>
+          <h3>A live investor story backed by the model and data room</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>The company was preparing a raise and needed its numbers to hold up with investors.</dd></div>
+            <div><dt>What was built</dt><dd>An investor page that walks through the plan chapter by chapter, with each figure tied to the financial model and data room.</dd></div>
+            <div><dt>The result</dt><dd>Model, board reporting and data room prepared for the raise.</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="wk-panel" id="wk-licensing" role="tabpanel" aria-labelledby="wkt-licensing">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/licensing-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample licensing proposal: what the partner is guaranteed, expected and could earn."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/licensing-1.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Opening screen of the sample licensing proposal: what the partner is guaranteed, expected and could earn."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/licensing-2.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal section on what the deal pays: three forecasts to pick from and a sales slider."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/licensing-3.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Proposal chart of what the partner is paid each year, with the royalty steps under it."></button>
+          </div>
+          <p class="wk-note"><span>This sample uses drawn art. <b>A client build uses your own brand photos and video.</b></span></p>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#story-stack">Story Stack</a><em>Built for a licensing partner. Also part of the Full Stack.</em></p>
+          <h3>A licensing proposal with a working royalty model</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>A brand was competing for a license and needed to show the partner what the deal could pay.</dd></div>
+            <div><dt>What was built</dt><dd>An interactive proposal with three forecasts, payments by year and a partner dashboard for sales and royalties.</dd></div>
+            <div><dt>The result</dt><dd>Selected as the licensing partner.</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="wk-panel" id="wk-close" role="tabpanel" aria-labelledby="wkt-close">
+        <div>
+          <button type="button" class="shot" aria-label="Enlarge this picture"><img src="img/work/close-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close for the sample brand: tasks done, what is due today, what is waiting on review and the day the close will finish."></button>
+          <div class="wk-thumbs">
+            <button type="button" aria-pressed="true"><img src="img/work/close-1.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Month-end close for the sample brand: tasks done, what is due today, what is waiting on review and the day the close will finish."></button>
+            <button type="button" aria-pressed="false"><img src="img/work/close-2.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Close checklist by entity: each task with its owner, due day, prepared and reviewed sign-offs and workpaper, beside days to close by month."></button>
+          </div>
+        </div>
+        <div class="wk-text">
+          <p class="comes"><span>Comes with</span><a href="#full-stack">Full Stack</a></p>
+          <h3>A close tracker for a two-entity month-end</h3>
+          <dl>
+            <div><dt>The problem</dt><dd>Month-end close took 20 to 25 days.</dd></div>
+            <div><dt>What was built</dt><dd>A close tracker with every task by entity and business day, workpaper templates, and prepare and review sign-offs.</dd></div>
+            <div><dt>The result</dt><dd>Close reduced to 3 to 5 days.</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+    <p class="wk-more">The pitch, the proposal and the operating model are live and interactive. We walk you through them after an intro call. <a href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a></p>
   </div>
 </section>
 
@@ -168,12 +486,29 @@ a{color:inherit}
 .price span{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ink-soft)}
 .card ul{display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
 .card li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
+.incl{padding-top:14px;border-top:1px solid var(--line)}
+.incl ul{padding-top:0;border-top:0}
+.incl summary{display:none;align-items:center;justify-content:space-between;min-height:44px;font-family:var(--display);font-weight:600;font-size:16.5px;cursor:pointer;list-style:none}
+.incl summary::-webkit-details-marker{display:none}
+.incl summary::after{content:"+";font-family:var(--mono);font-size:20px;line-height:1}
+.incl[open] summary::after{content:"\2212"}
+@media (max-width:859px){.incl{padding-top:4px}.incl summary{display:flex}.incl[open] ul{padding:4px 0 6px}}
 .card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
 .card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
+.addons{display:grid;gap:0 16px;align-items:start}
+@media (min-width:900px){.addons{grid-template-columns:repeat(2,minmax(0,1fr))}.addons .addon ul:not(.chips){grid-template-columns:minmax(0,1fr)}}
 .addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
-.addon-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
-.addon b{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
-.addon-head span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
+.ad-top{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:center}
+.ad-ic{grid-row:span 2;display:block;width:40px;height:40px}
+.addon h3{font-size:22px;line-height:1.2}
+.ad-kind{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.ad-p{display:block;margin-top:12px;font-size:16px;line-height:1.5;max-width:74ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips li,.chips span{display:block;padding:7px 12px;border:1.5px solid var(--line);border-radius:8px;background:#FFFDF7;font-size:15px;font-weight:600;line-height:1.3}
+.chips .more{border-style:dashed;background:none;color:var(--ink-soft)}
+.addon ul.chips{display:flex;gap:8px;padding-top:0;border-top:0}
+.addon ul.chips li{display:block}
+.addon ul.chips li::before{content:none}
 .addon ul{display:grid;gap:8px 32px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
 .addon li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
 .addon li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
@@ -191,6 +526,23 @@ a{color:inherit}
 .thenrow span{font-size:16.5px;line-height:1.45}
 .thenrow + .cards{margin-top:14px}
 .card .best{font-size:15.5px;line-height:1.4;font-weight:600}
+.stackfig{display:grid;grid-template-columns:clamp(96px,22vw,168px) minmax(0,1fr);gap:clamp(16px,4vw,36px);align-items:center;margin-top:18px;padding:20px 24px;border-radius:14px;background:var(--cream);border:1px solid var(--line)}
+.stackfig svg{display:block;width:100%;height:auto}
+.stackfig ul{display:grid;gap:10px;font-size:16.5px;line-height:1.4}
+.stackfig li{padding-left:16px;border-left:6px solid var(--maple)}
+.stackfig li.l-story{border-color:#C7792B}.stackfig li.l-full{border-image:linear-gradient(#E6A91F 0 18%,#C7792B 18% 45%,#5A3418 45%) 1}
+.stackfig + .cards{margin-top:14px}
+details.addon summary{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:center;cursor:pointer;list-style:none}
+details.addon summary>.ad-p,details.addon summary>.chips,details.addon summary>.ad-btn{grid-column:1/-1}
+details.addon summary>.ad-btn{justify-self:start}
+details.addon summary::-webkit-details-marker{display:none}
+.ad-btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;padding:0 18px;border:1.5px solid var(--maple);border-radius:10px;font-family:var(--display);font-weight:600;font-size:16px}
+.ad-btn::after{content:"+";font-size:20px;line-height:1}
+details.addon summary:hover .ad-btn{background:var(--oat)}
+details.addon .when-open,details.addon[open] .when-closed,details.addon[open] .chips{display:none}
+details.addon[open] .when-open{display:inline}
+details.addon[open] .ad-btn::after{content:"\2212"}
+.addon li b{font-weight:600}
 @media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
 .card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
 </style>
@@ -199,7 +551,7 @@ a{color:inherit}
     <p class="label">Projects</p>
     <h2 class="big" id="projects-h">Fixed scope, fixed fee</h2>
     <p class="sub">Scope and fee are agreed before work starts.</p>
-    <article class="card first">
+    <article class="card first" id="short-stack">
       <div class="first-main">
         <p class="stepline">Start here · Required</p>
         <h3>Short Stack</h3>
@@ -214,174 +566,104 @@ a{color:inherit}
       </ul>
     </article>
     <div class="thenrow"><p class="stepline then">Then choose your build</p><span>Your Short Stack tells you which one you need.</span></div>
+    <div class="stackfig">
+      <svg viewBox="8 24 104 84" aria-hidden="true">
+        <rect x="16" y="88" width="88" height="16" fill="#5A3418"/><rect x="12" y="92" width="4" height="8" fill="#5A3418"/><rect x="104" y="92" width="4" height="8" fill="#5A3418"/>
+        <rect x="16" y="68" width="64" height="16" fill="#5A3418"/><rect x="12" y="72" width="4" height="8" fill="#5A3418"/><rect x="80" y="72" width="4" height="8" fill="#5A3418"/>
+        <rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/>
+        <rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/>
+        <rect x="20" y="28" width="20" height="16" fill="#E6A91F"/>
+      </svg>
+      <ul>
+        <li class="l-base"><b>Base Stack</b> is the layers underneath: the numbers.</li>
+        <li class="l-story"><b>Story Stack</b> is the layer on top: the live story.</li>
+        <li class="l-full"><b>Full Stack</b> is the whole plate, built together.</li>
+      </ul>
+    </div>
     <div class="cards">
-      <article class="card">
+      <article class="card" id="base-stack">
         <h3>Base Stack</h3>
         <p class="kind">The numbers</p>
         <p class="best">Best when your numbers need work.</p>
         <div class="price"><b>from $15,000</b><span>4–6 weeks</span></div>
-        <ul>
-          <li>Live KPI and cash dashboards</li>
-          <li>A 13-week cash forecast</li>
-          <li>Tied to the production and inventory plan</li>
-        </ul>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>Live KPI and cash dashboards</li>
+            <li>A 13-week cash forecast</li>
+            <li>Tied to the production and inventory plan</li>
+          </ul>
+        </details>
       </article>
-      <article class="card">
+      <article class="card" id="story-stack">
         <h3>Story Stack</h3>
-        <p class="kind">The live investor story</p>
+        <p class="kind">The live story</p>
         <p class="best">Best when your numbers already hold up.</p>
         <div class="price"><b>from $15,000</b><span>3–4 weeks</span></div>
-        <ul>
-          <li>A live, branded story of the business, built on your numbers</li>
-          <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
-          <li>Supporting files organized behind it</li>
-          <li>A rehearsal session before you present</li>
-        </ul>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>A live, branded story of the business, built on your numbers, with your own brand photos and video</li>
+            <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
+            <li>Supporting files organized behind it</li>
+            <li>A rehearsal session before you present</li>
+          </ul>
+        </details>
       </article>
-      <article class="card">
+      <article class="card" id="full-stack">
         <h3>Full Stack</h3>
         <p class="kind">Base Stack + Story Stack</p>
         <p class="best">Best when you need both.</p>
         <div class="price"><b>from $25,000</b><span>8–10 weeks</span></div>
-        <ul>
-          <li>Everything in Base Stack</li>
-          <li>Everything in Story Stack</li>
-          <li>A faster month-end close and board reporting</li>
-          <li>A rolling 12-month interactive financial model</li>
-          <li>A data room ready for diligence</li>
+        <details class="incl" open>
+          <summary>What is included</summary>
+          <ul>
+            <li>Everything in Base Stack</li>
+            <li>Everything in Story Stack</li>
+            <li>A faster month-end close and board reporting</li>
+            <li>A rolling 12-month interactive financial model</li>
+            <li>A data room ready for diligence</li>
+          </ul>
+        </details>
+      </article>
+    </div>
+    <div class="addons">
+      <div class="addon">
+        <div class="ad-top"><svg class="ad-ic" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="0" width="1" height="2" fill="#E6A91F"/><rect x="5" y="0" width="1" height="2" fill="#E6A91F"/><rect x="1" y="3" width="6" height="7" fill="#5A3418"/><rect x="7" y="4" width="2" height="1" fill="#5A3418"/><rect x="8" y="5" width="1" height="2" fill="#5A3418"/><rect x="7" y="7" width="2" height="1" fill="#5A3418"/><rect x="2" y="4" width="4" height="1" fill="#C7792B"/></svg><h3>Refills</h3><p class="ad-kind">Monthly plans</p></div>
+        <p class="ad-p">Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</p>
+        <ul class="chips">
+          <li>Care plan</li>
+          <li>Finance lead</li>
+          <li>Fractional CFO</li>
         </ul>
-      </article>
-    </div>
-    <div class="addon">
-      <p class="addon-head"><b>Refills</b><span>Monthly plans that keep the numbers and the story current after a project. We quote these on the call.</span></p>
-      <ul>
-        <li>Care plan</li>
-        <li>Finance lead</li>
-        <li>Fractional CFO</li>
-      </ul>
-    </div>
-    <div class="addon">
-      <p class="addon-head"><b>Toppings</b><span>Added to a project when you need it.</span></p>
-      <ul>
-        <li>Automated daily cash forecast</li>
-        <li>Continuous close setup, so the books stay current all month</li>
-        <li>Margin by product and channel</li>
-        <li>Licensing or partnership deal model</li>
-        <li>280E and other tax scenario models</li>
-        <li>ERP selection and rollout support</li>
-        <li>Team training on the new system</li>
-        <li>Bookkeeping cleanup and monthly bookkeeping</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<style>
-.work .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:52ch}
-.cases{display:grid;gap:clamp(48px,7vw,72px);margin-top:32px}
-.case{display:grid;gap:22px;align-items:center}
-.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#FFFDF7;box-shadow:0 1px 2px rgba(90,52,24,.06),0 14px 30px -20px rgba(90,52,24,.4)}
-.shot svg{display:block;width:100%;height:auto}
-.shot .d,.zoom .d{font-family:var(--display);font-weight:600}.shot .b,.zoom .b{font-family:var(--body)}.shot .m,.zoom .m{font-family:var(--mono);font-weight:500}
-.case .shot{cursor:zoom-in}
-dialog.zoom{width:min(1040px,96vw);max-width:none;max-height:92vh;padding:0;border:0;border-radius:14px;background:#FFFDF7;color:var(--maple);overflow:auto}
-dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
-.zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;font-size:14px;color:var(--ink-soft)}
-.zoom-x{min-height:40px;padding:0 16px;border:1.5px solid var(--maple);border-radius:8px;background:none;color:var(--maple);font:600 15px var(--display);cursor:pointer}
-.zoom-in{overflow-x:auto}
-.zoom-in svg{display:block;width:100%;min-width:720px;height:auto}
-.case .tag{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-.case h3{margin-top:8px;font-size:24px;line-height:1.2;max-width:22ch}
-.case dl{display:grid;gap:12px;margin:16px 0 0}
-.case dt{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
-.case dd{margin:2px 0 0;font-size:16.5px;line-height:1.5;max-width:44ch}
-@media (min-width:860px){.case{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}.case:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.case:nth-child(even) .shot{order:2}}
-.more-work{margin-top:40px}
-.more-work summary{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1.5px solid var(--maple);border-radius:10px;font-family:var(--display);font-weight:600;font-size:16.5px;cursor:pointer;list-style:none}
-.more-work summary::-webkit-details-marker{display:none}
-.more-work summary::after{content:"+";font-size:20px;line-height:1}
-.more-work[open] summary::after{content:"\2212"}
-.more-work summary:hover{background:var(--oat)}
-.more-work .cases{margin-top:40px}
-@media (min-width:860px){.cases.flip .case:nth-child(odd){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.cases.flip .case:nth-child(odd) .shot{order:2}.cases.flip .case:nth-child(even){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.cases.flip .case:nth-child(even) .shot{order:0}}
-</style>
-<section class="section work" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <p class="label">Selected work</p>
-    <h2 class="big" id="work-h">What the work looks like</h2>
-    <p class="sub">Samples are redrawn from real projects and shown with illustrative data. Tap a sample to enlarge it.</p>
-    <div class="cases">
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample investor page with a headline, four key figures and a net sales bridge from 2026 to the 2027 plan. Illustrative data."><rect width="400" height="250" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SAMPLE BRAND CO.</text><text x="386" y="17" class="b" font-size="7.5" fill="#F1E4C8" text-anchor="end">Why now · Product · Economics · Plan · The raise</text><line x1="0" y1="26.5" x2="400" y2="26.5" stroke="#7A5030"/><text x="14" y="50" class="m" font-size="7.5" fill="#F4C95D" letter-spacing="1">SERIES A · INVESTOR OVERVIEW</text><text x="14" y="76" class="d" font-size="22" fill="#FBF4E4">The plan, chapter</text><text x="14" y="100" class="d" font-size="22" fill="#F4C95D">by chapter.</text><text x="14" y="117" class="b" font-size="8.5" fill="#F1E4C8">Each figure links to its support in the data room.</text><line x1="14" y1="130.5" x2="386" y2="130.5" stroke="#7A5030"/><text x="14" y="154" class="d" font-size="17" fill="#F4C95D">$6M</text><text x="14" y="168" class="b" font-size="7.5" fill="#F1E4C8">Series A raise</text><line x1="101.5" y1="136" x2="101.5" y2="174" stroke="#7A5030"/><text x="109" y="154" class="d" font-size="17" fill="#F4C95D">$9.4M</text><text x="109" y="168" class="b" font-size="7.5" fill="#F1E4C8">2026 net sales</text><line x1="196.5" y1="136" x2="196.5" y2="174" stroke="#7A5030"/><text x="204" y="154" class="d" font-size="17" fill="#F4C95D">$21M</text><text x="204" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 plan</text><line x1="291.5" y1="136" x2="291.5" y2="174" stroke="#7A5030"/><text x="299" y="154" class="d" font-size="17" fill="#F4C95D">18%</text><text x="299" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 EBITDA margin</text><text x="14" y="204" class="m" font-size="7" fill="#F4C95D" letter-spacing="1">NET SALES BRIDGE</text><text x="14" y="216" class="b" font-size="7.5" fill="#F1E4C8">2026 to the 2027 plan</text><rect x="150" y="215.4" width="44" height="20.6" fill="#FBF4E4"/><text x="172" y="211.9" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$9.4M</text><text x="172" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2026</text><rect x="212" y="210.8" width="44" height="4.6" fill="#E6A91F"/><text x="234" y="207.3" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$2.1M</text><text x="234" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Online</text><rect x="274" y="190.0" width="44" height="20.8" fill="#E6A91F"/><text x="296" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$9.5M</text><text x="296" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Retail</text><rect x="336" y="190.0" width="44" height="46.0" fill="#FBF4E4"/><text x="358" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$21M</text><text x="358" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2027 plan</text></svg></div>
-        <div>
-          <p class="tag">Story Stack</p>
-          <h3>A live investor story backed by the model and data room</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>The company was preparing a raise and needed its numbers to hold up with investors.</dd></div>
-            <div><dt>What was built</dt><dd>An investor page that walks through the plan chapter by chapter, with each figure tied to the financial model and data room.</dd></div>
-            <div><dt>The result</dt><dd>Model, board reporting and data room prepared for the raise.</dd></div>
-          </dl>
-        </div>
-      </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample licensing proposal with three forecasts and the partner's payments by year. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" letter-spacing="1.2" fill="#F4C95D">LICENSING PROPOSAL</text><text x="386" y="17" text-anchor="end" class="b" font-size="8.5" fill="#F1E4C8">Sample Brand Co. for Partner Brand</text><text x="14" y="46" class="d" font-size="13" fill="#5A3418">What the partner receives</text><text x="386" y="46" text-anchor="end" class="m" font-size="7.5" fill="#7A5234">2027–2031</text><rect x="14" y="56" width="118" height="70" rx="6" fill="#5A3418"/><text x="24" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#F4C95D">BASE</text><text x="24" y="93" class="d" font-size="20" fill="#F4C95D">$1.8M</text><text x="24" y="106" class="b" font-size="8" fill="#F1E4C8">to the partner</text><text x="24" y="118" class="b" font-size="8" font-weight="600" fill="#FBF4E4">$30M net revenue</text><rect x="141.5" y="56.5" width="117" height="69" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="151" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">UPSIDE</text><text x="151" y="93" class="d" font-size="20" fill="#5A3418">$4.0M</text><text x="151" y="106" class="b" font-size="8" fill="#7A5234">to the partner</text><text x="151" y="118" class="b" font-size="8" font-weight="600" fill="#5A3418">$62M net revenue</text><rect x="268.5" y="56.5" width="117" height="69" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="278" y="71" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">STRETCH</text><text x="278" y="93" class="d" font-size="20" fill="#5A3418">$9.6M</text><text x="278" y="106" class="b" font-size="8" fill="#7A5234">to the partner</text><text x="278" y="118" class="b" font-size="8" font-weight="600" fill="#5A3418">$140M net revenue</text><text x="14" y="150" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">GUARANTEED</text><text x="14" y="167" class="d" font-size="15" fill="#5A3418">$250K</text><text x="14" y="188" class="m" font-size="7.5" letter-spacing="1" fill="#7A5234">ROYALTY</text><text x="14" y="205" class="d" font-size="15" fill="#5A3418">5% to 7%</text><text x="14" y="217" class="b" font-size="8" fill="#7A5234">of net revenue</text><rect x="14" y="230" width="6" height="6" fill="#E6A91F"/><text x="23" y="236" class="b" font-size="7.5" fill="#7A5234">Royalty</text><rect x="58" y="230" width="6" height="6" fill="#5A3418"/><text x="67" y="236" class="b" font-size="7.5" fill="#7A5234">License fee</text><line x1="140" y1="224.5" x2="386" y2="224.5" stroke="#E0D0A8"/><rect x="150" y="213" width="36" height="6" fill="#E6A91F"/><rect x="150" y="219" width="36" height="5" fill="#5A3418"/><text x="168" y="209" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$100K</text><text x="168" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2027</text><rect x="198" y="197" width="36" height="22" fill="#E6A91F"/><rect x="198" y="219" width="36" height="5" fill="#5A3418"/><text x="216" y="193" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$250K</text><text x="216" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2028</text><rect x="246" y="186" width="36" height="33" fill="#E6A91F"/><rect x="246" y="219" width="36" height="5" fill="#5A3418"/><text x="264" y="182" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$350K</text><text x="264" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2029</text><rect x="294" y="176" width="36" height="43" fill="#E6A91F"/><rect x="294" y="219" width="36" height="5" fill="#5A3418"/><text x="312" y="172" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$450K</text><text x="312" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2030</text><rect x="342" y="154" width="36" height="65" fill="#E6A91F"/><rect x="342" y="219" width="36" height="5" fill="#5A3418"/><text x="360" y="150" text-anchor="middle" class="m" font-size="8" fill="#5A3418">$650K</text><text x="360" y="236" text-anchor="middle" class="m" font-size="7.5" fill="#7A5234">2031</text></svg></div>
-        <div>
-          <p class="tag">Story Stack for a licensing partner</p>
-          <h3>A licensing proposal with a working royalty model</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>A brand was competing for a license and needed to show the partner what the deal could pay.</dd></div>
-            <div><dt>What was built</dt><dd>An interactive proposal with three forecasts, payments by year and a partner dashboard for sales and royalties.</dd></div>
-            <div><dt>The result</dt><dd>Selected as the licensing partner.</dd></div>
-          </dl>
-        </div>
-      </article>
-    </div>
-    <details class="more-work">
-      <summary>Show three more samples</summary>
-      <div class="cases">
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample 13-week cash forecast with four summary figures and a weekly cash line above a cash floor. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">13-WEEK CASH FORECAST</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><rect x="14" y="34" width="66" height="16" rx="8" fill="#5A3418"/><text x="47.0" y="45" class="b" font-size="8" fill="#FBF4E4" text-anchor="middle" font-weight="600">Consolidated</text><rect x="84.5" y="34.5" width="45" height="15" rx="7.5" fill="none" stroke="#E0D0A8"/><text x="107.0" y="45" class="b" font-size="8" fill="#7A5234" text-anchor="middle" font-weight="500">Brand A</text><rect x="134.5" y="34.5" width="45" height="15" rx="7.5" fill="none" stroke="#E0D0A8"/><text x="157.0" y="45" class="b" font-size="8" fill="#7A5234" text-anchor="middle" font-weight="500">Brand B</text><text x="386" y="45" class="m" font-size="7.5" fill="#7A5234" text-anchor="end">13 weeks from 4 Jan</text><rect x="14.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="23" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">CASH TODAY</text><text x="23" y="89" class="d" font-size="15" fill="#5A3418">$842K</text><text x="23" y="99" class="b" font-size="7" fill="#7A5234">reconciled balances</text><rect x="109.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="118" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">LOW POINT</text><text x="118" y="89" class="d" font-size="15" fill="#5A3418">$310K</text><text x="118" y="99" class="b" font-size="7" fill="#7A5234">week 9</text><rect x="204.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="213" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">WEEK 13</text><text x="213" y="89" class="d" font-size="15" fill="#5A3418">$560K</text><text x="213" y="99" class="b" font-size="7" fill="#7A5234">closing cash</text><rect x="299.5" y="58.5" width="86" height="45" rx="6" fill="#FBF4E4" stroke="#E0D0A8"/><text x="308" y="71" class="m" font-size="6.8" fill="#7A5234" letter-spacing=".8">13-WEEK NET</text><text x="308" y="89" class="d" font-size="15" fill="#5A3418">($282K)</text><text x="308" y="99" class="b" font-size="7" fill="#7A5234">receipts less spend</text><line x1="44" y1="222.0" x2="386" y2="222.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="224.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$0</text><line x1="44" y1="173.0" x2="386" y2="173.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="175.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$500K</text><line x1="44" y1="124.0" x2="386" y2="124.0" stroke="#E0D0A8" stroke-width=".75"/><text x="40" y="126.5" class="m" font-size="7" fill="#7A5234" text-anchor="end">$1.0M</text><line x1="44" y1="197.5" x2="386" y2="197.5" stroke="#C7792B" stroke-width="1" stroke-dasharray="3 3"/><text x="386" y="206.5" class="b" font-size="7" fill="#A05F1F" text-anchor="end">cash floor $250K</text><polygon points="44,222.0 44.0,139.5 70.3,144.6 96.6,151.4 122.9,147.5 149.2,159.3 175.5,167.1 201.8,175.9 228.2,182.8 254.5,187.7 280.8,191.6 307.1,184.8 333.4,177.9 359.7,172.0 386.0,167.1 386,222.0" fill="#E6A91F" opacity=".16"/><polyline points="44.0,139.5 70.3,144.6 96.6,151.4 122.9,147.5 149.2,159.3 175.5,167.1 201.8,175.9 228.2,182.8 254.5,187.7 280.8,191.6 307.1,184.8 333.4,177.9 359.7,172.0 386.0,167.1" fill="none" stroke="#5A3418" stroke-width="1.6" stroke-linejoin="round"/><circle cx="44.0" cy="139.5" r="1.6" fill="#5A3418"/><circle cx="70.3" cy="144.6" r="1.6" fill="#5A3418"/><circle cx="96.6" cy="151.4" r="1.6" fill="#5A3418"/><circle cx="122.9" cy="147.5" r="1.6" fill="#5A3418"/><circle cx="149.2" cy="159.3" r="1.6" fill="#5A3418"/><circle cx="175.5" cy="167.1" r="1.6" fill="#5A3418"/><circle cx="201.8" cy="175.9" r="1.6" fill="#5A3418"/><circle cx="228.2" cy="182.8" r="1.6" fill="#5A3418"/><circle cx="254.5" cy="187.7" r="1.6" fill="#5A3418"/><circle cx="280.8" cy="191.6" r="3" fill="#E6A91F" stroke="#5A3418" stroke-width="1"/><circle cx="307.1" cy="184.8" r="1.6" fill="#5A3418"/><circle cx="333.4" cy="177.9" r="1.6" fill="#5A3418"/><circle cx="359.7" cy="172.0" r="1.6" fill="#5A3418"/><circle cx="386.0" cy="167.1" r="1.6" fill="#5A3418"/><text x="48.0" y="134.5" class="m" font-size="7.5" fill="#5A3418">$842K</text><text x="280.8" y="184.6" class="m" font-size="7.5" fill="#5A3418" text-anchor="middle">$310K</text><text x="70.3" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 1</text><text x="175.5" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 5</text><text x="280.8" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="middle">Wk 9</text><text x="386.0" y="236" class="m" font-size="7" fill="#7A5234" text-anchor="end">Wk 13</text></svg></div>
-        <div>
-          <p class="tag">Base Stack</p>
-          <h3>A 13-week cash forecast tied to production and inventory</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>The business needed to see how production runs and inventory buys would move cash, week by week.</dd></div>
-            <div><dt>What was built</dt><dd>An operating model and 13-week cash forecast with a daily cash walk, by entity and consolidated.</dd></div>
-            <div><dt>The result</dt><dd>Cash low points show up 13 weeks ahead, measured against a set cash floor.</dd></div>
-          </dl>
-        </div>
-      </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample month-end close tracker with a progress bar, entity tabs and tasks showing prepared and reviewed sign-offs. Illustrative data."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">MONTH-END CLOSE</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><text x="14" y="46" class="d" font-size="13" fill="#5A3418">March close</text><text x="386" y="42" class="b" font-size="8" fill="#5A3418" text-anchor="end" font-weight="600">41 of 52 done</text><rect x="286" y="47" width="100" height="4" rx="2" fill="#F3E7CB"/><rect x="286" y="47" width="79" height="4" rx="2" fill="#E6A91F"/><text x="14" y="67" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Entity A</text><text x="56.8" y="67" class="m" font-size="7.5" fill="#7A5234">18/22</text><text x="96" y="67" class="b" font-size="8.5" fill="#7A5234" font-weight="600">Entity B</text><text x="138.8" y="67" class="m" font-size="7.5" fill="#7A5234">16/21</text><text x="178" y="67" class="b" font-size="8.5" fill="#7A5234" font-weight="600">Consolidation</text><text x="243.8" y="67" class="m" font-size="7.5" fill="#7A5234">7/9</text><line x1="14" y1="74.5" x2="386" y2="74.5" stroke="#E0D0A8"/><rect x="14" y="73" width="66" height="2" fill="#5A3418"/><rect x="14.5" y="84.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="97" r="3.5" fill="#E6A91F"/><text x="38" y="100" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Bank reconciliations</text><text x="196" y="100" class="m" font-size="7.5" fill="#7A5234">Day 1</text><circle cx="248" cy="97" r="2.6" fill="#5A3418"/><text x="255" y="100" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="97" r="2.6" fill="#5A3418"/><text x="325" y="100" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Reviewed</text><rect x="14.5" y="115.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="128" r="3.5" fill="#E6A91F"/><text x="38" y="131" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Inventory roll-forward</text><text x="196" y="131" class="m" font-size="7.5" fill="#7A5234">Day 1</text><circle cx="248" cy="128" r="2.6" fill="#5A3418"/><text x="255" y="131" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="128" r="2.6" fill="#5A3418"/><text x="325" y="131" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Reviewed</text><rect x="14.5" y="146.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="159" r="3" fill="none" stroke="#E6A91F" stroke-width="1.4"/><text x="38" y="162" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Accruals and prepaids</text><text x="196" y="162" class="m" font-size="7.5" fill="#7A5234">Day 2</text><circle cx="248" cy="159" r="2.6" fill="#5A3418"/><text x="255" y="162" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="159" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="162" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text><rect x="14.5" y="177.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="190" r="3" fill="none" stroke="#E6A91F" stroke-width="1.4"/><text x="38" y="193" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Revenue cut-off</text><text x="196" y="193" class="m" font-size="7.5" fill="#7A5234">Day 2</text><circle cx="248" cy="190" r="2.6" fill="#5A3418"/><text x="255" y="193" class="b" font-size="7.5" fill="#5A3418" font-weight="500">Prepared</text><circle cx="318" cy="190" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="193" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text><rect x="14.5" y="208.5" width="371" height="25" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><circle cx="27" cy="221" r="3" fill="none" stroke="#7A5234" stroke-width="1.4"/><text x="38" y="224" class="b" font-size="8.5" fill="#5A3418" font-weight="600">Flux review</text><text x="196" y="224" class="m" font-size="7.5" fill="#7A5234">Day 3</text><circle cx="248" cy="221" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="255" y="224" class="b" font-size="7.5" fill="#A98B6B">Prepared</text><circle cx="318" cy="221" r="2.2" fill="none" stroke="#7A5234" stroke-width="1"/><text x="325" y="224" class="b" font-size="7.5" fill="#A98B6B">Reviewed</text></svg></div>
-        <div>
-          <p class="tag">Month-end close</p>
-          <h3>A close tracker for a two-entity month-end</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>Month-end close took 20 to 25 days.</dd></div>
-            <div><dt>What was built</dt><dd>A close tracker with every task by entity and business day, workpaper templates, and prepare and review sign-offs.</dd></div>
-            <div><dt>The result</dt><dd>Close reduced to 3 to 5 days.</dd></div>
-          </dl>
-        </div>
-      </article>
-      <article class="case">
-        <div class="shot"><svg viewBox="0 0 400 250" role="img" aria-label="Sample system map: six separate tools before, and one system after, with a central database fed by orders, suppliers and payables and read by the books, forecasts and dashboards."><rect width="400" height="250" fill="#FFFDF7"/><rect width="400" height="26" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SYSTEM MAP</text><text x="386" y="17" class="b" font-size="8.5" fill="#F1E4C8" text-anchor="end">Sample Brand Co.</text><defs><marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6z" fill="#7A5234"/></marker></defs><text x="14" y="44" class="m" font-size="7.5" fill="#7A5234" letter-spacing="1">BEFORE</text><text x="14" y="60" class="d" font-size="13" fill="#5A3418">6 tools</text><rect x="14.5" y="70.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="82" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Inventory software</text><rect x="14.5" y="98.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="110" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">ERP</text><rect x="14.5" y="125.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="137" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Commissions sheet</text><rect x="14.5" y="153.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="165" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Production records</text><rect x="14.5" y="180.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="192" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Quality records</text><rect x="14.5" y="208.5" width="105" height="17" rx="4" fill="#F3E7CB" stroke="#E0D0A8"/><text x="67" y="220" class="b" font-size="7.8" fill="#7A5234" text-anchor="middle">Scorecards</text><line x1="127" y1="148" x2="145" y2="148" stroke="#7A5234" stroke-width="1.4" marker-end="url(#ar)"/><text x="154" y="44" class="m" font-size="7.5" fill="#7A5234" letter-spacing="1">AFTER</text><text x="154" y="60" class="d" font-size="13" fill="#5A3418">1 system</text><rect x="154.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="189" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Orders</text><text x="189" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">web and wholesale</text><rect x="235.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="270" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Suppliers</text><text x="270" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">co-packers, vendors</text><rect x="316.5" y="72.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="351" y="84" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Payables</text><text x="351" y="94" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">bills and spend</text><rect x="154.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="189" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Books</text><text x="189" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">two entities</text><rect x="235.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="270" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Forecasts</text><text x="270" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">cash and demand</text><rect x="316.5" y="198.5" width="69" height="27" rx="5" fill="#FBF4E4" stroke="#E0D0A8"/><text x="351" y="210" class="b" font-size="8" fill="#5A3418" text-anchor="middle" font-weight="600">Dashboards</text><text x="351" y="220" class="b" font-size="6.6" fill="#7A5234" text-anchor="middle">live, by team</text><rect x="196" y="126" width="148" height="44" rx="7" fill="#5A3418"/><text x="270" y="144" class="d" font-size="11.5" fill="#FBF4E4" text-anchor="middle">Central database</text><text x="270" y="158" class="b" font-size="7.2" fill="#F1E4C8" text-anchor="middle">warehouse · production · quality</text><line x1="189" y1="100" x2="236" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="236" y1="171" x2="189" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="270" y1="100" x2="270" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="270" y1="171" x2="270" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="351" y1="100" x2="304" y2="124" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/><line x1="304" y1="171" x2="351" y2="196" stroke="#7A5234" stroke-width="1" marker-end="url(#ar)"/></svg></div>
-        <div>
-          <p class="tag">Short Stack</p>
-          <h3>Six tools consolidated into one system</h3>
-          <dl>
-            <div><dt>The problem</dt><dd>Production, inventory and finance ran on six separate tools.</dd></div>
-            <div><dt>What was built</dt><dd>One connected system. Orders, warehouse, production and quality feed a central database, and the books, forecasts and dashboards read from it.</dd></div>
-            <div><dt>The result</dt><dd>One source for production, inventory and cash.</dd></div>
-          </dl>
-        </div>
-      </article>
       </div>
-    </details>
+      <details class="addon tops">
+        <summary>
+          <svg class="ad-ic" viewBox="10 26 56 56" aria-hidden="true" shape-rendering="crispEdges"><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/></svg><h3>Toppings</h3><span class="ad-kind">Add-ons</span>
+          <span class="ad-p">Seven extras for when you need them.</span>
+          <span class="chips"><span>Fresh Batch</span><span>Made to Order</span><span>Daily cash forecast</span><span class="more">+4 more</span></span>
+          <span class="ad-btn"><span class="when-closed">See all seven</span><span class="when-open">Show fewer</span></span>
+        </summary>
+        <ul>
+          <li><span><b>Fresh Batch:</b> your story re-cut for a new audience</span></li>
+          <li><span><b>Made to Order:</b> something your business needs that is not on the menu, built on the stack you already have</span></li>
+          <li>Automated daily cash forecast</li>
+          <li>Continuous close setup, so the books stay current all month</li>
+          <li>Tax scenario models, including 280E</li>
+          <li>ERP selection and rollout support</li>
+          <li>Bookkeeping cleanup and monthly bookkeeping</li>
+        </ul>
+      </details>
+    </div>
   </div>
 </section>
 
+
 <style>
-.how{background:var(--oat)}
+.how{background:var(--maple);color:var(--cream)}
+.how .label{color:var(--butter)}
+.how .steps li::before{background:var(--butter);color:#3E2410}
+.how .steps p{color:var(--on-maple)}
 .steps{display:grid;gap:28px;margin-top:28px;counter-reset:step}
 .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;counter-increment:step}
 .steps li::before{content:counter(step);display:grid;place-items:center;width:44px;height:44px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-weight:500;font-size:18px}
@@ -398,7 +680,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
       <li><div><h3>A 20-minute call</h3><p>Talk through the story you need to tell, and who needs to hear it. No preparation needed.</p></div></li>
       <li><div><h3>A one-week Short Stack</h3><p>Every engagement starts here. We check whether your numbers can carry the story. You receive written findings, a 90-day roadmap with system maps, and the build we recommend.</p></div></li>
       <li><div><h3>The build</h3><p>Base Stack, Story Stack, or both as the Full Stack. We fix scope and fee before work starts, and credit the Short Stack fee toward it.</p></div></li>
-      <li><div><h3>Keep it live</h3><p>Refills keep the numbers and the story current for investor and board updates.</p></div></li>
+      <li><div><h3>Keep it live</h3><p>Refills keep the numbers and the story current for board updates, lender reporting and the next pitch.</p></div></li>
     </ol>
   </div>
 </section>
@@ -418,8 +700,9 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
     <h2 class="big" id="faq-h">What founders ask first</h2>
     <div class="qa">
       <details open><summary>Is this a pitch deck?</summary><p>No. A deck gets read. This is a live page your audience moves through, with current numbers and support behind every figure.</p></details>
-      <details><summary>Who is it for besides investors?</summary><p>Lenders, licensing partners, retail buyers, acquirers and boards. The story changes with the audience. The numbers underneath stay the same.</p></details>
-      <details><summary>Can we see one?</summary><p>Yes. We share samples after an intro call.</p></details>
+      <details><summary>Who is it for?</summary><p>Consumer brands doing about $1M to $50M a year. The story itself is for whoever needs to say yes: investors, lenders, licensing partners, retail buyers, acquirers and boards. The story changes with the audience. The numbers underneath stay the same.</p></details>
+      <details><summary>Can we see one?</summary><p>Yes. <a href="https://pitch.flapjackfinance.com/">Our own pitch</a> is open to anyone, and <a href="#work">Work</a> shows screens from sample builds. We walk you through the live samples after an intro call.</p></details>
+      <details><summary>Who can see our page?</summary><p>Only the people you choose. Your page sits behind a password, and each person can have their own. The supporting files stay in a data room in your own account, so you decide who opens them. On their first visit to the data room, each person accepts a one-time click-through NDA.</p></details>
       <details><summary>Does this replace QuickBooks?</summary><p>Usually not. QuickBooks stays as your books, and we build the reporting and forecasting on top of it.</p></details>
       <details><summary>What if our books aren't clean?</summary><p>That's common. The Short Stack can start either way, and it tells you whether the books are ready. A build needs reliable books underneath it, so if cleanup is needed it comes first, as a separate quoted engagement with a bookkeeper we work with. After that, monthly bookkeeping is strongly recommended so the books stay clean. Very early-stage companies with simple operations may be able to automate it fully instead.</p></details>
       <details><summary>What does it work with?</summary><p>QuickBooks Online, NetSuite and Sage Intacct for accounting, plus sales and payables tools such as Shopify, WooCommerce and Bill.com.</p></details>
@@ -433,28 +716,41 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 <style>
 .about{background:var(--oat)}
 .about-grid{display:grid;gap:24px 56px;margin-top:18px}
-.about .portrait{display:block;width:100%;max-width:220px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
-.about h2{margin-top:18px;font-size:clamp(26px,3.6vw,32px);line-height:1.15}
+.about-id{display:grid;grid-template-columns:124px minmax(0,1fr);gap:18px;align-items:center}
+.about .portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.about h2{font-size:clamp(25px,3.6vw,32px);line-height:1.15}
+.namecard{display:grid;grid-template-columns:clamp(64px,16vw,96px) minmax(0,1fr);gap:clamp(16px,4vw,28px);align-items:center;margin-top:24px;padding:20px 22px;border-radius:14px;background:var(--cream);max-width:640px}
+.nc-logo{display:block;width:100%;height:auto}
+.namecard p{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.2vw,21px);line-height:1.35;text-wrap:pretty}
 .about .role{margin-top:6px;font-weight:500;color:var(--ink-soft)}
+.about .in{margin-top:8px;font-size:15.5px;font-weight:600}
+.about .in a{text-underline-offset:4px}
 .about p.bio{font-size:18px;line-height:1.6;max-width:58ch;text-wrap:pretty}
 .about p.bio + p.bio{margin-top:16px}
 .tags{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;font-size:14.5px;font-weight:500;color:var(--ink-soft)}
 .tags li{display:flex;align-items:center;gap:9px}
 .tags li::before{content:"";width:6px;height:6px;background:var(--gold)}
-@media (min-width:860px){.about-grid{grid-template-columns:280px minmax(0,1fr);align-items:start}.about .portrait{max-width:none}}
+@media (min-width:860px){.about-grid{grid-template-columns:280px minmax(0,1fr);align-items:start}.about-id{display:block}.about h2{margin-top:18px}}
 </style>
 <section class="section about" id="about" aria-labelledby="about-h">
   <div class="wrap">
     <p class="label">About</p>
     <div class="about-grid">
-      <div>
+      <div class="about-id">
         <img class="portrait" src="img/principal.jpg?v=3" width="720" height="900" alt="Christine Fullmore, Principal of Flapjack Finance">
-        <h2 id="about-h">Christine Fullmore, MBA</h2>
-        <p class="role">Principal, Flapjack Finance</p>
+        <div>
+          <h2 id="about-h">Christine Fullmore, MBA</h2>
+          <p class="role">Principal, Flapjack Finance</p>
+          <p class="in"><a href="https://www.linkedin.com/in/christinefullmore" target="_blank" rel="noopener">Christine on LinkedIn</a></p>
+        </div>
       </div>
       <div>
-        <p class="bio">Christine has led finance as a controller and interim CFO, most recently in consumer products. She has been the first finance hire at growing companies, working directly with founders and CEOs to build the finance function and the systems around it.</p>
-        <p class="bio">Our work covers finance, production planning and inventory, because in a product company they all draw on the same cash. And yes, the name is a nod to the full stack: the story on top, with the finance, operations and systems underneath.</p>
+        <p class="bio">Christine has spent ten years running finance for product companies, as a controller and interim CFO, most recently in consumer products. She has been the first finance hire at growing companies, working directly with founders and CEOs to build the finance function and the systems around it.</p>
+        <p class="bio">Our work covers finance, production planning and inventory, because in a product company they all draw on the same cash.</p>
+        <div class="namecard">
+          <svg class="nc-logo" viewBox="12 28 96 76" aria-hidden="true"><rect x="16" y="68" width="64" height="16" fill="#5A3418"/><rect x="12" y="72" width="4" height="8" fill="#5A3418"/><rect x="80" y="72" width="4" height="8" fill="#5A3418"/><rect x="16" y="88" width="88" height="16" fill="#5A3418"/><rect x="12" y="92" width="4" height="8" fill="#5A3418"/><rect x="104" y="92" width="4" height="8" fill="#5A3418"/><rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/><rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/><rect x="20" y="28" width="20" height="16" fill="#E6A91F"/></svg>
+          <p>And yes, the name is a nod to the full stack: the story on top, with the finance, operations and systems underneath.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -491,27 +787,85 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 
 </main>
 
-<dialog class="zoom" aria-label="Enlarged sample">
+<dialog class="zoom" aria-label="Enlarged picture">
   <div class="zoom-bar"><span>Illustrative data</span><button type="button" class="zoom-x">Close</button></div>
   <div class="zoom-in"></div>
 </dialog>
 <script>
+/* The free build strip shows only while applications are open: Jan 12 to 11:59 pm Eastern on Jan 22, 2027. */
 (function () {
+  var el = document.getElementById('promo'), now = Date.now();
+  if (el && now >= Date.UTC(2027, 0, 12, 5, 0) && now < Date.UTC(2027, 0, 23, 5, 0)) el.hidden = false;
+})();
+/* The menu closes when a link is chosen, on a tap outside it, and on Escape. */
+(function () {
+  var m = document.querySelector('details.menu'); if (!m) return;
+  m.addEventListener('click', function (e) { if (e.target.closest('.menu-panel a')) m.open = false; });
+  document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+})();
+/* The hero card answers from the same Marisole rates the pitch uses, so the two never disagree. */
+(function () {
+  var box = document.getElementById('ask'); if (!box) return;
+  var M = {price:98,cost:23,disc:.12,ret:.17,aov:112,feePct:.029,feeFix:.30,ful:12.90,fulRet:7.50,media:.175,aff:.025,restock:.85,wsShare:.50,wsComm:.07,tiers:[[.45,.06],[.40,.005],[.15,.03]]};
+  var paid = M.price*(1-M.disc), fee = paid*M.feePct+M.feeFix, mkt = paid*(M.media+M.aff), payout = paid-fee, kept = paid-M.cost-M.ful-fee-mkt;
+  var ord = paid/M.aov, net = paid*(1-M.ret), dtc = net-M.cost*(1-M.ret*M.restock)-(ord*M.ful+ord*M.ret*M.fulRet)-(paid*M.feePct+ord*M.feeFix)-mkt;
+  var ded = M.tiers.reduce(function (a, t) { return a+t[0]*t[1]; }, 0), wNet = M.price*M.wsShare*(1-ded), ws = wNet-M.cost-wNet*M.wsComm;
+  function usd(n) { return '$'+n.toFixed(2); } function pct(n) { return Math.round(n*100)+'%'; }
+  var A = {
+    keep: [usd(kept), 'Kept from an '+usd(paid)+' order, after product, delivery, fees and marketing.'],
+    margin: [pct(dtc/net)+' and '+pct(ws/wNet), 'Direct keeps '+pct(dtc/net)+' of net sales. Wholesale keeps '+pct(ws/wNet)+'.'],
+    cash: ['2 business days', usd(payout)+' of the '+usd(paid)+' lands in the bank. The costs go out later.']
+  };
+  var out = document.getElementById('ask-a'), go = document.getElementById('ask-go');
+  box.querySelectorAll('.ask-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = performance.now(), a = A[b.dataset.q];
+      box.querySelectorAll('.ask-q button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      out.innerHTML = '<b class="ask-big"></b><p class="ask-line"></p><p class="ask-ms"></p>';
+      out.children[0].textContent = a[0]; out.children[1].textContent = a[1]; go.hidden = false;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { out.children[2].textContent = 'Answered in '+Math.max(1, Math.round(performance.now()-t))+' ms'; }); });
+    });
+  });
+})();
+/* On a phone each build's list starts folded, so the three prices sit close together. Without this script the lists stay open. */
+(function () {
+  if (!window.matchMedia) return;
+  var mq = matchMedia('(max-width:859px)');
+  function set() { document.querySelectorAll('details.incl').forEach(function (d) { d.open = !mq.matches; }); }
+  set(); if (mq.addEventListener) mq.addEventListener('change', set);
+})();
+/* Selected work: one sample at a time, a strip of screens for each, and a tap to enlarge. Without this script every sample shows. */
+(function () {
+  var wk = document.querySelector('.wk'); if (!wk) return;
+  var tabs = [].slice.call(wk.querySelectorAll('[role="tab"]')), panels = [].slice.call(wk.querySelectorAll('.wk-panel'));
+  function pick(i, focus) {
+    tabs.forEach(function (t, j) { var on = j === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(i); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+  wk.classList.add('js'); pick(0);
+  wk.querySelectorAll('.wk-thumbs').forEach(function (row) {
+    var main = row.parentNode.querySelector('.shot img');
+    row.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var im = b.querySelector('img'); main.src = im.src; main.alt = im.alt;
+      row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    });
+  });
   var dialog = document.querySelector('dialog.zoom');
   if (!dialog || !dialog.showModal) return;
   var holder = dialog.querySelector('.zoom-in');
-  document.querySelectorAll('.case .shot').forEach(function (shot) {
-    shot.setAttribute('role', 'button');
-    shot.setAttribute('aria-label', 'Enlarge this sample');
-    shot.tabIndex = 0;
-    function open() {
-      holder.textContent = '';
-      holder.appendChild(shot.querySelector('svg').cloneNode(true));
-      dialog.showModal();
-    }
-    shot.addEventListener('click', open);
-    shot.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+  wk.querySelectorAll('.shot').forEach(function (shot) {
+    shot.addEventListener('click', function () {
+      var im = shot.querySelector('img').cloneNode(); im.removeAttribute('loading');
+      holder.textContent = ''; holder.appendChild(im); dialog.showModal();
     });
   });
   dialog.addEventListener('click', function (e) {
@@ -521,6 +875,8 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 </script>
 
 <style>
+.about .in a,.contact .lines a,.who a,.hero-cta a.more,.wk-more a,.ask-go,.foot a:not(.brand){display:inline-block;padding-block:12px;margin-block:-12px}
+.ask-go[hidden]{display:none}
 .foot{padding-block:28px 40px;font-size:14px;color:var(--ink-soft)}
 .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
 .foot .fine{flex-basis:100%;font-size:13px}
@@ -540,6 +896,7 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
       <span><b>Flapjack</b><i>Finance</i></span>
     </a>
     <span>Serving numbers you can trust.</span>
+    <a href="apply/" style="color:inherit">Apply for a free build</a>
     <a href="https://www.linkedin.com/company/flapjack-finance/" target="_blank" rel="noopener" style="color:inherit">Flapjack Finance on LinkedIn</a>
     <span class="fine">© 2027 Flapjack Finance. This site uses Google Analytics, which sets cookies, to count visits. Details you send by email are used only to reply to you.</span>
   </div>
