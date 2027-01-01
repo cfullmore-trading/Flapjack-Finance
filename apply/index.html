@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://flapjackfinance.com/apply/">
 <meta property="og:title" content="One Story Stack, on the house | Flapjack Finance">
 <meta property="og:description" content="We're building one live investor pitch for a consumer brand at no charge, in exchange for a case study. Apply by January 22.">
-<meta property="og:image" content="https://flapjackfinance.com/img/social.png?v=2">
+<meta property="og:image" content="https://flapjackfinance.com/img/social.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -392,7 +392,9 @@ a{color:inherit}
                 <label><input type="radio" name="when" id="when-4" value="Later, or not sure"><span>Later, or not sure</span></label>
               </div><span class="err">Pick your best guess.</span></fieldset>
 
-            <fieldset class="fld" data-group="books"><legend><span class="n">08</span>How current are your books?</legend>
+            <div class="fld"><label class="q" for="f-other"><span class="n">08</span>Pitching someone other than investors?</label><span class="hint">Optional. Tell us who: a lender, a retail buyer, a licensing partner.</span><input type="text" id="f-other" name="other" maxlength="160"></div>
+
+            <fieldset class="fld" data-group="books"><legend><span class="n">09</span>How current are your books?</legend>
               <div class="pills">
                 <label><input type="radio" name="books" id="books-1" value="Closed through last month"><span>Closed through last month</span></label>
                 <label><input type="radio" name="books" id="books-2" value="A month or two behind"><span>A month or two behind</span></label>
@@ -400,23 +402,23 @@ a{color:inherit}
                 <label><input type="radio" name="books" id="books-4" value="Not sure"><span>Not sure</span></label>
               </div><span class="err">Pick one. An honest answer won&rsquo;t count against you.</span></fieldset>
 
-            <fieldset class="fld" data-group="photos"><legend><span class="n">09</span>Brand and product photos you own?</legend>
+            <fieldset class="fld" data-group="photos"><legend><span class="n">10</span>Brand and product photos you own?</legend>
               <div class="pills">
                 <label><input type="radio" name="photos" id="photos-1" value="Yes, plenty"><span>Yes, plenty</span></label>
                 <label><input type="radio" name="photos" id="photos-2" value="Some"><span>Some</span></label>
                 <label><input type="radio" name="photos" id="photos-3" value="Not really"><span>Not really</span></label>
               </div><span class="err">Pick one.</span></fieldset>
 
-            <fieldset class="fld" data-group="study"><legend><span class="n">10</span>If chosen, could we publish a case study with your name on it?</legend>
+            <fieldset class="fld" data-group="study"><legend><span class="n">11</span>If chosen, could we publish a case study with your name on it?</legend>
               <div class="pills">
                 <label><input type="radio" name="study" id="study-1" value="Yes, named"><span>Yes, named</span></label>
                 <label><input type="radio" name="study" id="study-2" value="I'd need to check first"><span>I&rsquo;d need to check first</span></label>
                 <label><input type="radio" name="study" id="study-3" value="Anonymized only"><span>Anonymized only</span></label>
               </div><span class="err">Pick one.</span></fieldset>
 
-            <div class="fld" data-req="f-ask"><label class="q" for="f-ask"><span class="n">11</span>What do investors ask that you can&rsquo;t answer on the spot?</label><span class="hint">One or two sentences is plenty.</span><textarea id="f-ask" name="ask" maxlength="600"></textarea><span class="cnt" id="cnt" aria-hidden="true">0 / 600</span><span class="err">Tell us the question. It&rsquo;s the one we build around.</span></div>
+            <div class="fld" data-req="f-ask"><label class="q" for="f-ask"><span class="n">12</span>What do investors ask that you can&rsquo;t answer on the spot?</label><span class="hint">One or two sentences is plenty.</span><textarea id="f-ask" name="ask" maxlength="600"></textarea><span class="cnt" id="cnt" aria-hidden="true">0 / 600</span><span class="err">Tell us the question. It&rsquo;s the one we build around.</span></div>
 
-            <div class="fld"><label class="q" for="f-ref"><span class="n">12</span>Who sent you? <span class="hint" style="font-weight:400">Optional</span></label><input type="text" id="f-ref" name="ref" maxlength="120"></div>
+            <div class="fld"><label class="q" for="f-ref"><span class="n">13</span>Who sent you? <span class="hint" style="font-weight:400">Optional</span></label><input type="text" id="f-ref" name="ref" maxlength="120"></div>
 
             <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input type="text" id="f-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>
 
@@ -492,7 +494,7 @@ a{color:inherit}
     <div class="end-b">
       <div>
         <h2>Not raising in the next 60 days?</h2>
-        <p>The founding build isn&rsquo;t the only way in. Every project starts with a readiness check, and a 20-minute call tells us both whether it&rsquo;s worth doing.</p>
+        <p>Pitching a lender, a retail buyer or a licensing partner instead? Apply anyway and tell us who. And the founding build isn&rsquo;t the only way in. Every project starts with a readiness check, and a 20-minute call tells us both whether it&rsquo;s worth doing.</p>
       </div>
       <div class="row">
         <a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro">Book an intro call</a>
@@ -569,7 +571,7 @@ a{color:inherit}
     var data = new FormData();
     [["_subject", "Story Stack application: " + val("f-brand")],
      ["name", name], ["email", email], ["Brand", val("f-brand")], ["Link", val("f-link")],
-     ["Sells", picked("cat")], ["Revenue, last 12 months", picked("rev")], ["In front of investors", picked("when")],
+     ["Sells", picked("cat")], ["Revenue, last 12 months", picked("rev")], ["In front of investors", picked("when")], ["Pitching someone other than investors", val("f-other")],
      ["Books", picked("books")], ["Photos", picked("photos")], ["Case study", picked("study")],
      ["Question investors ask", val("f-ask")], ["Sent by", val("f-ref")]
     ].forEach(function(p){ data.append(p[0], p[1]); });
