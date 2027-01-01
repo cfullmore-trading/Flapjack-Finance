@@ -64,7 +64,20 @@ a{color:inherit}
 .hero p.label{margin-top:0;max-width:none;font-size:12px;color:var(--butter)}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
 .hero-cta a.more{font-weight:500;color:var(--cream);text-underline-offset:4px}
-.hero-shot{max-width:640px;border-color:#7A5030;box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hero-note{margin-top:14px!important;font-size:15px!important;color:var(--on-maple)}
+.ask{display:grid;gap:14px;max-width:560px;padding:22px;border-radius:16px;background:var(--cream);color:var(--maple);box-shadow:0 28px 56px -28px rgba(0,0,0,.6)}
+.hero .ask p{margin:0;max-width:none;color:inherit}
+.hero .ask .ask-k{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.25}
+.ask-q{display:grid;gap:8px}
+.ask-q button{display:block;width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;background:#FFFDF7;color:inherit;font:600 16px/1.3 var(--body);text-align:left;cursor:pointer}
+.ask-q button:hover{border-color:var(--maple)}
+.ask-q button[aria-pressed="true"]{background:var(--maple);border-color:var(--maple);color:var(--cream)}
+.ask-a{min-height:132px;padding-top:14px;border-top:1.5px dashed var(--line)}
+.hero .ask .ask-hint{font-size:15.5px;color:var(--ink-soft)}
+.ask-big{display:block;font-family:var(--display);font-weight:600;font-size:clamp(34px,4vw,44px);line-height:1.05;letter-spacing:-0.02em}
+.hero .ask .ask-line{margin-top:8px;font-size:16px;line-height:1.45}
+.hero .ask .ask-ms{margin-top:8px;font-family:var(--mono);font-size:12.5px;font-weight:500;color:#A8661C}
+.ask-go{justify-self:start;font-weight:600;font-size:15.5px;text-underline-offset:4px}
 @media (min-width:860px){.nav{padding-block:16px}.nav-links{display:flex}.hero-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
 </style>
 <div class="topbar">
@@ -81,8 +94,9 @@ a{color:inherit}
         <span><b>Flapjack</b><i>Finance</i></span>
       </a>
       <div class="nav-links">
-        <a href="#projects">Projects</a>
+        <a href="https://pitch.flapjackfinance.com/">The pitch</a>
         <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#how">How it works</a>
         <a href="#about">About</a>
       </div>
@@ -98,11 +112,21 @@ a{color:inherit}
         <h1><span>A story they can walk through.</span> <span>Numbers they can check.</span></h1>
         <p>Flapjack Finance brings experiential storytelling to consumer brands, for the investors, lenders, partners and buyers who need to say yes. It runs on numbers that hold up, with fractional CFO and finance systems work underneath.</p>
         <div class="hero-cta">
-          <a class="btn" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
-          <a class="more" href="#how">See how it works</a>
+          <a class="btn" href="https://pitch.flapjackfinance.com/">Take the investor&rsquo;s seat</a>
+          <a class="more" href="https://calendly.com/christyfullmore-fn0g/intro" target="_blank" rel="noopener">Book a 20-minute call</a>
         </div>
+        <p class="hero-note">Our own pitch, built the way we build yours. About seven minutes, no sign-up.</p>
       </div>
-      <div class="shot hero-shot"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#5A3418"/><text x="14" y="17" class="m" font-size="8" fill="#F4C95D" letter-spacing="1.2">SAMPLE BRAND CO.</text><text x="386" y="17" class="b" font-size="7.5" fill="#F1E4C8" text-anchor="end">Why now · Product · Economics · Plan · The raise</text><line x1="0" y1="26.5" x2="400" y2="26.5" stroke="#7A5030"/><text x="14" y="50" class="m" font-size="7.5" fill="#F4C95D" letter-spacing="1">SERIES A · INVESTOR OVERVIEW</text><text x="14" y="76" class="d" font-size="22" fill="#FBF4E4">The plan, chapter</text><text x="14" y="100" class="d" font-size="22" fill="#F4C95D">by chapter.</text><text x="14" y="117" class="b" font-size="8.5" fill="#F1E4C8">Every figure backed by the model and data room.</text><line x1="14" y1="130.5" x2="386" y2="130.5" stroke="#7A5030"/><text x="14" y="154" class="d" font-size="17" fill="#F4C95D">$6M</text><text x="14" y="168" class="b" font-size="7.5" fill="#F1E4C8">Series A raise</text><line x1="101.5" y1="136" x2="101.5" y2="174" stroke="#7A5030"/><text x="109" y="154" class="d" font-size="17" fill="#F4C95D">$9.4M</text><text x="109" y="168" class="b" font-size="7.5" fill="#F1E4C8">2026 net sales</text><line x1="196.5" y1="136" x2="196.5" y2="174" stroke="#7A5030"/><text x="204" y="154" class="d" font-size="17" fill="#F4C95D">$21M</text><text x="204" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 plan</text><line x1="291.5" y1="136" x2="291.5" y2="174" stroke="#7A5030"/><text x="299" y="154" class="d" font-size="17" fill="#F4C95D">18%</text><text x="299" y="168" class="b" font-size="7.5" fill="#F1E4C8">2027 EBITDA margin</text><text x="14" y="204" class="m" font-size="7" fill="#F4C95D" letter-spacing="1">NET SALES BRIDGE</text><text x="14" y="216" class="b" font-size="7.5" fill="#F1E4C8">2026 to the 2027 plan</text><rect x="150" y="215.4" width="44" height="20.6" fill="#FBF4E4"/><text x="172" y="211.9" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$9.4M</text><text x="172" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2026</text><rect x="212" y="210.8" width="44" height="4.6" fill="#E6A91F"/><text x="234" y="207.3" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$2.1M</text><text x="234" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Online</text><rect x="274" y="190.0" width="44" height="20.8" fill="#E6A91F"/><text x="296" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">+$9.5M</text><text x="296" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">Retail</text><rect x="336" y="190.0" width="44" height="46.0" fill="#FBF4E4"/><text x="358" y="186.5" class="m" font-size="7" fill="#FBF4E4" text-anchor="middle">$21M</text><text x="358" y="246" class="m" font-size="6.5" fill="#F1E4C8" text-anchor="middle">2027 plan</text></svg></div>
+      <div class="ask" id="ask">
+        <p class="ask-k">Marisole is our sample brand. Ask it something hard.</p>
+        <div class="ask-q" role="group" aria-label="Hard questions">
+          <button type="button" data-q="keep" aria-pressed="false">What do you actually keep from one sale?</button>
+          <button type="button" data-q="margin" aria-pressed="false">What&rsquo;s your margin by channel?</button>
+          <button type="button" data-q="cash" aria-pressed="false">How fast does a sale turn into cash?</button>
+        </div>
+        <div class="ask-a" id="ask-a" aria-live="polite"><p class="ask-hint">Tap one. A deck would take three days to get back to you.</p></div>
+        <a class="ask-go" id="ask-go" href="https://pitch.flapjackfinance.com/" hidden>Open the file behind that number</a>
+      </div>
     </div>
   </div>
 </header>
@@ -110,11 +134,61 @@ a{color:inherit}
 <main>
 
 <style>
+.seats h2.big{font-size:clamp(28px,4vw,38px);line-height:1.15}
+.seats .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500;max-width:52ch}
+.seatgrid{display:grid;gap:14px;margin-top:28px}
+.seatc{display:flex;flex-direction:column;gap:10px;padding:18px 20px 20px;border:1.5px solid var(--line);border-radius:14px;background:var(--oat);text-decoration:none}
+.seatc:hover{border-color:var(--maple)}
+.seat-k{padding-bottom:10px;border-bottom:1.5px dashed #D2BF90;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.seatc h3{font-size:24px;line-height:1.15}
+.seatc p{font-size:16px;line-height:1.45}
+.seat-go{margin-top:auto;padding-top:6px;font-weight:600;font-size:15.5px;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:639px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.seatc{padding:14px 14px 16px}.seatc p{display:none}.seatc h3{font-size:20px}.seat-go{font-size:14.5px}}
+@media (min-width:640px){.seatgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.seatgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="section seats" aria-labelledby="seats-h">
+  <div class="wrap">
+    <h2 class="big" id="seats-h">Who needs to say yes?</h2>
+    <p class="sub">Pick their seat and take 90 seconds of our own pitch from it.</p>
+    <div class="seatgrid">
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?cut=short">
+        <span class="seat-k">Admit one</span>
+        <h3>Investor</h3>
+        <p>Investors read a hundred decks a week. Yours is the one they get to walk through.</p>
+        <span class="seat-go">Take the investor&rsquo;s seat</span>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=lender&amp;cut=short">
+        <span class="seat-k">Admit one</span>
+        <h3>Lender</h3>
+        <p>A lender wants to see where the cash goes. Show them, week by week.</p>
+        <span class="seat-go">Take the lender&rsquo;s seat</span>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=buyer&amp;cut=short">
+        <span class="seat-k">Admit one</span>
+        <h3>Retail buyer</h3>
+        <p>A buyer has a short meeting and a full shelf. Walk them through why yours moves.</p>
+        <span class="seat-go">Take the buyer&rsquo;s seat</span>
+      </a>
+      <a class="seatc" href="https://pitch.flapjackfinance.com/?seat=partner&amp;cut=short">
+        <span class="seat-k">Admit one</span>
+        <h3>Licensing partner</h3>
+        <p>A licensor is weighing you against bigger names. Let them watch the deal work.</p>
+        <span class="seat-go">Take the partner&rsquo;s seat</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
 .results{padding-block:clamp(40px,6vw,64px) 0}
 .stats{display:grid;gap:16px;margin-top:16px}
 .stat{background:var(--oat);border-radius:14px;padding:22px 24px 24px}
 .stat b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(38px,5vw,48px);line-height:1.1;letter-spacing:-0.02em}
 .stat span{display:block;margin-top:8px;font-size:15.5px;line-height:1.5}
+.stat b.w{font-size:clamp(26px,3.2vw,30px)!important;line-height:1.15;white-space:normal!important}
+@media (min-width:1180px){.stat b.w{min-height:2.3em}}
+.results{background:var(--oat)}.fit{background:var(--oat)}.stat{background:var(--cream)!important}.who{background:var(--cream)}
 @media (min-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1180px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat b{font-size:42px;white-space:nowrap}}
 .who{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;padding:12px 20px 12px 12px;border:1px solid var(--line);border-radius:999px}
@@ -129,10 +203,10 @@ a{color:inherit}
   <div class="wrap">
     <h2 class="label" id="results-h">Selected results</h2>
     <div class="stats">
-      <div class="stat"><b>1 raise</b><span>Prepared end to end: financial model, board reporting and data room.</span></div>
-      <div class="stat"><b>1 proposal</b><span>Selected for a celebrity licensing deal.</span></div>
       <div class="stat"><b>3–5 days</b><span>Month-end close, reduced from 20–25 days.</span></div>
       <div class="stat"><b>6 into 1</b><span>Tools consolidated into one system for production, inventory and cash.</span></div>
+      <div class="stat"><b class="w">Raise prepared</b><span>End to end: financial model, board reporting and data room.</span></div>
+      <div class="stat"><b class="w">Proposal selected</b><span>For a celebrity licensing deal.</span></div>
     </div>
     <div class="who">
       <img class="photo" src="img/principal-small.jpg?v=3" width="56" height="56" alt="Christine Fullmore">
@@ -159,127 +233,6 @@ a{color:inherit}
       <li>Your close is slow, or nobody trusts the inventory and margin figures.</li>
       <li>You are outgrowing your finance function, or you have been quoted for an ERP you may not need.</li>
     </ul>
-  </div>
-</section>
-
-<style>
-.projects{background:var(--oat)}
-.projects .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500}
-.cards{display:grid;gap:16px;margin-top:28px}
-.card{display:flex;flex-direction:column;gap:14px;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:24px}
-.card h3{font-size:22px;line-height:1.2}
-.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
-.price b{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.1;letter-spacing:-0.01em}
-.price span{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ink-soft)}
-.card ul{display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
-.card li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
-.card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
-.card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
-.addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
-.addon-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
-.addon b{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
-.addon-head span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
-.addon ul{display:grid;gap:8px 32px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
-.addon li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
-.addon li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
-@media (min-width:600px){.addon ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:860px){.addon ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:860px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.stepline{display:inline-block;align-self:flex-start;padding:6px 10px;border-radius:6px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
-.card.first{margin-top:28px;border:2px solid var(--maple)}
-.first-main{display:flex;flex-direction:column;gap:14px}
-.card.first h3{font-size:26px}
-.card.first .note{margin-top:0}
-.then{margin-top:32px}
-.thenrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:32px}
-.thenrow .then{margin-top:0}
-.thenrow span{font-size:16.5px;line-height:1.45}
-.thenrow + .cards{margin-top:14px}
-.card .best{font-size:15.5px;line-height:1.4;font-weight:600}
-@media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
-.card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-</style>
-<section class="section projects" id="projects" aria-labelledby="projects-h">
-  <div class="wrap">
-    <p class="label">Projects</p>
-    <h2 class="big" id="projects-h">Fixed scope, fixed fee</h2>
-    <p class="sub">Scope and fee are agreed before work starts.</p>
-    <article class="card first">
-      <div class="first-main">
-        <p class="stepline">Start here · Required</p>
-        <h3>Short Stack</h3>
-        <p class="kind">Readiness check</p>
-        <div class="price"><b>$2,500</b><span>1 week</span></div>
-        <p class="note">Every engagement starts here. The fee is credited toward your build. When a deadline is fixed, it runs as the first week of the build.</p>
-      </div>
-      <ul>
-        <li>Findings on whether your numbers can carry the story: close, reporting and systems</li>
-        <li>A 90-day roadmap, with current and future state system maps</li>
-        <li>The build we recommend, with scope and fee</li>
-      </ul>
-    </article>
-    <div class="thenrow"><p class="stepline then">Then choose your build</p><span>Your Short Stack tells you which one you need.</span></div>
-    <div class="cards">
-      <article class="card">
-        <h3>Base Stack</h3>
-        <p class="kind">The numbers</p>
-        <p class="best">Best when your numbers need work.</p>
-        <div class="price"><b>from $15,000</b><span>4–6 weeks</span></div>
-        <ul>
-          <li>Live KPI and cash dashboards</li>
-          <li>A 13-week cash forecast</li>
-          <li>Tied to the production and inventory plan</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>Story Stack</h3>
-        <p class="kind">The live story</p>
-        <p class="best">Best when your numbers already hold up.</p>
-        <div class="price"><b>from $15,000</b><span>3–4 weeks</span></div>
-        <ul>
-          <li>A live, branded story of the business, built on your numbers</li>
-          <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
-          <li>Supporting files organized behind it</li>
-          <li>A rehearsal session before you present</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>Full Stack</h3>
-        <p class="kind">Base Stack + Story Stack</p>
-        <p class="best">Best when you need both.</p>
-        <div class="price"><b>from $25,000</b><span>8–10 weeks</span></div>
-        <ul>
-          <li>Everything in Base Stack</li>
-          <li>Everything in Story Stack</li>
-          <li>A faster month-end close and board reporting</li>
-          <li>A rolling 12-month interactive financial model</li>
-          <li>A data room ready for diligence</li>
-        </ul>
-      </article>
-    </div>
-    <div class="addon">
-      <p class="addon-head"><b>Refills</b><span>Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</span></p>
-      <ul>
-        <li>Care plan</li>
-        <li>Finance lead</li>
-        <li>Fractional CFO</li>
-      </ul>
-    </div>
-    <div class="addon">
-      <p class="addon-head"><b>Toppings</b><span>Added to a project when you need it.</span></p>
-      <ul>
-        <li>Fresh Batch: your story re-cut for a new audience</li>
-        <li>Made to Order: something your business needs that is not on the menu, built on the stack you already have</li>
-        <li>Automated daily cash forecast</li>
-        <li>Continuous close setup, so the books stay current all month</li>
-        <li>Margin by product and channel</li>
-        <li>Licensing or partnership deal model</li>
-        <li>280E and other tax scenario models</li>
-        <li>ERP selection and rollout support</li>
-        <li>Team training on the new system</li>
-        <li>Bookkeeping cleanup and monthly bookkeeping</li>
-      </ul>
-    </div>
   </div>
 </section>
 
@@ -388,7 +341,157 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
 </section>
 
 <style>
-.how{background:var(--oat)}
+.projects{background:var(--oat)}
+.projects .sub{margin-top:10px;font-size:17px;color:var(--ink-soft);font-weight:500}
+.cards{display:grid;gap:16px;margin-top:28px}
+.card{display:flex;flex-direction:column;gap:14px;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:22px;line-height:1.2}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+.price b{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.1;letter-spacing:-0.01em}
+.price span{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ink-soft)}
+.card ul{display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+.card li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
+.card li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
+.card .note{margin-top:auto;font-size:14.5px;line-height:1.45;color:var(--ink-soft)}
+.addon{margin-top:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--line);border-radius:14px}
+.addon-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.addon b{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.addon-head span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
+.addon ul{display:grid;gap:8px 32px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+.addon li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:12px;align-items:start}
+.addon li::before{content:"";width:6px;height:6px;margin-top:9px;background:var(--gold)}
+@media (min-width:600px){.addon ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:860px){.addon ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:860px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stepline{display:inline-block;align-self:flex-start;padding:6px 10px;border-radius:6px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.card.first{margin-top:28px;border:2px solid var(--maple)}
+.first-main{display:flex;flex-direction:column;gap:14px}
+.card.first h3{font-size:26px}
+.card.first .note{margin-top:0}
+.then{margin-top:32px}
+.thenrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:32px}
+.thenrow .then{margin-top:0}
+.thenrow span{font-size:16.5px;line-height:1.45}
+.thenrow + .cards{margin-top:14px}
+.card .best{font-size:15.5px;line-height:1.4;font-weight:600}
+.stackfig{display:grid;grid-template-columns:clamp(96px,22vw,168px) minmax(0,1fr);gap:clamp(16px,4vw,36px);align-items:center;margin-top:18px;padding:20px 24px;border-radius:14px;background:var(--cream);border:1px solid var(--line)}
+.stackfig svg{display:block;width:100%;height:auto}
+.stackfig ul{display:grid;gap:10px;font-size:16.5px;line-height:1.4}
+.stackfig li{padding-left:16px;border-left:6px solid var(--maple)}
+.stackfig li.l-story{border-color:#C7792B}.stackfig li.l-full{border-image:linear-gradient(#E6A91F 0 18%,#C7792B 18% 45%,#5A3418 45%) 1}
+.stackfig + .cards{margin-top:14px}
+details.addon summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;cursor:pointer;list-style:none}
+details.addon summary::-webkit-details-marker{display:none}
+details.addon summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:20px;line-height:1;color:var(--maple)}
+details.addon[open] summary::after{content:"\2212"}
+details.addon summary span{font-size:15px;line-height:1.45;color:var(--ink-soft)}
+@media (min-width:860px){.card.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}.card.first ul{padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}}
+.card .kind{margin-top:-8px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+</style>
+<section class="section projects" id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
+    <p class="label">Projects</p>
+    <h2 class="big" id="projects-h">Fixed scope, fixed fee</h2>
+    <p class="sub">Scope and fee are agreed before work starts.</p>
+    <article class="card first">
+      <div class="first-main">
+        <p class="stepline">Start here · Required</p>
+        <h3>Short Stack</h3>
+        <p class="kind">Readiness check</p>
+        <div class="price"><b>$2,500</b><span>1 week</span></div>
+        <p class="note">Every engagement starts here. The fee is credited toward your build. When a deadline is fixed, it runs as the first week of the build.</p>
+      </div>
+      <ul>
+        <li>Findings on whether your numbers can carry the story: close, reporting and systems</li>
+        <li>A 90-day roadmap, with current and future state system maps</li>
+        <li>The build we recommend, with scope and fee</li>
+      </ul>
+    </article>
+    <div class="thenrow"><p class="stepline then">Then choose your build</p><span>Your Short Stack tells you which one you need.</span></div>
+    <div class="stackfig">
+      <svg viewBox="8 24 104 84" aria-hidden="true">
+        <rect x="16" y="88" width="88" height="16" fill="#5A3418"/><rect x="12" y="92" width="4" height="8" fill="#5A3418"/><rect x="104" y="92" width="4" height="8" fill="#5A3418"/>
+        <rect x="16" y="68" width="64" height="16" fill="#5A3418"/><rect x="12" y="72" width="4" height="8" fill="#5A3418"/><rect x="80" y="72" width="4" height="8" fill="#5A3418"/>
+        <rect x="16" y="48" width="44" height="16" fill="#C7792B"/><rect x="12" y="52" width="4" height="8" fill="#C7792B"/><rect x="60" y="52" width="4" height="8" fill="#C7792B"/>
+        <rect x="44" y="64" width="8" height="16" fill="#C7792B"/><rect x="24" y="64" width="8" height="8" fill="#C7792B"/>
+        <rect x="20" y="28" width="20" height="16" fill="#E6A91F"/>
+      </svg>
+      <ul>
+        <li class="l-story"><b>Story Stack</b> is the layer on top: the live story.</li>
+        <li class="l-base"><b>Base Stack</b> is the layers underneath: the numbers.</li>
+        <li class="l-full"><b>Full Stack</b> is the whole plate, built together.</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3>Base Stack</h3>
+        <p class="kind">The numbers</p>
+        <p class="best">Best when your numbers need work.</p>
+        <div class="price"><b>from $15,000</b><span>4–6 weeks</span></div>
+        <ul>
+          <li>Live KPI and cash dashboards</li>
+          <li>A 13-week cash forecast</li>
+          <li>Tied to the production and inventory plan</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Story Stack</h3>
+        <p class="kind">The live story</p>
+        <p class="best">Best when your numbers already hold up.</p>
+        <div class="price"><b>from $15,000</b><span>3–4 weeks</span></div>
+        <ul>
+          <li>A live, branded story of the business, built on your numbers</li>
+          <li>Made for one audience: investors, lenders, licensing partners, retail buyers or acquirers</li>
+          <li>Supporting files organized behind it</li>
+          <li>A rehearsal session before you present</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Full Stack</h3>
+        <p class="kind">Base Stack + Story Stack</p>
+        <p class="best">Best when you need both.</p>
+        <div class="price"><b>from $25,000</b><span>8–10 weeks</span></div>
+        <ul>
+          <li>Everything in Base Stack</li>
+          <li>Everything in Story Stack</li>
+          <li>A faster month-end close and board reporting</li>
+          <li>A rolling 12-month interactive financial model</li>
+          <li>A data room ready for diligence</li>
+        </ul>
+      </article>
+    </div>
+    <div class="addon">
+      <p class="addon-head"><b>Refills</b><span>Monthly plans that keep the numbers and the story current after a project. On the Fractional CFO plan, Full Stack clients get a Fresh Batch each quarter: the story re-cut for a new audience. We quote these on the call.</span></p>
+      <ul>
+        <li>Care plan</li>
+        <li>Finance lead</li>
+        <li>Fractional CFO</li>
+      </ul>
+    </div>
+    <details class="addon">
+      <summary><b>Toppings</b><span>Ten add-ons for when you need them. Tap to see the menu.</span></summary>
+      <ul>
+        <li>Fresh Batch: your story re-cut for a new audience</li>
+        <li>Made to Order: something your business needs that is not on the menu, built on the stack you already have</li>
+        <li>Automated daily cash forecast</li>
+        <li>Continuous close setup, so the books stay current all month</li>
+        <li>Margin by product and channel</li>
+        <li>Licensing or partnership deal model</li>
+        <li>280E and other tax scenario models</li>
+        <li>ERP selection and rollout support</li>
+        <li>Team training on the new system</li>
+        <li>Bookkeeping cleanup and monthly bookkeeping</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+
+<style>
+.how{background:var(--maple);color:var(--cream)}
+.how .label{color:var(--butter)}
+.how .steps li::before{background:var(--butter);color:#3E2410}
+.how .steps p{color:var(--on-maple)}
 .steps{display:grid;gap:28px;margin-top:28px;counter-reset:step}
 .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;counter-increment:step}
 .steps li::before{content:counter(step);display:grid;place-items:center;width:44px;height:44px;background:var(--maple);color:var(--butter);font-family:var(--mono);font-weight:500;font-size:18px}
@@ -503,6 +606,30 @@ dialog.zoom::backdrop{background:rgba(40,22,8,.72)}
   <div class="zoom-in"></div>
 </dialog>
 <script>
+/* The hero card answers from the same Marisole rates the pitch uses, so the two never disagree. */
+(function () {
+  var box = document.getElementById('ask'); if (!box) return;
+  var M = {price:98,cost:23,disc:.12,ret:.17,aov:112,feePct:.029,feeFix:.30,ful:12.90,fulRet:7.50,media:.175,aff:.025,restock:.85,wsShare:.50,wsComm:.07,tiers:[[.45,.06],[.40,.005],[.15,.03]]};
+  var paid = M.price*(1-M.disc), fee = paid*M.feePct+M.feeFix, mkt = paid*(M.media+M.aff), payout = paid-fee, kept = paid-M.cost-M.ful-fee-mkt;
+  var ord = paid/M.aov, net = paid*(1-M.ret), dtc = net-M.cost*(1-M.ret*M.restock)-(ord*M.ful+ord*M.ret*M.fulRet)-(paid*M.feePct+ord*M.feeFix)-mkt;
+  var ded = M.tiers.reduce(function (a, t) { return a+t[0]*t[1]; }, 0), wNet = M.price*M.wsShare*(1-ded), ws = wNet-M.cost-wNet*M.wsComm;
+  function usd(n) { return '$'+n.toFixed(2); } function pct(n) { return Math.round(n*100)+'%'; }
+  var A = {
+    keep: [usd(kept), 'Kept from an '+usd(paid)+' order, after product, delivery, fees and marketing.'],
+    margin: [pct(dtc/net)+' and '+pct(ws/wNet), 'Direct keeps '+pct(dtc/net)+' of net sales. Wholesale keeps '+pct(ws/wNet)+'.'],
+    cash: ['2 business days', usd(payout)+' of the '+usd(paid)+' lands in the bank. The costs go out later.']
+  };
+  var out = document.getElementById('ask-a'), go = document.getElementById('ask-go');
+  box.querySelectorAll('.ask-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = performance.now(), a = A[b.dataset.q];
+      box.querySelectorAll('.ask-q button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      out.innerHTML = '<b class="ask-big"></b><p class="ask-line"></p><p class="ask-ms"></p>';
+      out.children[0].textContent = a[0]; out.children[1].textContent = a[1]; go.hidden = false;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { out.children[2].textContent = 'Answered in '+Math.max(1, Math.round(performance.now()-t))+' ms'; }); });
+    });
+  });
+})();
 (function () {
   var dialog = document.querySelector('dialog.zoom');
   if (!dialog || !dialog.showModal) return;
