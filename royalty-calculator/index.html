@@ -376,7 +376,7 @@ a{color:inherit}
     <a href="/apply/" style="color:inherit">Apply for a free build</a>
     <a href="/guides/" style="color:inherit">Guides</a>
     <a href="https://www.linkedin.com/company/flapjack-finance/" target="_blank" rel="noopener" style="color:inherit">Flapjack Finance on LinkedIn</a>
-    <span class="fine">© 2027 Flapjack Finance. This site uses Google Analytics and our own visit log, which set cookies, to count visits and see which pages are read. If you arrive through a personal link or a demo password we sent you, your visits are connected to that invitation. Details you send by email are used only to reply to you.</span>
+    <span class="fine">© 2027 Flapjack Finance. This site uses Google Analytics and our own visit log, which set cookies, to count visits and see which pages are read, how long for and which buttons are used. Numbers you type into a calculator are not sent to us. If you contact us, or arrive through a personal link or a demo password we sent you, we may connect your visits to your name. Details you send by email are used only to reply to you.</span>
   </div>
 </footer>
 <!-- services menu --><script>
@@ -394,19 +394,24 @@ a{color:inherit}
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
 })();
 </script>
-<!-- Flapjack visit log: tells our own collector that this page was opened. Dashboard and details: the flapjack-demo repository. -->
+<!-- Flapjack visit log: tells our own collector that this page was opened, how long it was read and which buttons were used. Nothing anyone types is sent. Dashboard and details: the flapjack-demo repository. -->
 <script>
-(function () {
-  try {
-    fetch("https://demo.flapjackfinance.com/collect", {
-      method: "POST",
-      credentials: "include",
-      keepalive: true,
-      headers: { "content-type": "text/plain" },
-      body: JSON.stringify({ u: location.href, t: document.title, r: document.referrer })
-    }).catch(function () {});
-  } catch (e) {}
-})();
+(function(){try{
+var U="https://demo.flapjackfinance.com/collect",K="__KEY__",open=true,sec=0,far=0,acts=[],was="",live=Date.now();
+if(K.indexOf("_")===0)K=[].map.call(crypto.getRandomValues(new Uint8Array(8)),function(b){return("0"+b.toString(16)).slice(-2)}).join("");
+function send(o){o.k=K;o.u=location.href;fetch(U,{method:"POST",credentials:"include",keepalive:true,headers:{"content-type":"text/plain"},body:JSON.stringify(o)}).catch(function(){})}
+function depth(){var i=document.body.dataset.i,e=document.documentElement,h=Math.max(e.scrollHeight,1),d=location.hostname.indexOf("pitch.")===0&&i!=null?i*25:(scrollY+innerHeight)/h*100;far=Math.max(far,Math.min(100,Math.round(d)))}
+function tell(){var n=sec+"|"+far+"|"+acts;if(n===was||(!sec&&!acts.length))return;was=n;send({more:1,s:sec,d:far,a:acts})}
+function did(a){if(acts.indexOf(a)<0){acts.push(a);tell()}}
+window.fjDid=did;
+if(open)send({t:document.title,r:document.referrer});
+setInterval(function(){if(document.visibilityState==="visible"&&Date.now()-live<60000){sec++;depth();if(sec===10||sec===60||sec%120===0)tell()}},1000);
+["scroll","pointerdown","pointermove","keydown","touchstart"].forEach(function(e){addEventListener(e,function(){live=Date.now()},{passive:true,capture:true})});
+addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]"),h=a?a.href:"";if(!h)return;if(h.indexOf("calendly.com")>0)did("book");else if(h.indexOf("mailto:")===0)did("email");else if(h.indexOf("linkedin.com")>0)did("linkedin");else if(h.indexOf("//pitch.flapjack")>0&&location.hostname.indexOf("pitch.")!==0)did("pitch");else if(h.indexOf("//demo.flapjack")>0&&location.hostname.indexOf("demo.")!==0)did("demo")},true);
+addEventListener("input",function(e){var t=e.target;if(!t||!t.closest)return;if(t.closest("#calc,.ck"))did("tool");else if(location.pathname.indexOf("/apply")===0)did("form")},true);
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"){depth();tell()}});
+addEventListener("pagehide",function(){depth();tell()});
+}catch(e){}})();
 </script>
 <!-- End Flapjack visit log -->
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b712f378e97244bab52d03cc50c79147"}'></script><!-- End Cloudflare Web Analytics -->
