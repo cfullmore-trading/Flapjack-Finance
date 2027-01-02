@@ -35,8 +35,9 @@ body{margin:0;background:var(--cream);color:var(--maple);font-family:var(--body)
 h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
 h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;letter-spacing:-0.01em}
 a{color:inherit}
-.wrap{max-width:1296px;margin-inline:auto;padding-inline:clamp(20px,5vw,64px)}
-@media (min-width:1700px){.wrap{max-width:1480px}.hero-shot{max-width:700px}}
+.wrap{max-width:2560px;margin-inline:auto;padding-inline:clamp(20px,5vw,40px)}
+@media (min-width:1040px){.wrap{padding-inline:clamp(40px,3.4vw,80px)}}
+@media (min-width:1700px){.hero-shot{max-width:700px}}
 .section{padding-block:clamp(48px,8vw,88px)}
 .label{display:flex;align-items:center;gap:10px;font-family:var(--body);font-size:12px;line-height:16px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
 .label::before{content:"";width:8px;height:8px;background:var(--gold);flex:none}
@@ -163,7 +164,7 @@ a{color:inherit}
 .led dt{margin:0}.led dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}.led .t{border:0;font-weight:600}
 .verd{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--maple);color:var(--cream)}.verd b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(25px,3vw,31px);line-height:1.15}.verd span{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--on-maple)}
 .ask2{display:grid;gap:0 48px;margin-top:24px}.ask2 li{padding-block:18px;border-top:1.5px dashed #D2BF90}.ask2 h3{font-size:20px;line-height:1.25}.ask2 p{margin-top:6px;font-size:16.5px;line-height:1.5;max-width:52ch}
-.stk{display:grid;gap:8px;margin-top:28px;max-width:980px}
+.stk{display:grid;gap:8px;margin-top:28px}
 .stk li{position:relative;margin-inline:8px;padding:13px 18px 14px;background:var(--maple);color:var(--cream)}
 .stk li::before,.stk li::after{content:"";position:absolute;top:16px;bottom:16px;width:8px;background:inherit}.stk li::before{left:-8px}.stk li::after{right:-8px}
 .stk .a{width:72%;background:var(--gold);color:#3E2410}.stk .b{width:86%;background:#9C5A1C;color:#fff}
